@@ -1,0 +1,302 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://city/block.gd" id="1"]
+
+[node name="Maze" type="Node3D"]
+
+[node name="Floor" type="StaticBody3D" parent="."]
+script = ExtResource("1")
+size = Vector3(36, 0.05, 36)
+color = Color(0.851, 0.8, 0.651, 1)
+solid = false
+
+[node name="Wall1" type="StaticBody3D" parent="."]
+position = Vector3(0, 0, -18)
+script = ExtResource("1")
+size = Vector3(36.5, 2.6, 0.5)
+color = Color(0.31, 0.604, 0.337, 1)
+
+[node name="Wall2" type="StaticBody3D" parent="."]
+position = Vector3(-12, 0, -14)
+script = ExtResource("1")
+size = Vector3(4.5, 2.6, 0.5)
+color = Color(0.31, 0.604, 0.337, 1)
+
+[node name="Wall3" type="StaticBody3D" parent="."]
+position = Vector3(0, 0, -14)
+script = ExtResource("1")
+size = Vector3(4.5, 2.6, 0.5)
+color = Color(0.31, 0.604, 0.337, 1)
+
+[node name="Wall4" type="StaticBody3D" parent="."]
+position = Vector3(-10, 0, -10)
+script = ExtResource("1")
+size = Vector3(8.5, 2.6, 0.5)
+color = Color(0.31, 0.604, 0.337, 1)
+
+[node name="Wall5" type="StaticBody3D" parent="."]
+position = Vector3(4, 0, -10)
+script = ExtResource("1")
+size = Vector3(12.5, 2.6, 0.5)
+color = Color(0.31, 0.604, 0.337, 1)
+
+[node name="Wall6" type="StaticBody3D" parent="."]
+position = Vector3(-10, 0, -6)
+script = ExtResource("1")
+size = Vector3(16.5, 2.6, 0.5)
+color = Color(0.31, 0.604, 0.337, 1)
+
+[node name="Wall7" type="StaticBody3D" parent="."]
+position = Vector3(10, 0, -6)
+script = ExtResource("1")
+size = Vector3(8.5, 2.6, 0.5)
+color = Color(0.31, 0.604, 0.337, 1)
+
+[node name="Wall8" type="StaticBody3D" parent="."]
+position = Vector3(-6, 0, -2)
+script = ExtResource("1")
+size = Vector3(16.5, 2.6, 0.5)
+color = Color(0.31, 0.604, 0.337, 1)
+
+[node name="Wall9" type="StaticBody3D" parent="."]
+position = Vector3(12, 0, -2)
+script = ExtResource("1")
+size = Vector3(4.5, 2.6, 0.5)
+color = Color(0.31, 0.604, 0.337, 1)
+
+[node name="Wall10" type="StaticBody3D" parent="."]
+position = Vector3(-6, 0, 2)
+script = ExtResource("1")
+size = Vector3(8.5, 2.6, 0.5)
+color = Color(0.31, 0.604, 0.337, 1)
+
+[node name="Wall11" type="StaticBody3D" parent="."]
+position = Vector3(6, 0, 2)
+script = ExtResource("1")
+size = Vector3(8.5, 2.6, 0.5)
+color = Color(0.31, 0.604, 0.337, 1)
+
+[node name="Wall12" type="StaticBody3D" parent="."]
+position = Vector3(16, 0, 2)
+script = ExtResource("1")
+size = Vector3(4.5, 2.6, 0.5)
+color = Color(0.31, 0.604, 0.337, 1)
+
+[node name="Wall13" type="StaticBody3D" parent="."]
+position = Vector3(-2, 0, 6)
+script = ExtResource("1")
+size = Vector3(8.5, 2.6, 0.5)
+color = Color(0.31, 0.604, 0.337, 1)
+
+[node name="Wall14" type="StaticBody3D" parent="."]
+position = Vector3(10, 0, 6)
+script = ExtResource("1")
+size = Vector3(8.5, 2.6, 0.5)
+color = Color(0.31, 0.604, 0.337, 1)
+
+[node name="Wall15" type="StaticBody3D" parent="."]
+position = Vector3(-12, 0, 10)
+script = ExtResource("1")
+size = Vector3(4.5, 2.6, 0.5)
+color = Color(0.31, 0.604, 0.337, 1)
+
+[node name="Wall16" type="StaticBody3D" parent="."]
+position = Vector3(-4, 0, 10)
+script = ExtResource("1")
+size = Vector3(4.5, 2.6, 0.5)
+color = Color(0.31, 0.604, 0.337, 1)
+
+[node name="Wall17" type="StaticBody3D" parent="."]
+position = Vector3(4, 0, 10)
+script = ExtResource("1")
+size = Vector3(4.5, 2.6, 0.5)
+color = Color(0.31, 0.604, 0.337, 1)
+
+[node name="Wall18" type="StaticBody3D" parent="."]
+position = Vector3(12, 0, 10)
+script = ExtResource("1")
+size = Vector3(4.5, 2.6, 0.5)
+color = Color(0.31, 0.604, 0.337, 1)
+
+[node name="Wall19" type="StaticBody3D" parent="."]
+position = Vector3(-16, 0, 14)
+script = ExtResource("1")
+size = Vector3(4.5, 2.6, 0.5)
+color = Color(0.31, 0.604, 0.337, 1)
+
+[node name="Wall20" type="StaticBody3D" parent="."]
+position = Vector3(-8, 0, 14)
+script = ExtResource("1")
+size = Vector3(4.5, 2.6, 0.5)
+color = Color(0.31, 0.604, 0.337, 1)
+
+[node name="Wall21" type="StaticBody3D" parent="."]
+position = Vector3(0, 0, 14)
+script = ExtResource("1")
+size = Vector3(4.5, 2.6, 0.5)
+color = Color(0.31, 0.604, 0.337, 1)
+
+[node name="Wall22" type="StaticBody3D" parent="."]
+position = Vector3(12, 0, 14)
+script = ExtResource("1")
+size = Vector3(12.5, 2.6, 0.5)
+color = Color(0.31, 0.604, 0.337, 1)
+
+[node name="Wall23" type="StaticBody3D" parent="."]
+position = Vector3(-10, 0, 18)
+script = ExtResource("1")
+size = Vector3(16.5, 2.6, 0.5)
+color = Color(0.31, 0.604, 0.337, 1)
+
+[node name="Wall24" type="StaticBody3D" parent="."]
+position = Vector3(10, 0, 18)
+script = ExtResource("1")
+size = Vector3(16.5, 2.6, 0.5)
+color = Color(0.31, 0.604, 0.337, 1)
+
+[node name="Wall25" type="StaticBody3D" parent="."]
+position = Vector3(-18, 0, 0)
+script = ExtResource("1")
+size = Vector3(0.5, 2.61, 36.5)
+color = Color(0.31, 0.604, 0.337, 1)
+
+[node name="Wall26" type="StaticBody3D" parent="."]
+position = Vector3(-14, 0, 2)
+script = ExtResource("1")
+size = Vector3(0.5, 2.61, 8.5)
+color = Color(0.31, 0.604, 0.337, 1)
+
+[node name="Wall27" type="StaticBody3D" parent="."]
+position = Vector3(-10, 0, -16)
+script = ExtResource("1")
+size = Vector3(0.5, 2.61, 4.5)
+color = Color(0.31, 0.604, 0.337, 1)
+
+[node name="Wall28" type="StaticBody3D" parent="."]
+position = Vector3(-10, 0, 8)
+script = ExtResource("1")
+size = Vector3(0.5, 2.61, 12.5)
+color = Color(0.31, 0.604, 0.337, 1)
+
+[node name="Wall29" type="StaticBody3D" parent="."]
+position = Vector3(-6, 0, -10)
+script = ExtResource("1")
+size = Vector3(0.5, 2.61, 8.5)
+color = Color(0.31, 0.604, 0.337, 1)
+
+[node name="Wall30" type="StaticBody3D" parent="."]
+position = Vector3(-6, 0, 8)
+script = ExtResource("1")
+size = Vector3(0.5, 2.61, 4.5)
+color = Color(0.31, 0.604, 0.337, 1)
+
+[node name="Wall31" type="StaticBody3D" parent="."]
+position = Vector3(-6, 0, 16)
+script = ExtResource("1")
+size = Vector3(0.5, 2.61, 4.5)
+color = Color(0.31, 0.604, 0.337, 1)
+
+[node name="Wall32" type="StaticBody3D" parent="."]
+position = Vector3(-2, 0, -12)
+script = ExtResource("1")
+size = Vector3(0.5, 2.61, 4.5)
+color = Color(0.31, 0.604, 0.337, 1)
+
+[node name="Wall33" type="StaticBody3D" parent="."]
+position = Vector3(-2, 0, 12)
+script = ExtResource("1")
+size = Vector3(0.5, 2.61, 4.5)
+color = Color(0.31, 0.604, 0.337, 1)
+
+[node name="Wall34" type="StaticBody3D" parent="."]
+position = Vector3(2, 0, -2)
+script = ExtResource("1")
+size = Vector3(0.5, 2.61, 16.5)
+color = Color(0.31, 0.604, 0.337, 1)
+
+[node name="Wall35" type="StaticBody3D" parent="."]
+position = Vector3(2, 0, 16)
+script = ExtResource("1")
+size = Vector3(0.5, 2.61, 4.5)
+color = Color(0.31, 0.604, 0.337, 1)
+
+[node name="Wall36" type="StaticBody3D" parent="."]
+position = Vector3(6, 0, -16)
+script = ExtResource("1")
+size = Vector3(0.5, 2.61, 4.5)
+color = Color(0.31, 0.604, 0.337, 1)
+
+[node name="Wall37" type="StaticBody3D" parent="."]
+position = Vector3(6, 0, -4)
+script = ExtResource("1")
+size = Vector3(0.5, 2.61, 4.5)
+color = Color(0.31, 0.604, 0.337, 1)
+
+[node name="Wall38" type="StaticBody3D" parent="."]
+position = Vector3(6, 0, 12)
+script = ExtResource("1")
+size = Vector3(0.5, 2.61, 4.5)
+color = Color(0.31, 0.604, 0.337, 1)
+
+[node name="Wall39" type="StaticBody3D" parent="."]
+position = Vector3(10, 0, -12)
+script = ExtResource("1")
+size = Vector3(0.5, 2.61, 4.5)
+color = Color(0.31, 0.604, 0.337, 1)
+
+[node name="Wall40" type="StaticBody3D" parent="."]
+position = Vector3(10, 0, 2)
+script = ExtResource("1")
+size = Vector3(0.5, 2.61, 8.5)
+color = Color(0.31, 0.604, 0.337, 1)
+
+[node name="Wall41" type="StaticBody3D" parent="."]
+position = Vector3(14, 0, -12)
+script = ExtResource("1")
+size = Vector3(0.5, 2.61, 12.5)
+color = Color(0.31, 0.604, 0.337, 1)
+
+[node name="Wall42" type="StaticBody3D" parent="."]
+position = Vector3(14, 0, 8)
+script = ExtResource("1")
+size = Vector3(0.5, 2.61, 4.5)
+color = Color(0.31, 0.604, 0.337, 1)
+
+[node name="Wall43" type="StaticBody3D" parent="."]
+position = Vector3(18, 0, 0)
+script = ExtResource("1")
+size = Vector3(0.5, 2.61, 36.5)
+color = Color(0.31, 0.604, 0.337, 1)
+
+[node name="Goal" type="StaticBody3D" parent="."]
+script = ExtResource("1")
+size = Vector3(1, 1, 1)
+color = Color(0.949, 0.757, 0.306, 1)
+
+[node name="GatePostLeft" type="StaticBody3D" parent="."]
+position = Vector3(-2.25, 0, 18)
+script = ExtResource("1")
+size = Vector3(0.5, 4, 0.52)
+color = Color(0.235, 0.478, 0.263, 1)
+
+[node name="GatePostRight" type="StaticBody3D" parent="."]
+position = Vector3(2.25, 0, 18)
+script = ExtResource("1")
+size = Vector3(0.5, 4, 0.52)
+color = Color(0.235, 0.478, 0.263, 1)
+
+[node name="GateBeam" type="StaticBody3D" parent="."]
+position = Vector3(0, 3.4, 18)
+script = ExtResource("1")
+size = Vector3(4, 0.6, 0.5)
+color = Color(0.235, 0.478, 0.263, 1)
+
+[node name="Sign" type="Label3D" parent="."]
+position = Vector3(0, 4.5, 18.1)
+pixel_size = 0.01
+double_sided = false
+modulate = Color(1, 1, 1, 1)
+text = "Labyrinth"
+font_size = 96
+outline_size = 24
+visibility_range_end = 90.0

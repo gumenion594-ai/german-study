@@ -1,0 +1,32 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://city/block.gd" id="1"]
+
+[node name="Supermarket" type="Node3D"]
+
+[node name="Body" type="StaticBody3D" parent="."]
+script = ExtResource("1")
+size = Vector3(30, 7, 20)
+color = Color(0.424, 0.702, 0.424, 1)
+
+[node name="Roof" type="StaticBody3D" parent="."]
+position = Vector3(0, 7, 0)
+script = ExtResource("1")
+size = Vector3(30, 0.4, 20)
+color = Color(0.294, 0.49, 0.294, 1)
+
+[node name="Door" type="StaticBody3D" parent="."]
+position = Vector3(0, 0, 10)
+script = ExtResource("1")
+size = Vector3(5, 2.4, 0.2)
+color = Color(0.29, 0.231, 0.196, 1)
+
+[node name="Sign" type="Label3D" parent="."]
+position = Vector3(0, 3.6, 10.06)
+pixel_size = 0.014
+double_sided = false
+modulate = Color(1, 1, 1, 1)
+text = "Supermarkt"
+font_size = 96
+outline_size = 24
+visibility_range_end = 90.0

@@ -1,0 +1,496 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://city/block.gd" id="1"]
+
+[node name="Park" type="Node3D"]
+
+[node name="Lawn" type="StaticBody3D" parent="."]
+script = ExtResource("1")
+size = Vector3(90, 0.03, 40)
+color = Color(0.514, 0.761, 0.455, 1)
+solid = false
+
+[node name="Pond" type="StaticBody3D" parent="."]
+position = Vector3(12, 0, -1)
+script = ExtResource("1")
+size = Vector3(26, 0.06, 11)
+color = Color(0.435, 0.718, 0.839, 1)
+solid = false
+
+[node name="Trunk1" type="StaticBody3D" parent="."]
+position = Vector3(-25.4, 0, -15.9)
+script = ExtResource("1")
+size = Vector3(0.5, 2.86, 0.5)
+color = Color(0.478, 0.353, 0.243, 1)
+
+[node name="Leaves1" type="StaticBody3D" parent="."]
+position = Vector3(-25.4, 2.86, -15.9)
+script = ExtResource("1")
+size = Vector3(3.9, 3.64, 3.9)
+color = Color(0.373, 0.62, 0.333, 1)
+solid = false
+
+[node name="Trunk2" type="StaticBody3D" parent="."]
+position = Vector3(21.6, 0, 16.1)
+script = ExtResource("1")
+size = Vector3(0.5, 1.98, 0.5)
+color = Color(0.478, 0.353, 0.243, 1)
+
+[node name="Leaves2" type="StaticBody3D" parent="."]
+position = Vector3(21.6, 1.98, 16.1)
+script = ExtResource("1")
+size = Vector3(2.7, 2.52, 2.7)
+color = Color(0.373, 0.62, 0.333, 1)
+solid = false
+
+[node name="Trunk3" type="StaticBody3D" parent="."]
+position = Vector3(-6.4, 0, 17.5)
+script = ExtResource("1")
+size = Vector3(0.5, 1.98, 0.5)
+color = Color(0.478, 0.353, 0.243, 1)
+
+[node name="Leaves3" type="StaticBody3D" parent="."]
+position = Vector3(-6.4, 1.98, 17.5)
+script = ExtResource("1")
+size = Vector3(2.7, 2.52, 2.7)
+color = Color(0.373, 0.62, 0.333, 1)
+solid = false
+
+[node name="Trunk4" type="StaticBody3D" parent="."]
+position = Vector3(-31.6, 0, 4)
+script = ExtResource("1")
+size = Vector3(0.5, 1.98, 0.5)
+color = Color(0.478, 0.353, 0.243, 1)
+
+[node name="Leaves4" type="StaticBody3D" parent="."]
+position = Vector3(-31.6, 1.98, 4)
+script = ExtResource("1")
+size = Vector3(2.7, 2.52, 2.7)
+color = Color(0.373, 0.62, 0.333, 1)
+solid = false
+
+[node name="Trunk5" type="StaticBody3D" parent="."]
+position = Vector3(31.1, 0, -4.2)
+script = ExtResource("1")
+size = Vector3(0.5, 1.98, 0.5)
+color = Color(0.478, 0.353, 0.243, 1)
+
+[node name="Leaves5" type="StaticBody3D" parent="."]
+position = Vector3(31.1, 1.98, -4.2)
+script = ExtResource("1")
+size = Vector3(2.7, 2.52, 2.7)
+color = Color(0.373, 0.62, 0.333, 1)
+solid = false
+
+[node name="Trunk6" type="StaticBody3D" parent="."]
+position = Vector3(31.6, 0, -17)
+script = ExtResource("1")
+size = Vector3(0.5, 1.98, 0.5)
+color = Color(0.478, 0.353, 0.243, 1)
+
+[node name="Leaves6" type="StaticBody3D" parent="."]
+position = Vector3(31.6, 1.98, -17)
+script = ExtResource("1")
+size = Vector3(2.7, 2.52, 2.7)
+color = Color(0.373, 0.62, 0.333, 1)
+solid = false
+
+[node name="Trunk7" type="StaticBody3D" parent="."]
+position = Vector3(-41.5, 0, -13.4)
+script = ExtResource("1")
+size = Vector3(0.5, 2.42, 0.5)
+color = Color(0.478, 0.353, 0.243, 1)
+
+[node name="Leaves7" type="StaticBody3D" parent="."]
+position = Vector3(-41.5, 2.42, -13.4)
+script = ExtResource("1")
+size = Vector3(3.3, 3.08, 3.3)
+color = Color(0.373, 0.62, 0.333, 1)
+solid = false
+
+[node name="Trunk8" type="StaticBody3D" parent="."]
+position = Vector3(-32.3, 0, -4.5)
+script = ExtResource("1")
+size = Vector3(0.5, 1.98, 0.5)
+color = Color(0.478, 0.353, 0.243, 1)
+
+[node name="Leaves8" type="StaticBody3D" parent="."]
+position = Vector3(-32.3, 1.98, -4.5)
+script = ExtResource("1")
+size = Vector3(2.7, 2.52, 2.7)
+color = Color(0.373, 0.62, 0.333, 1)
+solid = false
+
+[node name="Trunk9" type="StaticBody3D" parent="."]
+position = Vector3(-37.9, 0, -6.9)
+script = ExtResource("1")
+size = Vector3(0.5, 2.42, 0.5)
+color = Color(0.478, 0.353, 0.243, 1)
+
+[node name="Leaves9" type="StaticBody3D" parent="."]
+position = Vector3(-37.9, 2.42, -6.9)
+script = ExtResource("1")
+size = Vector3(3.3, 3.08, 3.3)
+color = Color(0.373, 0.62, 0.333, 1)
+solid = false
+
+[node name="Trunk10" type="StaticBody3D" parent="."]
+position = Vector3(28.7, 0, 12.8)
+script = ExtResource("1")
+size = Vector3(0.5, 1.98, 0.5)
+color = Color(0.478, 0.353, 0.243, 1)
+
+[node name="Leaves10" type="StaticBody3D" parent="."]
+position = Vector3(28.7, 1.98, 12.8)
+script = ExtResource("1")
+size = Vector3(2.7, 2.52, 2.7)
+color = Color(0.373, 0.62, 0.333, 1)
+solid = false
+
+[node name="Trunk11" type="StaticBody3D" parent="."]
+position = Vector3(-7.4, 0, -3.5)
+script = ExtResource("1")
+size = Vector3(0.5, 2.86, 0.5)
+color = Color(0.478, 0.353, 0.243, 1)
+
+[node name="Leaves11" type="StaticBody3D" parent="."]
+position = Vector3(-7.4, 2.86, -3.5)
+script = ExtResource("1")
+size = Vector3(3.9, 3.64, 3.9)
+color = Color(0.373, 0.62, 0.333, 1)
+solid = false
+
+[node name="Trunk12" type="StaticBody3D" parent="."]
+position = Vector3(-27.4, 0, 0.7)
+script = ExtResource("1")
+size = Vector3(0.5, 2.42, 0.5)
+color = Color(0.478, 0.353, 0.243, 1)
+
+[node name="Leaves12" type="StaticBody3D" parent="."]
+position = Vector3(-27.4, 2.42, 0.7)
+script = ExtResource("1")
+size = Vector3(3.3, 3.08, 3.3)
+color = Color(0.373, 0.62, 0.333, 1)
+solid = false
+
+[node name="Trunk13" type="StaticBody3D" parent="."]
+position = Vector3(27.1, 0, 1)
+script = ExtResource("1")
+size = Vector3(0.5, 1.98, 0.5)
+color = Color(0.478, 0.353, 0.243, 1)
+
+[node name="Leaves13" type="StaticBody3D" parent="."]
+position = Vector3(27.1, 1.98, 1)
+script = ExtResource("1")
+size = Vector3(2.7, 2.52, 2.7)
+color = Color(0.373, 0.62, 0.333, 1)
+solid = false
+
+[node name="Trunk14" type="StaticBody3D" parent="."]
+position = Vector3(38.1, 0, -17.1)
+script = ExtResource("1")
+size = Vector3(0.5, 1.98, 0.5)
+color = Color(0.478, 0.353, 0.243, 1)
+
+[node name="Leaves14" type="StaticBody3D" parent="."]
+position = Vector3(38.1, 1.98, -17.1)
+script = ExtResource("1")
+size = Vector3(2.7, 2.52, 2.7)
+color = Color(0.373, 0.62, 0.333, 1)
+solid = false
+
+[node name="Trunk15" type="StaticBody3D" parent="."]
+position = Vector3(-38.6, 0, 5.1)
+script = ExtResource("1")
+size = Vector3(0.5, 2.42, 0.5)
+color = Color(0.478, 0.353, 0.243, 1)
+
+[node name="Leaves15" type="StaticBody3D" parent="."]
+position = Vector3(-38.6, 2.42, 5.1)
+script = ExtResource("1")
+size = Vector3(3.3, 3.08, 3.3)
+color = Color(0.373, 0.62, 0.333, 1)
+solid = false
+
+[node name="Trunk16" type="StaticBody3D" parent="."]
+position = Vector3(41.4, 0, -10.4)
+script = ExtResource("1")
+size = Vector3(0.5, 2.42, 0.5)
+color = Color(0.478, 0.353, 0.243, 1)
+
+[node name="Leaves16" type="StaticBody3D" parent="."]
+position = Vector3(41.4, 2.42, -10.4)
+script = ExtResource("1")
+size = Vector3(3.3, 3.08, 3.3)
+color = Color(0.373, 0.62, 0.333, 1)
+solid = false
+
+[node name="Trunk17" type="StaticBody3D" parent="."]
+position = Vector3(-10.6, 0, -16.4)
+script = ExtResource("1")
+size = Vector3(0.5, 1.98, 0.5)
+color = Color(0.478, 0.353, 0.243, 1)
+
+[node name="Leaves17" type="StaticBody3D" parent="."]
+position = Vector3(-10.6, 1.98, -16.4)
+script = ExtResource("1")
+size = Vector3(2.7, 2.52, 2.7)
+color = Color(0.373, 0.62, 0.333, 1)
+solid = false
+
+[node name="Trunk18" type="StaticBody3D" parent="."]
+position = Vector3(-23.7, 0, 14.1)
+script = ExtResource("1")
+size = Vector3(0.5, 2.86, 0.5)
+color = Color(0.478, 0.353, 0.243, 1)
+
+[node name="Leaves18" type="StaticBody3D" parent="."]
+position = Vector3(-23.7, 2.86, 14.1)
+script = ExtResource("1")
+size = Vector3(3.9, 3.64, 3.9)
+color = Color(0.373, 0.62, 0.333, 1)
+solid = false
+
+[node name="Trunk19" type="StaticBody3D" parent="."]
+position = Vector3(-24.2, 0, 4.8)
+script = ExtResource("1")
+size = Vector3(0.5, 2.42, 0.5)
+color = Color(0.478, 0.353, 0.243, 1)
+
+[node name="Leaves19" type="StaticBody3D" parent="."]
+position = Vector3(-24.2, 2.42, 4.8)
+script = ExtResource("1")
+size = Vector3(3.3, 3.08, 3.3)
+color = Color(0.373, 0.62, 0.333, 1)
+solid = false
+
+[node name="Trunk20" type="StaticBody3D" parent="."]
+position = Vector3(13.8, 0, -15.3)
+script = ExtResource("1")
+size = Vector3(0.5, 2.86, 0.5)
+color = Color(0.478, 0.353, 0.243, 1)
+
+[node name="Leaves20" type="StaticBody3D" parent="."]
+position = Vector3(13.8, 2.86, -15.3)
+script = ExtResource("1")
+size = Vector3(3.9, 3.64, 3.9)
+color = Color(0.373, 0.62, 0.333, 1)
+solid = false
+
+[node name="Trunk21" type="StaticBody3D" parent="."]
+position = Vector3(-18.9, 0, 15.1)
+script = ExtResource("1")
+size = Vector3(0.5, 2.86, 0.5)
+color = Color(0.478, 0.353, 0.243, 1)
+
+[node name="Leaves21" type="StaticBody3D" parent="."]
+position = Vector3(-18.9, 2.86, 15.1)
+script = ExtResource("1")
+size = Vector3(3.9, 3.64, 3.9)
+color = Color(0.373, 0.62, 0.333, 1)
+solid = false
+
+[node name="Trunk22" type="StaticBody3D" parent="."]
+position = Vector3(6.7, 0, 16)
+script = ExtResource("1")
+size = Vector3(0.5, 2.86, 0.5)
+color = Color(0.478, 0.353, 0.243, 1)
+
+[node name="Leaves22" type="StaticBody3D" parent="."]
+position = Vector3(6.7, 2.86, 16)
+script = ExtResource("1")
+size = Vector3(3.9, 3.64, 3.9)
+color = Color(0.373, 0.62, 0.333, 1)
+solid = false
+
+[node name="Trunk23" type="StaticBody3D" parent="."]
+position = Vector3(40.2, 0, 0.2)
+script = ExtResource("1")
+size = Vector3(0.5, 1.98, 0.5)
+color = Color(0.478, 0.353, 0.243, 1)
+
+[node name="Leaves23" type="StaticBody3D" parent="."]
+position = Vector3(40.2, 1.98, 0.2)
+script = ExtResource("1")
+size = Vector3(2.7, 2.52, 2.7)
+color = Color(0.373, 0.62, 0.333, 1)
+solid = false
+
+[node name="Trunk24" type="StaticBody3D" parent="."]
+position = Vector3(-29.6, 0, 7.4)
+script = ExtResource("1")
+size = Vector3(0.5, 2.42, 0.5)
+color = Color(0.478, 0.353, 0.243, 1)
+
+[node name="Leaves24" type="StaticBody3D" parent="."]
+position = Vector3(-29.6, 2.42, 7.4)
+script = ExtResource("1")
+size = Vector3(3.3, 3.08, 3.3)
+color = Color(0.373, 0.62, 0.333, 1)
+solid = false
+
+[node name="Trunk25" type="StaticBody3D" parent="."]
+position = Vector3(-0.2, 0, 15.7)
+script = ExtResource("1")
+size = Vector3(0.5, 2.42, 0.5)
+color = Color(0.478, 0.353, 0.243, 1)
+
+[node name="Leaves25" type="StaticBody3D" parent="."]
+position = Vector3(-0.2, 2.42, 15.7)
+script = ExtResource("1")
+size = Vector3(3.3, 3.08, 3.3)
+color = Color(0.373, 0.62, 0.333, 1)
+solid = false
+
+[node name="Trunk26" type="StaticBody3D" parent="."]
+position = Vector3(-16.7, 0, -5.9)
+script = ExtResource("1")
+size = Vector3(0.5, 2.42, 0.5)
+color = Color(0.478, 0.353, 0.243, 1)
+
+[node name="Leaves26" type="StaticBody3D" parent="."]
+position = Vector3(-16.7, 2.42, -5.9)
+script = ExtResource("1")
+size = Vector3(3.3, 3.08, 3.3)
+color = Color(0.373, 0.62, 0.333, 1)
+solid = false
+
+[node name="Trunk27" type="StaticBody3D" parent="."]
+position = Vector3(-23.2, 0, -6.9)
+script = ExtResource("1")
+size = Vector3(0.5, 2.42, 0.5)
+color = Color(0.478, 0.353, 0.243, 1)
+
+[node name="Leaves27" type="StaticBody3D" parent="."]
+position = Vector3(-23.2, 2.42, -6.9)
+script = ExtResource("1")
+size = Vector3(3.3, 3.08, 3.3)
+color = Color(0.373, 0.62, 0.333, 1)
+solid = false
+
+[node name="Trunk28" type="StaticBody3D" parent="."]
+position = Vector3(19.7, 0, -17.9)
+script = ExtResource("1")
+size = Vector3(0.5, 1.98, 0.5)
+color = Color(0.478, 0.353, 0.243, 1)
+
+[node name="Leaves28" type="StaticBody3D" parent="."]
+position = Vector3(19.7, 1.98, -17.9)
+script = ExtResource("1")
+size = Vector3(2.7, 2.52, 2.7)
+color = Color(0.373, 0.62, 0.333, 1)
+solid = false
+
+[node name="Trunk29" type="StaticBody3D" parent="."]
+position = Vector3(31.5, 0, 6.6)
+script = ExtResource("1")
+size = Vector3(0.5, 1.98, 0.5)
+color = Color(0.478, 0.353, 0.243, 1)
+
+[node name="Leaves29" type="StaticBody3D" parent="."]
+position = Vector3(31.5, 1.98, 6.6)
+script = ExtResource("1")
+size = Vector3(2.7, 2.52, 2.7)
+color = Color(0.373, 0.62, 0.333, 1)
+solid = false
+
+[node name="Trunk30" type="StaticBody3D" parent="."]
+position = Vector3(-4.1, 0, -16.7)
+script = ExtResource("1")
+size = Vector3(0.5, 2.86, 0.5)
+color = Color(0.478, 0.353, 0.243, 1)
+
+[node name="Leaves30" type="StaticBody3D" parent="."]
+position = Vector3(-4.1, 2.86, -16.7)
+script = ExtResource("1")
+size = Vector3(3.9, 3.64, 3.9)
+color = Color(0.373, 0.62, 0.333, 1)
+solid = false
+
+[node name="Trunk31" type="StaticBody3D" parent="."]
+position = Vector3(-9.8, 0, 14.6)
+script = ExtResource("1")
+size = Vector3(0.5, 2.86, 0.5)
+color = Color(0.478, 0.353, 0.243, 1)
+
+[node name="Leaves31" type="StaticBody3D" parent="."]
+position = Vector3(-9.8, 2.86, 14.6)
+script = ExtResource("1")
+size = Vector3(3.9, 3.64, 3.9)
+color = Color(0.373, 0.62, 0.333, 1)
+solid = false
+
+[node name="Trunk32" type="StaticBody3D" parent="."]
+position = Vector3(-3.4, 0, 6.3)
+script = ExtResource("1")
+size = Vector3(0.5, 2.86, 0.5)
+color = Color(0.478, 0.353, 0.243, 1)
+
+[node name="Leaves32" type="StaticBody3D" parent="."]
+position = Vector3(-3.4, 2.86, 6.3)
+script = ExtResource("1")
+size = Vector3(3.9, 3.64, 3.9)
+color = Color(0.373, 0.62, 0.333, 1)
+solid = false
+
+[node name="Trunk33" type="StaticBody3D" parent="."]
+position = Vector3(-41.4, 0, 0.1)
+script = ExtResource("1")
+size = Vector3(0.5, 2.42, 0.5)
+color = Color(0.478, 0.353, 0.243, 1)
+
+[node name="Leaves33" type="StaticBody3D" parent="."]
+position = Vector3(-41.4, 2.42, 0.1)
+script = ExtResource("1")
+size = Vector3(3.3, 3.08, 3.3)
+color = Color(0.373, 0.62, 0.333, 1)
+solid = false
+
+[node name="Trunk34" type="StaticBody3D" parent="."]
+position = Vector3(30.7, 0, 17.1)
+script = ExtResource("1")
+size = Vector3(0.5, 2.86, 0.5)
+color = Color(0.478, 0.353, 0.243, 1)
+
+[node name="Leaves34" type="StaticBody3D" parent="."]
+position = Vector3(30.7, 2.86, 17.1)
+script = ExtResource("1")
+size = Vector3(3.9, 3.64, 3.9)
+color = Color(0.373, 0.62, 0.333, 1)
+solid = false
+
+[node name="Bench1" type="StaticBody3D" parent="."]
+position = Vector3(20, 0, 7.6)
+script = ExtResource("1")
+size = Vector3(2.4, 0.5, 0.7)
+color = Color(0.604, 0.435, 0.271, 1)
+
+[node name="Bench2" type="StaticBody3D" parent="."]
+position = Vector3(5, 0, 7.6)
+script = ExtResource("1")
+size = Vector3(2.4, 0.5, 0.7)
+color = Color(0.604, 0.435, 0.271, 1)
+
+[node name="Bench3" type="StaticBody3D" parent="."]
+position = Vector3(-22, 0, 7.6)
+script = ExtResource("1")
+size = Vector3(2.4, 0.5, 0.7)
+color = Color(0.604, 0.435, 0.271, 1)
+
+[node name="Bench4" type="StaticBody3D" parent="."]
+position = Vector3(20, 0, -9.6)
+script = ExtResource("1")
+size = Vector3(2.4, 0.5, 0.7)
+color = Color(0.604, 0.435, 0.271, 1)
+
+[node name="Bench5" type="StaticBody3D" parent="."]
+position = Vector3(5, 0, -9.6)
+script = ExtResource("1")
+size = Vector3(2.4, 0.5, 0.7)
+color = Color(0.604, 0.435, 0.271, 1)
+
+[node name="Bench6" type="StaticBody3D" parent="."]
+position = Vector3(-22, 0, -9.6)
+script = ExtResource("1")
+size = Vector3(2.4, 0.5, 0.7)
+color = Color(0.604, 0.435, 0.271, 1)

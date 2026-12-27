@@ -1,0 +1,32 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://city/block.gd" id="1"]
+
+[node name="Bank" type="Node3D"]
+
+[node name="Body" type="StaticBody3D" parent="."]
+script = ExtResource("1")
+size = Vector3(18, 11, 14)
+color = Color(0.561, 0.659, 0.639, 1)
+
+[node name="Roof" type="StaticBody3D" parent="."]
+position = Vector3(0, 11, 0)
+script = ExtResource("1")
+size = Vector3(18, 0.4, 14)
+color = Color(0.392, 0.459, 0.447, 1)
+
+[node name="Door" type="StaticBody3D" parent="."]
+position = Vector3(0, 0, 7)
+script = ExtResource("1")
+size = Vector3(3, 2.4, 0.2)
+color = Color(0.29, 0.231, 0.196, 1)
+
+[node name="Sign" type="Label3D" parent="."]
+position = Vector3(0, 3.6, 7.06)
+pixel_size = 0.01
+double_sided = false
+modulate = Color(1, 1, 1, 1)
+text = "Bank"
+font_size = 96
+outline_size = 24
+visibility_range_end = 90.0
