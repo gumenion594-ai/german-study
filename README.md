@@ -1,4 +1,10 @@
-# German Study: Omas Geburtstag
+# German Study
+
+The goal is an installable 3D game where you walk around, talk to people and use things to learn German. The plan is in [docs/game-plan.md](docs/game-plan.md).
+
+What is in the repo today is a 2D browser prototype, described below.
+
+## Prototype: Omas Geburtstag
 
 A browser game that teaches beginner German (A1). You arrive in the small town of Kleinbach on the day Grandma Hilde turns eighty. To get her party ready you talk to people, order at the bakery, buy apples, ask about trains and invite guests, all in German.
 
