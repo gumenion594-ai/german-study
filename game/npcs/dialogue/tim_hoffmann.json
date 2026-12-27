@@ -1,0 +1,206 @@
+{
+	"first_meeting": {
+		"de": "Oh, äh, hallo. Tim. Also, ich heiße Tim. Ich programmiere hier im Büro. Tut mir leid, ich rede sonst eher mit Computern.",
+		"en": "Oh, er, hello. Tim. I mean, my name is Tim. I'm a programmer here at the office. Sorry, I usually talk to computers."
+	},
+	"greetings": [
+		{
+			"de": "Ah, hallo … noch mal. Ich hatte mir sogar überlegt, was ich sagen könnte.",
+			"en": "Ah, hello … again. I had even thought about what I could say."
+		},
+		{
+			"de": "Hi. Moment, ich muss kurz … speichern. So, jetzt bin ich da.",
+			"en": "Hi. Hang on, I just need to … save. Right, now I'm here."
+		},
+		{
+			"de": "Oh! Du hast mich erschreckt. Im guten Sinne, meine ich.",
+			"en": "Oh! You startled me. In a good way, I mean."
+		}
+	],
+	"talks": [
+		{
+			"topic": "a stubborn bug",
+			"line": {
+				"de": "Ich habe drei Tage nach einem Fehler gesucht. Am Ende war es ein einziges Komma, das an der falschen Stelle stand.",
+				"en": "I spent three days looking for a bug. In the end it was a single comma that was in the wrong place."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Drei Tage? Ich wäre verrückt geworden.",
+						"en": "Three days? I'd have gone mad."
+					},
+					"answer": {
+						"de": "Bin ich auch, am zweiten Tag. Dann habe ich das Problem meiner Zimmerpflanze erklärt, und plötzlich war alles klar.",
+						"en": "I did, on the second day. Then I explained the problem to my house plant, and suddenly everything was clear."
+					}
+				},
+				{
+					"say": {
+						"de": "Im Deutschen sind Kommas auch schwer.",
+						"en": "Commas are hard in German too."
+					},
+					"answer": {
+						"de": "Stimmt, aber wenn man im Deutschen eins vergisst, stürzt wenigstens nicht die Buchhaltung ab.",
+						"en": "True, but if you forget one in German, at least the accounting department doesn't crash."
+					}
+				}
+			]
+		},
+		{
+			"topic": "small talk",
+			"line": {
+				"de": "Ich habe gelesen, dass man beim Small Talk über das Wetter reden soll. Also: Es ist … Wetter. War das jetzt richtig?",
+				"en": "I read that you're supposed to talk about the weather when making small talk. So: there is … weather. Was that right?"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Fast perfekt. Sag, wie du es findest.",
+						"en": "Almost perfect. Say how you find it."
+					},
+					"answer": {
+						"de": "Okay. Ich finde das Wetter … ausreichend. Oh, das hat sich gut angefühlt. Ich glaube, ich werde besser.",
+						"en": "Okay. I find the weather … sufficient. Oh, that felt good. I think I'm getting better."
+					}
+				},
+				{
+					"say": {
+						"de": "Wir können auch einfach schweigen.",
+						"en": "We can also just be silent."
+					},
+					"answer": {
+						"de": "Wirklich? Das ist das netteste Angebot, das mir diese Woche jemand gemacht hat.",
+						"en": "Really? That's the nicest offer anyone has made me this week."
+					}
+				}
+			]
+		},
+		{
+			"topic": "chess with the librarian",
+			"line": {
+				"de": "Donnerstags spiele ich mit Dr. von Arnsberg Schach. Er braucht für jeden Zug zehn Minuten und für jede Beleidigung ein Zitat.",
+				"en": "On Thursdays I play chess with Dr von Arnsberg. He needs ten minutes for every move and a quotation for every insult."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Verstehst du alles, was er sagt?",
+						"en": "Do you understand everything he says?"
+					},
+					"answer": {
+						"de": "Ungefähr sechzig Prozent. Den Rest schlage ich zu Hause nach. So habe ich gelernt, was „Saumseligkeit“ bedeutet.",
+						"en": "About sixty per cent. I look up the rest at home. That's how I learned what \"Saumseligkeit\" (dilatoriness) means."
+					}
+				},
+				{
+					"say": {
+						"de": "Lässt du ihn manchmal gewinnen?",
+						"en": "Do you sometimes let him win?"
+					},
+					"answer": {
+						"de": "Niemals! Er würde es merken und wäre zutiefst gekränkt. Außerdem gewinnt er oft genug von allein.",
+						"en": "Never! He would notice and be deeply hurt. Besides, he wins often enough on his own."
+					}
+				}
+			]
+		},
+		{
+			"topic": "talking to strangers",
+			"line": {
+				"de": "Wenn das Telefon klingelt, warte ich, bis es aufhört, und schreibe dann eine Nachricht: „Hast du angerufen?“",
+				"en": "When the phone rings, I wait until it stops and then write a message: \"Did you call?\""
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Das mache ich genauso!",
+						"en": "I do exactly the same!"
+					},
+					"answer": {
+						"de": "Ernsthaft? Ich dachte, ich wäre der Einzige. Wir sollten einen Verein gründen. Ohne Treffen, natürlich.",
+						"en": "Seriously? I thought I was the only one. We should found a club. Without any meetings, of course."
+					}
+				},
+				{
+					"say": {
+						"de": "Hast du Angst vor dem Telefonieren?",
+						"en": "Are you afraid of phone calls?"
+					},
+					"answer": {
+						"de": "Angst ist ein großes Wort. Aber man kann ein Gespräch eben nicht noch einmal bearbeiten, bevor man es abschickt.",
+						"en": "Fear is a big word. But you just can't edit a conversation again before you send it."
+					}
+				}
+			]
+		},
+		{
+			"topic": "a robot",
+			"line": {
+				"de": "Ich baue in meiner Freizeit einen Roboter, der Kaffee ans Bett bringen soll. Bisher bringt er vor allem den Teppich in Gefahr.",
+				"en": "In my free time I'm building a robot that is supposed to bring coffee to my bed. So far it mainly endangers the carpet."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Kann er sonst noch etwas?",
+						"en": "Can it do anything else?"
+					},
+					"answer": {
+						"de": "Er sagt „Entschuldigung“, wenn er gegen die Wand fährt. Darauf bin ich ehrlich gesagt ziemlich stolz.",
+						"en": "It says \"sorry\" when it drives into the wall. To be honest, I'm quite proud of that."
+					}
+				},
+				{
+					"say": {
+						"de": "Steh doch einfach auf und hol dir den Kaffee.",
+						"en": "Just get up and fetch the coffee."
+					},
+					"answer": {
+						"de": "Technisch gesehen wäre das effizienter. Aber dann hätte ich ja kein Projekt mehr.",
+						"en": "Technically that would be more efficient. But then I wouldn't have a project any more."
+					}
+				}
+			]
+		},
+		{
+			"topic": "dancing by mistake",
+			"line": {
+				"de": "Meine Kollegen haben mich zu einer Feier eingeladen. Ich überlege seit Tagen, ob „vielleicht“ eine höfliche Absage ist.",
+				"en": "My colleagues have invited me to a party. I've been wondering for days whether \"maybe\" is a polite way of saying no."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Geh hin! Du kannst ja früher gehen.",
+						"en": "Go! You can always leave early."
+					},
+					"answer": {
+						"de": "Eine Rückzugsstrategie! Daran hatte ich gar nicht gedacht. Gut, dann bleibe ich genau vierzig Minuten.",
+						"en": "An exit strategy! I hadn't thought of that at all. Good, then I'll stay for exactly forty minutes."
+					}
+				},
+				{
+					"say": {
+						"de": "Sag ehrlich, dass du nicht möchtest.",
+						"en": "Say honestly that you don't want to."
+					},
+					"answer": {
+						"de": "Das wäre das Einfachste. Das Problem ist nur: Ein kleiner Teil von mir möchte doch.",
+						"en": "That would be the simplest thing. The only problem is: a small part of me does want to go."
+					}
+				}
+			]
+		}
+	],
+	"goodbyes": [
+		{
+			"de": "Okay, dann … Programm beendet. Ich meine: Tschüss.",
+			"en": "Okay, then … program terminated. I mean: bye."
+		},
+		{
+			"de": "Das war ein gutes Gespräch. Glaube ich. Oder? Tschüss!",
+			"en": "That was a good conversation. I think. Wasn't it? Bye!"
+		}
+	]
+}

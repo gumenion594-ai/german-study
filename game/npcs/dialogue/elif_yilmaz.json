@@ -1,0 +1,206 @@
+{
+	"first_meeting": {
+		"de": "Guten Tag, ich bin Elif Yılmaz, die Ärztin hier in der Praxis. Keine Sorge, Sie müssen nicht krank sein, um mit mir zu sprechen.",
+		"en": "Hello, I'm Elif Yılmaz, the doctor at this practice. Don't worry, you don't have to be ill to talk to me."
+	},
+	"greetings": [
+		{
+			"de": "Guten Tag. Sie sehen besser aus als beim letzten Mal.",
+			"en": "Hello. You look better than last time."
+		},
+		{
+			"de": "Schön, Sie zu sehen. Wie fühlen Sie sich heute?",
+			"en": "Nice to see you. How are you feeling today?"
+		},
+		{
+			"de": "Hallo. Ich habe gerade fünf Minuten, das ist selten.",
+			"en": "Hello. I happen to have five minutes, which is rare."
+		}
+	],
+	"talks": [
+		{
+			"topic": "a check-up",
+			"line": {
+				"de": "Viele Patienten kommen erst, wenn sie die Schmerzen nicht mehr aushalten. Dabei wäre es einfacher, sich früher zu melden. Wie ist das bei Ihnen?",
+				"en": "Many patients only come when they can't bear the pain any longer. Yet it would be easier to get in touch sooner. What about you?"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Ich warte auch immer zu lange.",
+						"en": "I always wait too long as well."
+					},
+					"answer": {
+						"de": "Dann merken Sie sich eine einfache Regel: Wenn etwas länger als eine Woche dauert, machen Sie einen Termin.",
+						"en": "Then remember a simple rule: if something lasts longer than a week, make an appointment."
+					}
+				},
+				{
+					"say": {
+						"de": "Ich gehe regelmäßig zur Vorsorge.",
+						"en": "I go for regular check-ups."
+					},
+					"answer": {
+						"de": "Vorbildlich. Wenn alle so wären, hätte ich pünktlich Feierabend.",
+						"en": "Exemplary. If everyone were like that, I'd finish work on time."
+					}
+				}
+			]
+		},
+		{
+			"topic": "sleep",
+			"line": {
+				"de": "Die häufigste Frage in dieser Woche war, warum man nachts nicht schlafen kann. Meistens liegt die Antwort neben dem Kopfkissen und leuchtet.",
+				"en": "The most common question this week was why people can't sleep at night. Usually the answer is lying next to the pillow, glowing."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Sie meinen das Handy?",
+						"en": "You mean the phone?"
+					},
+					"answer": {
+						"de": "Genau. Legen Sie es eine Stunde vor dem Schlafengehen in ein anderes Zimmer. Die Nachrichten sind morgen auch noch da.",
+						"en": "Exactly. Put it in another room an hour before you go to bed. The messages will still be there tomorrow."
+					}
+				},
+				{
+					"say": {
+						"de": "Bei mir ist es der Stress.",
+						"en": "With me it's stress."
+					},
+					"answer": {
+						"de": "Dann schreiben Sie abends auf, was Sie morgen erledigen müssen. Was auf dem Papier steht, muss der Kopf nicht mehr festhalten.",
+						"en": "Then write down in the evening what you have to do tomorrow. Your head no longer needs to hold on to what is on paper."
+					}
+				}
+			]
+		},
+		{
+			"topic": "colds",
+			"line": {
+				"de": "Zurzeit ist die halbe Stadt erkältet. Alle verlangen Antibiotika, obwohl die gegen Viren überhaupt nicht helfen.",
+				"en": "Half the town has a cold at the moment. Everyone demands antibiotics, although they don't help against viruses at all."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Was hilft dann wirklich?",
+						"en": "What does help, then?"
+					},
+					"answer": {
+						"de": "Ruhe, viel trinken und etwas Geduld. Mit Medikamenten dauert eine Erkältung sieben Tage, ohne eine Woche.",
+						"en": "Rest, plenty to drink and a little patience. With medicine a cold lasts seven days, without it a week."
+					}
+				},
+				{
+					"say": {
+						"de": "Meine Großmutter schwört auf Hühnersuppe.",
+						"en": "My grandmother swears by chicken soup."
+					},
+					"answer": {
+						"de": "Ihre Großmutter hat recht. Die Suppe wärmt, und jemand kümmert sich um einen. Beides ist gute Medizin.",
+						"en": "Your grandmother is right. The soup is warming, and somebody looks after you. Both are good medicine."
+					}
+				}
+			]
+		},
+		{
+			"topic": "why medicine",
+			"line": {
+				"de": "Als Kind habe ich meine Puppen operiert. Meine Mutter fand überall Watte und war davon weniger begeistert als ich.",
+				"en": "As a child I operated on my dolls. My mother found cotton wool everywhere and was less thrilled about it than I was."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Wollten Sie schon immer Ärztin werden?",
+						"en": "Did you always want to be a doctor?"
+					},
+					"answer": {
+						"de": "Ja, obwohl ich zwischendurch an Astronomie gedacht habe. Heute reicht mir ein Fernrohr auf dem Balkon.",
+						"en": "Yes, although I thought about astronomy for a while. Today a telescope on the balcony is enough for me."
+					}
+				},
+				{
+					"say": {
+						"de": "Haben die Puppen überlebt?",
+						"en": "Did the dolls survive?"
+					},
+					"answer": {
+						"de": "Alle bis auf eine. Sie dient heute noch als Warnung vor zu viel Ehrgeiz.",
+						"en": "All but one. To this day she serves as a warning against too much ambition."
+					}
+				}
+			]
+		},
+		{
+			"topic": "bad handwriting",
+			"line": {
+				"de": "Man sagt, Ärzte hätten eine schreckliche Schrift. Ich bemühe mich wirklich, aber selbst Amina kann meine Notizen nicht immer entziffern.",
+				"en": "They say doctors have terrible handwriting. I really make an effort, but even Amina can't always decipher my notes."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Schreiben Sie doch am Computer.",
+						"en": "Why not write on the computer?"
+					},
+					"answer": {
+						"de": "Das tue ich inzwischen. Seitdem gibt es weniger Missverständnisse, aber leider auch weniger zu lachen.",
+						"en": "I do that now. Since then there have been fewer misunderstandings, but sadly also less to laugh about."
+					}
+				},
+				{
+					"say": {
+						"de": "Ist deshalb schon mal etwas passiert?",
+						"en": "Has anything ever happened because of that?"
+					},
+					"answer": {
+						"de": "Nur einmal: Statt „Spaziergang“ las ein Patient „Sprudelbad“. Er war mit der Behandlung sehr zufrieden.",
+						"en": "Only once: instead of \"walk\" a patient read \"whirlpool bath\". He was very satisfied with the treatment."
+					}
+				}
+			]
+		},
+		{
+			"topic": "work and rest",
+			"line": {
+				"de": "Ich rate meinen Patienten jeden Tag, Pausen zu machen. Heute habe ich um vier Uhr gemerkt, dass ich selbst noch nichts gegessen hatte.",
+				"en": "I advise my patients every day to take breaks. Today at four o'clock I noticed that I hadn't eaten anything myself."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Dann sollten Sie jetzt etwas essen.",
+						"en": "Then you should eat something now."
+					},
+					"answer": {
+						"de": "Einverstanden. Es tut gut, wenn auch einmal jemand auf mich aufpasst.",
+						"en": "Agreed. It does me good when somebody looks after me for once."
+					}
+				},
+				{
+					"say": {
+						"de": "Bringt Ihr Mann Ihnen nichts vorbei?",
+						"en": "Doesn't your husband bring you anything?"
+					},
+					"answer": {
+						"de": "Doch, er bringt mir gern Döner. Ich habe ihn inzwischen zu einem mit mehr Gemüse überredet.",
+						"en": "He does, he likes bringing me döner. I've since talked him into one with more vegetables."
+					}
+				}
+			]
+		}
+	],
+	"goodbyes": [
+		{
+			"de": "Passen Sie auf sich auf. Das ist eine ärztliche Anweisung.",
+			"en": "Take care of yourself. That's doctor's orders."
+		},
+		{
+			"de": "Auf Wiedersehen, und trinken Sie genug Wasser.",
+			"en": "Goodbye, and drink enough water."
+		}
+	]
+}

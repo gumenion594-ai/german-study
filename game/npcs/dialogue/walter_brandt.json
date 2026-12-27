@@ -1,0 +1,206 @@
+{
+	"first_meeting": {
+		"de": "Ah. Sie haben mich gefunden, noch bevor Sie mich gesucht haben. Brandt ist mein Name. Ich hüte das Labyrinth, oder es hütet mich.",
+		"en": "Ah. You found me before you even looked for me. Brandt is my name. I guard the maze, or it guards me."
+	},
+	"greetings": [
+		{
+			"de": "Sie kommen aus der Richtung, aus der ich Sie erwartet habe.",
+			"en": "You come from the direction I expected you from."
+		},
+		{
+			"de": "Schon wieder da? Oder waren Sie nie ganz fort?",
+			"en": "Back already? Or were you never quite gone?"
+		},
+		{
+			"de": "Guten Tag. Welche Frage haben Sie heute mitgebracht?",
+			"en": "Good day. Which question have you brought along today?"
+		}
+	],
+	"talks": [
+		{
+			"topic": "a riddle about a river",
+			"line": {
+				"de": "Ein Rätsel gefällig? Es hat ein Bett und schläft doch nie, es hat einen Mund und spricht doch nie.",
+				"en": "Care for a riddle? It has a bed yet never sleeps, it has a mouth yet never speaks."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Ein Fluss!",
+						"en": "A river!"
+					},
+					"answer": {
+						"de": "Vortrefflich. Der Fluss findet übrigens auch ohne Karte ans Ziel. Es genügt ihm, nicht stehen zu bleiben.",
+						"en": "Splendid. The river, incidentally, also reaches its destination without a map. It is enough for it not to stand still."
+					}
+				},
+				{
+					"say": {
+						"de": "Ich gebe auf.",
+						"en": "I give up."
+					},
+					"answer": {
+						"de": "Dabei stehen Sie so kurz davor! Es fließt. Und seine Mündung ist gemeint, wenn ich vom Mund spreche.",
+						"en": "And yet you're so close! It flows. And when I speak of its mouth, I mean where it meets the sea."
+					}
+				}
+			]
+		},
+		{
+			"topic": "finding the way",
+			"line": {
+				"de": "Die einen gehen ins Labyrinth, um den Ausgang zu finden, die anderen, um eine Weile nicht gefunden zu werden. Zu welchen zählen Sie sich?",
+				"en": "Some people enter the maze to find the exit, others in order not to be found for a while. Which do you count yourself among?"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Ich will den Ausgang finden.",
+						"en": "I want to find the exit."
+					},
+					"answer": {
+						"de": "Dann lassen Sie die rechte Hand stets an der Hecke. Der Weg wird länger, doch verirren kann man sich so kaum.",
+						"en": "Then keep your right hand on the hedge at all times. The way gets longer, but you can hardly get lost like that."
+					}
+				},
+				{
+					"say": {
+						"de": "Manchmal möchte ich verschwinden.",
+						"en": "Sometimes I'd like to disappear."
+					},
+					"answer": {
+						"de": "Das kennt wohl jeder. In der Mitte steht eine Bank. Bleiben Sie, solange Sie wollen, nur kommen Sie bitte wieder heraus.",
+						"en": "Everyone knows that feeling, I suppose. There's a bench in the middle. Stay as long as you like, only please do come out again."
+					}
+				}
+			]
+		},
+		{
+			"topic": "former profession",
+			"line": {
+				"de": "Man hält mich hier für geheimnisvoll. In Wahrheit war ich siebenunddreißig Jahre lang Steuerprüfer. Dagegen ist ein Labyrinth geradezu übersichtlich.",
+				"en": "People here think I'm mysterious. In truth I was a tax inspector for thirty-seven years. Compared with that, a maze is positively straightforward."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Das hätte ich nie gedacht!",
+						"en": "I'd never have thought that!"
+					},
+					"answer": {
+						"de": "So geht es den meisten. Wer in Rätseln spricht, wird selten nach seinem Lebenslauf gefragt.",
+						"en": "Most people feel that way. If you speak in riddles, you are seldom asked for your CV."
+					}
+				},
+				{
+					"say": {
+						"de": "Vermissen Sie die Zahlen?",
+						"en": "Do you miss the numbers?"
+					},
+					"answer": {
+						"de": "Gelegentlich zähle ich die Hecken. Es sind jedes Mal andere, was mich früher um den Verstand gebracht hätte.",
+						"en": "Occasionally I count the hedges. The number is different each time, which would once have driven me out of my mind."
+					}
+				}
+			]
+		},
+		{
+			"topic": "the lost visitor",
+			"line": {
+				"de": "Im vergangenen Herbst verbrachte ein Herr vier Stunden im Labyrinth, weil er sich weigerte, nach dem Weg zu fragen.",
+				"en": "Last autumn a gentleman spent four hours in the maze because he refused to ask for directions."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Wer war das?",
+						"en": "Who was it?"
+					},
+					"answer": {
+						"de": "Diskretion ist Ehrensache. Nur so viel: Er kennt sämtliche Abfahrtszeiten auswendig und besteht darauf, es sei Absicht gewesen.",
+						"en": "Discretion is a point of honour. Only this much: he knows every departure time by heart and insists that it was intentional."
+					}
+				},
+				{
+					"say": {
+						"de": "Und Sie haben ihm nicht geholfen?",
+						"en": "And you didn't help him?"
+					},
+					"answer": {
+						"de": "Ich habe Kaffee an die dritte Abzweigung gestellt. Hilfe nimmt mancher erst an, wenn sie nicht so heißt.",
+						"en": "I put coffee at the third turning. Some people only accept help when it isn't called that."
+					}
+				}
+			]
+		},
+		{
+			"topic": "a riddle about a shadow",
+			"line": {
+				"de": "Noch eines: Je weniger Licht im Rücken, desto blasser werde ich. Ich folge Ihnen überallhin, doch in der Dunkelheit lasse ich Sie allein.",
+				"en": "One more: the less light behind you, the paler I grow. I follow you everywhere, yet in the dark I leave you alone."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Mein Schatten.",
+						"en": "My shadow."
+					},
+					"answer": {
+						"de": "So ist es. Nehmen Sie es ihm nicht übel, im Dunkeln sieht er ja selbst nichts.",
+						"en": "So it is. Don't hold it against him, in the dark he can't see anything himself."
+					}
+				},
+				{
+					"say": {
+						"de": "Ein schlechter Freund?",
+						"en": "A bad friend?"
+					},
+					"answer": {
+						"de": "Eine Antwort, die besser ist als meine. Ich hatte lediglich an den Schatten gedacht.",
+						"en": "An answer better than mine. I had merely been thinking of your shadow."
+					}
+				}
+			]
+		},
+		{
+			"topic": "granddaughter in the maze",
+			"line": {
+				"de": "Meine Enkelin durchquert das Labyrinth in unter zwei Minuten. Ich habe sie im Verdacht, durch die Hecken zu kriechen.",
+				"en": "My granddaughter crosses the maze in under two minutes. I suspect her of crawling through the hedges."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Das ist doch geschummelt!",
+						"en": "But that's cheating!"
+					},
+					"answer": {
+						"de": "Mag sein. Womöglich hat sie aber als Einzige begriffen, dass Wände nur gelten, wenn alle an sie glauben.",
+						"en": "Perhaps. But possibly she alone has understood that walls only count if everybody believes in them."
+					}
+				},
+				{
+					"say": {
+						"de": "Haben Sie sie danach gefragt?",
+						"en": "Have you asked her about it?"
+					},
+					"answer": {
+						"de": "Selbstverständlich. Sie hatte Blätter im Haar und antwortete: „Berufsgeheimnis, Opa.“",
+						"en": "Naturally. She had leaves in her hair and answered: \"Trade secret, Grandpa.\""
+					}
+				}
+			]
+		}
+	],
+	"goodbyes": [
+		{
+			"de": "Gehen Sie nur. Jeder Weg führt irgendwohin, manche sogar nach Hause.",
+			"en": "Off you go. Every path leads somewhere, some even home."
+		},
+		{
+			"de": "Auf Wiedersehen. Und falls Sie sich verlaufen, grüßen Sie mich, sobald Sie wieder vorbeikommen.",
+			"en": "Goodbye. And if you get lost, say hello when you pass by again."
+		}
+	]
+}

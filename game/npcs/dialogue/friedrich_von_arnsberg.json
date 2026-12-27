@@ -1,0 +1,206 @@
+{
+	"first_meeting": {
+		"de": "Gestatten, von Arnsberg. Ich verwalte die hiesigen Bücherbestände, oder vielmehr: Die Bücher verwalten mich, und ich bilde mir ein, es verhielte sich umgekehrt.",
+		"en": "Allow me: von Arnsberg. I administer the local collection of books, or rather, the books administer me, and I flatter myself that it is the other way round."
+	},
+	"greetings": [
+		{
+			"de": "Ah, ein vertrautes Antlitz zwischen all den Buchrücken.",
+			"en": "Ah, a familiar countenance among all these spines."
+		},
+		{
+			"de": "Treten Sie näher, doch bitte ich um gedämpfte Schritte.",
+			"en": "Do come closer, but I must ask for muffled footsteps."
+		},
+		{
+			"de": "Sie kehren wieder. Das spricht für Sie, vielleicht sogar für mich.",
+			"en": "You return. That speaks for you, perhaps even for me."
+		}
+	],
+	"talks": [
+		{
+			"topic": "silence in the library",
+			"line": {
+				"de": "Die Stille, werter Gast, ist kein bloßes Fehlen von Lärm; sie ist ein Zustand, den es mit derselben Hingabe zu pflegen gilt wie einen alten Rosenstock.",
+				"en": "Silence, dear visitor, is no mere absence of noise; it is a condition to be tended with the same devotion as an old rose bush."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Und wenn jemand laut telefoniert?",
+						"en": "And if someone talks loudly on the phone?"
+					},
+					"answer": {
+						"de": "Dann erhebe ich eine Augenbraue. Genügt dies nicht, erhebe ich die zweite. Weiter musste ich in vierunddreißig Dienstjahren nicht gehen.",
+						"en": "Then I raise an eyebrow. Should that not suffice, I raise the second. In thirty-four years of service I have never had to go any further."
+					}
+				},
+				{
+					"say": {
+						"de": "Ist Ihnen die Stille nie zu viel?",
+						"en": "Is the silence never too much for you?"
+					},
+					"answer": {
+						"de": "Eine unverschämt kluge Frage. Bisweilen, gegen Abend, ertappe ich mich dabei, wie ich ein Buch fallen lasse, nur um etwas zu hören.",
+						"en": "An outrageously clever question. At times, towards evening, I catch myself dropping a book merely to hear something."
+					}
+				}
+			]
+		},
+		{
+			"topic": "an overdue book",
+			"line": {
+				"de": "Unlängst wurde ein Band zurückgegeben, dessen Leihfrist im Jahre 1987 abgelaufen war. Zwischen den Seiten fand sich ein gepresstes Kleeblatt.",
+				"en": "Recently a volume was returned whose loan period had expired in 1987. Between its pages there was a pressed clover leaf."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Musste jemand eine Strafe zahlen?",
+						"en": "Did somebody have to pay a fine?"
+					},
+					"answer": {
+						"de": "Die Mahngebühr hätte den Wert eines Kleinwagens überstiegen. Ich ließ Gnade vor Recht ergehen und behielt das Kleeblatt.",
+						"en": "The fine would have exceeded the value of a small car. I tempered justice with mercy and kept the clover leaf."
+					}
+				},
+				{
+					"say": {
+						"de": "Was für ein Buch war es?",
+						"en": "What book was it?"
+					},
+					"answer": {
+						"de": "Ausgerechnet ein Ratgeber wider die Vergesslichkeit. Die Wirklichkeit hat, wie man sieht, keinerlei Scheu vor plumpen Pointen.",
+						"en": "A guide to combating forgetfulness, of all things. Reality, as one can see, has no qualms whatsoever about crude punchlines."
+					}
+				}
+			]
+		},
+		{
+			"topic": "the genitive",
+			"line": {
+				"de": "Man trägt den Genitiv zu Grabe, und kaum jemand vergießt eine Träne. „Wegen dem Regen“, sagte neulich ein Student zu mir. Ich musste mich setzen.",
+				"en": "The genitive is being carried to its grave, and hardly anyone sheds a tear. \"Wegen dem Regen\", a student said to me the other day. I had to sit down."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Es heißt also „wegen des Regens“?",
+						"en": "So it should be \"wegen des Regens\"?"
+					},
+					"answer": {
+						"de": "Sie ahnen nicht, welche Wohltat Sie mir erweisen. Umgangssprachlich mag der Dativ hingehen, doch schön, wahrhaft schön, ist allein der Genitiv.",
+						"en": "You have no idea what a kindness you do me. In colloquial speech the dative may pass, but beautiful, truly beautiful, is the genitive alone."
+					}
+				},
+				{
+					"say": {
+						"de": "Sprache verändert sich eben.",
+						"en": "Language simply changes."
+					},
+					"answer": {
+						"de": "Gewiss, und Gletscher schmelzen eben. Das eine wie das andere darf man bei aller Einsicht doch bedauern.",
+						"en": "Certainly, and glaciers simply melt. For all one's understanding, one may surely regret the one as well as the other."
+					}
+				}
+			]
+		},
+		{
+			"topic": "chess with the programmer",
+			"line": {
+				"de": "Des Öfteren messe ich mich mit dem jungen Herrn Hoffmann im Schach. Er denkt in Algorithmen, ich in Niederlagen Napoleons; das Ergebnis ist überraschend ausgewogen.",
+				"en": "I frequently pit myself against young Mr Hoffmann at chess. He thinks in algorithms, I in Napoleon's defeats; the result is surprisingly balanced."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Wer hat zuletzt gewonnen?",
+						"en": "Who won last time?"
+					},
+					"answer": {
+						"de": "Er, wenngleich ich darauf hinweisen möchte, dass mich im entscheidenden Augenblick eine Fliege zutiefst beschäftigte.",
+						"en": "He did, although I should like to point out that at the decisive moment I was profoundly preoccupied by a fly."
+					}
+				},
+				{
+					"say": {
+						"de": "Sie sind also Freunde?",
+						"en": "So you are friends?"
+					},
+					"answer": {
+						"de": "Dieses Wort ist zwischen uns noch nie gefallen. Vermutlich ist genau das der Beweis.",
+						"en": "That word has never been uttered between us. Presumably that is precisely the proof."
+					}
+				}
+			]
+		},
+		{
+			"topic": "a novel never finished",
+			"line": {
+				"de": "In meiner Schreibtischschublade ruht ein Romanmanuskript, an dem ich seit zweiundzwanzig Jahren feile. Über den ersten Satz bin ich allerdings noch nicht recht hinausgelangt.",
+				"en": "In my desk drawer lies the manuscript of a novel I have been polishing for twenty-two years. Admittedly, I have not yet quite got beyond the first sentence."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Wie lautet der erste Satz?",
+						"en": "How does the first sentence go?"
+					},
+					"answer": {
+						"de": "„Es hätte alles auch ganz anders kommen können.“ Seither ist, Sie ahnen es, alles genau so gekommen.",
+						"en": "\"Everything could just as well have turned out quite differently.\" Since then, as you will have guessed, everything has turned out exactly as it did."
+					}
+				},
+				{
+					"say": {
+						"de": "Schreiben Sie doch einfach weiter!",
+						"en": "Just keep writing!"
+					},
+					"answer": {
+						"de": "„Einfach“! Sie reden, als wäre ein leeres Blatt kein Abgrund. Indes, vielleicht sollte ich tatsächlich einmal springen.",
+						"en": "\"Just\"! You speak as though a blank page were not an abyss. And yet, perhaps I really ought to jump for once."
+					}
+				}
+			]
+		},
+		{
+			"topic": "e-books",
+			"line": {
+				"de": "Man hat mir nahegelegt, elektronische Bücher anzuschaffen. Ich entgegnete, mir sei noch kein Gerät begegnet, dessen Geruch einen an die eigene Kindheit erinnere.",
+				"en": "It has been suggested to me that I acquire electronic books. I replied that I had yet to encounter a device whose smell reminds one of one's own childhood."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Aber sie sind praktisch auf Reisen.",
+						"en": "But they're handy when travelling."
+					},
+					"answer": {
+						"de": "Dem vermag ich nicht zu widersprechen. Ich reise freilich nur bis zum Park, und dorthin trage ich meinen Fontane gern selbst.",
+						"en": "I cannot contradict that. Then again, I travel only as far as the park, and there I gladly carry my Fontane myself."
+					}
+				},
+				{
+					"say": {
+						"de": "Haben Sie es je ausprobiert?",
+						"en": "Have you ever tried it?"
+					},
+					"answer": {
+						"de": "Einmal, im Verborgenen. Nach drei Seiten verlangte das Gerät nach Strom. Ein Buch hat dergleichen nie von mir verlangt.",
+						"en": "Once, in secret. After three pages the device demanded electricity. A book has never demanded anything of the kind from me."
+					}
+				}
+			]
+		}
+	],
+	"goodbyes": [
+		{
+			"de": "Leben Sie wohl, und mögen Ihre Lesezeichen niemals herausfallen.",
+			"en": "Farewell, and may your bookmarks never fall out."
+		},
+		{
+			"de": "Ich empfehle mich. Die Abteilung für Reiseliteratur bedarf meines Beistands.",
+			"en": "I take my leave. The travel literature section is in need of my assistance."
+		}
+	]
+}

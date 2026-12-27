@@ -1,0 +1,206 @@
+{
+	"first_meeting": {
+		"de": "Hi, ich bin Nina, die Trainerin hier. Bist du fit? Zeig mal: zehn Kniebeugen! War nur ein Witz. Fünf reichen.",
+		"en": "Hi, I'm Nina, the coach here. Are you fit? Show me: ten squats! Only joking. Five will do."
+	},
+	"greetings": [
+		{
+			"de": "Hey! Bereit für eine Runde?",
+			"en": "Hey! Ready for a lap?"
+		},
+		{
+			"de": "Da bist du ja! Zwei Minuten zu spät, das macht zwei Liegestütze!",
+			"en": "There you are! Two minutes late, that makes two push-ups!"
+		},
+		{
+			"de": "Hi! Hast du heute schon Sport gemacht?",
+			"en": "Hi! Have you done any sport today?"
+		}
+	],
+	"talks": [
+		{
+			"topic": "training",
+			"line": {
+				"de": "Wir trainieren dreimal pro Woche: Montag, Mittwoch und Freitag. Auch bei Regen. Regen ist nur Wasser!",
+				"en": "We train three times a week: Monday, Wednesday and Friday. Even when it rains. Rain is only water!"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Darf ich mitmachen?",
+						"en": "Can I join in?"
+					},
+					"answer": {
+						"de": "Ja, klar! Bring Sportschuhe und Wasser mit. Und keine Ausreden!",
+						"en": "Yes, of course! Bring trainers and water. And no excuses!"
+					}
+				},
+				{
+					"say": {
+						"de": "Ich bin nicht sehr sportlich.",
+						"en": "I'm not very sporty."
+					},
+					"answer": {
+						"de": "Noch nicht! „Noch nicht“ ist mein Lieblingswort. Okay, es sind zwei Wörter.",
+						"en": "Not yet! \"Not yet\" is my favourite word. Okay, it's two words."
+					}
+				}
+			]
+		},
+		{
+			"topic": "last match",
+			"line": {
+				"de": "Am Sonntag haben wir gegen den Nachbarort gespielt. Vier zu eins! Und in der letzten Minute haben wir noch einen Elfmeter bekommen.",
+				"en": "On Sunday we played against the neighbouring town. Four to one! And in the last minute we even got a penalty."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Herzlichen Glückwunsch!",
+						"en": "Congratulations!"
+					},
+					"answer": {
+						"de": "Danke! Die Mädchen haben super gekämpft. Ich habe so laut gerufen, dass meine Stimme zwei Tage lang weg war.",
+						"en": "Thanks! The girls fought brilliantly. I shouted so loudly that my voice was gone for two days."
+					}
+				},
+				{
+					"say": {
+						"de": "Habt ihr beim Elfmeter getroffen?",
+						"en": "Did you score the penalty?"
+					},
+					"answer": {
+						"de": "Nein, der Ball ist auf dem Dach vom Supermarkt gelandet. Da liegt er immer noch!",
+						"en": "No, the ball landed on the supermarket roof. It's still there!"
+					}
+				}
+			]
+		},
+		{
+			"topic": "losing",
+			"line": {
+				"de": "Weißt du, was ich gar nicht kann? Verlieren! Gestern habe ich gegen ein Kind Memory gespielt. Ich habe danach noch zwei Stunden geübt.",
+				"en": "Do you know what I can't do at all? Lose! Yesterday I played a memory game against a child. Afterwards I practised for two more hours."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Es ist doch nur ein Spiel.",
+						"en": "It's only a game."
+					},
+					"answer": {
+						"de": "„Nur ein Spiel“? Das sagen immer die, die verloren haben!",
+						"en": "\"Only a game\"? The people who say that are always the ones who lost!"
+					}
+				},
+				{
+					"say": {
+						"de": "Und wer gewinnt jetzt?",
+						"en": "And who wins now?"
+					},
+					"answer": {
+						"de": "Morgen ist die Revanche. Ich weiß jetzt, wo die Elefanten liegen.",
+						"en": "The rematch is tomorrow. Now I know where the elephants are."
+					}
+				}
+			]
+		},
+		{
+			"topic": "her knee",
+			"line": {
+				"de": "Früher habe ich in der zweiten Liga gespielt. Dann war mein Knie kaputt, und ich musste aufhören. Das war hart.",
+				"en": "I used to play in the second division. Then my knee was wrecked, and I had to stop. That was hard."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Vermisst du das Spielen?",
+						"en": "Do you miss playing?"
+					},
+					"answer": {
+						"de": "Ja, jeden Samstag. Aber wenn ein Mädchen aus meinem Team ihr erstes Tor schießt, schieße ich es auch ein bisschen.",
+						"en": "Yes, every Saturday. But when a girl in my team scores her first goal, I score it a little bit too."
+					}
+				},
+				{
+					"say": {
+						"de": "Tut es noch weh?",
+						"en": "Does it still hurt?"
+					},
+					"answer": {
+						"de": "Nur wenn das Wetter schlecht wird. Mein Knie ist besser als jede Wetter-App.",
+						"en": "Only when the weather is about to turn bad. My knee is better than any weather app."
+					}
+				}
+			]
+		},
+		{
+			"topic": "breakfast of champions",
+			"line": {
+				"de": "Mein Frühstück: drei Eier, Haferflocken, eine Banane und ein Glas Milch. Und du? Sag jetzt nicht: „nur Kaffee“!",
+				"en": "My breakfast: three eggs, oats, a banana and a glass of milk. And you? Don't say \"only coffee\"!"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Doch, nur Kaffee.",
+						"en": "Yes, only coffee."
+					},
+					"answer": {
+						"de": "Oh nein! Ohne Benzin fährt kein Auto. Iss morgen eine Banane, okay? Das ist ein Befehl!",
+						"en": "Oh no! No car runs without petrol. Eat a banana tomorrow, okay? That's an order!"
+					}
+				},
+				{
+					"say": {
+						"de": "Ich esse auch Haferflocken.",
+						"en": "I eat oats too."
+					},
+					"answer": {
+						"de": "Super! High five! Du bist schon fast im Team.",
+						"en": "Great! High five! You're almost on the team already."
+					}
+				}
+			]
+		},
+		{
+			"topic": "her twin brother",
+			"line": {
+				"de": "Mein Bruder und ich sind Zwillinge. Ich bin elf Minuten älter. Ich war also schon damals schneller!",
+				"en": "My brother and I are twins. I'm eleven minutes older. So I was faster even then!"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Seid ihr euch ähnlich?",
+						"en": "Are you alike?"
+					},
+					"answer": {
+						"de": "Null! Er sitzt am Computer, und ich sitze nie. Aber wenn ich traurig bin, ruft er an, ohne dass ich etwas sage.",
+						"en": "Not at all! He sits at the computer, and I never sit. But when I'm sad, he calls without me saying anything."
+					}
+				},
+				{
+					"say": {
+						"de": "Macht er auch Sport?",
+						"en": "Does he do sport too?"
+					},
+					"answer": {
+						"de": "Einmal ist er mitgelaufen. Nach einem Kilometer hat er ein Taxi gerufen.",
+						"en": "He came running with me once. After one kilometre he called a taxi."
+					}
+				}
+			]
+		}
+	],
+	"goodbyes": [
+		{
+			"de": "Los, weiter geht's! Und trink Wasser!",
+			"en": "Go on, keep moving! And drink water!"
+		},
+		{
+			"de": "Ciao! Nimm die Treppe, nicht den Aufzug!",
+			"en": "Ciao! Take the stairs, not the lift!"
+		}
+	]
+}

@@ -1,0 +1,206 @@
+{
+	"first_meeting": {
+		"de": "Sophie Wagner, Stadtanzeiger. Sie sind also das neue Gesicht, über das alle reden und niemand etwas Genaues weiß. Kommentar?",
+		"en": "Sophie Wagner, Stadtanzeiger newspaper. So you're the new face everyone is talking about and nobody knows anything definite about. Any comment?"
+	},
+	"greetings": [
+		{
+			"de": "Sie schon wieder. Wenn das so weitergeht, muss ich Ihnen eine Kolumne widmen.",
+			"en": "You again. If this goes on, I'll have to dedicate a column to you."
+		},
+		{
+			"de": "Gut, dass ich Sie treffe. Inoffiziell gefragt: Was gibt es Neues?",
+			"en": "Good thing I've run into you. Unofficially: what's new?"
+		},
+		{
+			"de": "Haben Sie kurz Zeit? Ich zitiere Sie auch nicht. Es sei denn, Sie sagen etwas Gutes.",
+			"en": "Do you have a moment? I won't quote you. Unless you say something good."
+		}
+	],
+	"talks": [
+		{
+			"topic": "a slow news day",
+			"line": {
+				"de": "Die Schlagzeile von morgen lautet voraussichtlich „Parkbank frisch gestrichen“. Man wird Journalistin, um Mächtige zu entlarven, und dann beschreibt man Grüntöne.",
+				"en": "Tomorrow's headline will presumably be \"Park bench freshly painted\". You become a journalist to expose the powerful, and then you end up describing shades of green."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Welcher Grünton ist es denn?",
+						"en": "Which shade of green is it, then?"
+					},
+					"answer": {
+						"de": "„Moos“, laut Pressemitteilung. Der Gärtner sprach von „Grün“. Zwei Quellen, ein Widerspruch: Immerhin riecht das nach einer Geschichte.",
+						"en": "\"Moss\", according to the press release. The gardener spoke of \"green\". Two sources, one contradiction: at least that smells of a story."
+					}
+				},
+				{
+					"say": {
+						"de": "Ist das nicht auch schön?",
+						"en": "Isn't that nice in its way?"
+					},
+					"answer": {
+						"de": "An guten Tagen schon. Eine Stadt, in der nichts Schlimmeres geschieht, macht offenbar einiges richtig.",
+						"en": "On good days, yes. A town in which nothing worse happens is evidently doing quite a few things right."
+					}
+				}
+			]
+		},
+		{
+			"topic": "interviewing the player",
+			"line": {
+				"de": "Eine Frage, die ich jedem stelle: Was hat Sie hier am meisten überrascht? Bitte nicht „die netten Leute“, das drucken wir seit 1974.",
+				"en": "A question I ask everybody: what has surprised you most here? Please not \"the nice people\", we've been printing that since 1974."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Dass so viele ihr Herz ausschütten.",
+						"en": "That so many people pour their hearts out."
+					},
+					"answer": {
+						"de": "Bemerkenswert. Vermutlich, weil Sie stehen bleiben. Das tun nämlich erstaunlich wenige, mich eingeschlossen.",
+						"en": "Remarkable. Presumably because you stop. Surprisingly few people do, myself included."
+					}
+				},
+				{
+					"say": {
+						"de": "Kein Kommentar.",
+						"en": "No comment."
+					},
+					"answer": {
+						"de": "Drei Tage in der Stadt und schon wie ein Politiker. Respekt.",
+						"en": "Three days in town and already like a politician. Respect."
+					}
+				}
+			]
+		},
+		{
+			"topic": "the missing million",
+			"line": {
+				"de": "Im Haushalt der Stadt taucht ein Posten namens „Sonstiges“ auf, der sich binnen eines Jahres verdoppelt hat. Niemand will wissen, was sich dahinter verbirgt.",
+				"en": "In the town's budget there is an item called \"miscellaneous\" that has doubled within a year. Nobody claims to know what lies behind it."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Haben Sie einen Verdacht?",
+						"en": "Do you have a suspicion?"
+					},
+					"answer": {
+						"de": "Mehrere, aber ein Verdacht ist noch keine Zeile wert. Wer zu früh schreibt, was er vermutet, dem glaubt später keiner, was er weiß.",
+						"en": "Several, but a suspicion isn't worth a single line yet. If you write too early what you suspect, nobody will later believe what you know."
+					}
+				},
+				{
+					"say": {
+						"de": "Fragen Sie doch Frau Schulz im Bürgeramt.",
+						"en": "Ask Mrs Schulz at the citizens' office."
+					},
+					"answer": {
+						"de": "Das habe ich getan. Ihre Antwort umfasste vier Seiten und enthielt, soweit ich sehe, keine einzige Information. Meisterhaft.",
+						"en": "I did. Her answer ran to four pages and, as far as I can see, contained not a single piece of information. Masterly."
+					}
+				}
+			]
+		},
+		{
+			"topic": "a thirteen-year-old at home",
+			"line": {
+				"de": "Beruflich entlocke ich Ministern ihre Geheimnisse. Zu Hause sitzt mir ein Dreizehnjähriger gegenüber und beantwortet jede Frage mit „passt schon“.",
+				"en": "Professionally I coax secrets out of ministers. At home a thirteen-year-old sits opposite me and answers every question with \"it's fine\"."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Vielleicht fragen Sie zu viel.",
+						"en": "Maybe you ask too much."
+					},
+					"answer": {
+						"de": "Eine unbequeme These, die ich leider nicht widerlegen kann. Neulich schwieg ich eine ganze Autofahrt lang, und plötzlich erzählte er alles.",
+						"en": "An uncomfortable theory which I unfortunately cannot refute. The other day I kept quiet for an entire car journey, and suddenly he told me everything."
+					}
+				},
+				{
+					"say": {
+						"de": "In dem Alter war ich auch so.",
+						"en": "I was like that at that age too."
+					},
+					"answer": {
+						"de": "Dann besteht ja Hoffnung, dass man irgendwann wieder in ganzen Sätzen spricht.",
+						"en": "Then there is hope that one eventually returns to speaking in whole sentences."
+					}
+				}
+			]
+		},
+		{
+			"topic": "honesty and headlines",
+			"line": {
+				"de": "Eine Überschrift darf zuspitzen, aber nicht lügen. Der Unterschied ist etwa so breit wie ein Haar und kostet mich täglich eine Stunde.",
+				"en": "A headline may exaggerate, but not lie. The difference is about as wide as a hair and costs me an hour a day."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Nennen Sie mir ein Beispiel.",
+						"en": "Give me an example."
+					},
+					"answer": {
+						"de": "„Bäcker gibt auf“ hätte sich glänzend verkauft. Aufgegeben hatte er allerdings nur das Rauchen.",
+						"en": "\"Baker gives up\" would have sold brilliantly. All he had given up, however, was smoking."
+					}
+				},
+				{
+					"say": {
+						"de": "Liest überhaupt noch jemand Zeitung?",
+						"en": "Does anyone still read newspapers?"
+					},
+					"answer": {
+						"de": "Mein Vater, der Bahnhofsvorplatz und die Fischverkäuferin, wenn auch aus praktischen Gründen.",
+						"en": "My father, the station forecourt and the woman who sells fish, albeit for practical reasons."
+					}
+				}
+			]
+		},
+		{
+			"topic": "her addiction to coffee",
+			"line": {
+				"de": "Ohne den dritten Kaffee bin ich, streng genommen, nicht zitierfähig. Das hat mein Chefredakteur sogar schriftlich festgehalten.",
+				"en": "Without my third coffee I am, strictly speaking, not fit to be quoted. My editor-in-chief has even put that in writing."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Haben Sie es mal mit Tee versucht?",
+						"en": "Have you ever tried tea?"
+					},
+					"answer": {
+						"de": "Zwei Wochen lang. Meine Artikel wurden ausgewogener, milder und vollkommen unlesbar.",
+						"en": "For two weeks. My articles became more balanced, milder and completely unreadable."
+					}
+				},
+				{
+					"say": {
+						"de": "Ich hole Ihnen einen.",
+						"en": "I'll get you one."
+					},
+					"answer": {
+						"de": "Ein Bestechungsversuch! Schwarz, ohne Zucker. Ich werde ihn selbstverständlich offenlegen.",
+						"en": "An attempted bribe! Black, no sugar. I shall of course disclose it."
+					}
+				}
+			]
+		}
+	],
+	"goodbyes": [
+		{
+			"de": "Falls Ihnen etwas zu Ohren kommt: Sie wissen, wo Sie mich finden.",
+			"en": "If anything comes to your ears: you know where to find me."
+		},
+		{
+			"de": "Danke. Das bleibt unter uns, bis es sich nicht mehr vermeiden lässt.",
+			"en": "Thank you. This stays between us until it can no longer be avoided."
+		}
+	]
+}

@@ -1,0 +1,206 @@
+{
+	"first_meeting": {
+		"de": "Hi. Leon. Meine Mutter sagt, ich soll neue Leute grüßen. Also: hi.",
+		"en": "Hi. Leon. My mum says I should say hello to new people. So: hi."
+	},
+	"greetings": [
+		{
+			"de": "Ach, du. Hi.",
+			"en": "Oh, you. Hi."
+		},
+		{
+			"de": "Was geht?",
+			"en": "What's up?"
+		},
+		{
+			"de": "Hey. Mein Akku ist leer, also … rede ruhig.",
+			"en": "Hey. My battery's dead, so … go ahead and talk."
+		}
+	],
+	"talks": [
+		{
+			"topic": "video games",
+			"line": {
+				"de": "Ich habe gestern bis Level 40 gespielt. Dann hat meine Mutter das WLAN ausgemacht. Einfach so!",
+				"en": "Yesterday I played up to level 40. Then my mum turned off the wifi. Just like that!"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Wie spät war es?",
+						"en": "How late was it?"
+					},
+					"answer": {
+						"de": "Halb eins. Okay, vielleicht war es nicht „einfach so“.",
+						"en": "Half past twelve. Okay, maybe it wasn't \"just like that\"."
+					}
+				},
+				{
+					"say": {
+						"de": "Was ist das für ein Spiel?",
+						"en": "What kind of game is it?"
+					},
+					"answer": {
+						"de": "Man baut eine Stadt, und dann kommen Drachen. Eigentlich wie hier, nur mit Drachen. Also besser.",
+						"en": "You build a town, and then dragons come. Like here, really, only with dragons. So, better."
+					}
+				}
+			]
+		},
+		{
+			"topic": "a poem",
+			"line": {
+				"de": "In Deutsch haben wir Gedichte geschrieben. Voll langweilig. Meins war über Regen. Nicht so wichtig.",
+				"en": "In German we wrote poems. Totally boring. Mine was about rain. Not that important."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Darf ich es hören?",
+						"en": "May I hear it?"
+					},
+					"answer": {
+						"de": "Nein! Okay, nur ein Satz: „Der Regen klopft, aber keiner macht auf.“ Sag jetzt nichts.",
+						"en": "No! Okay, just one sentence: \"The rain is knocking, but no one opens up.\" Don't say anything now."
+					}
+				},
+				{
+					"say": {
+						"de": "Gedichte sind wirklich langweilig.",
+						"en": "Poems really are boring."
+					},
+					"answer": {
+						"de": "Ja. Na ja. Manche. Nicht alle.",
+						"en": "Yeah. Well. Some. Not all."
+					}
+				}
+			]
+		},
+		{
+			"topic": "football trainer",
+			"line": {
+				"de": "Ich spiele jetzt Fußball, bei Nina. Sie schreit die ganze Zeit. Aber irgendwie ist es cool.",
+				"en": "I play football now, with Nina. She shouts the whole time. But somehow it's cool."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Auf welcher Position spielst du?",
+						"en": "What position do you play?"
+					},
+					"answer": {
+						"de": "Im Tor. Da muss man nicht so viel laufen. Aber ich habe am Samstag drei Bälle gehalten!",
+						"en": "In goal. You don't have to run so much there. But on Saturday I saved three balls!"
+					}
+				},
+				{
+					"say": {
+						"de": "Bist du gut?",
+						"en": "Are you good?"
+					},
+					"answer": {
+						"de": "Keine Ahnung. Nina sagt: „noch nicht“. Das ist bei ihr ein Kompliment.",
+						"en": "No idea. Nina says \"not yet\". That's a compliment from her."
+					}
+				}
+			]
+		},
+		{
+			"topic": "hungry",
+			"line": {
+				"de": "Ich habe Hunger. Ich habe immer Hunger. Heute habe ich schon zwei Döner gegessen, und es ist erst drei Uhr.",
+				"en": "I'm hungry. I'm always hungry. I've already eaten two döners today, and it's only three o'clock."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Du wächst eben noch.",
+						"en": "You're still growing, that's all."
+					},
+					"answer": {
+						"de": "Das sagt Mehmet auch. Er gibt mir immer extra Fleisch. Mehmet ist der Beste.",
+						"en": "Mehmet says that too. He always gives me extra meat. Mehmet is the best."
+					}
+				},
+				{
+					"say": {
+						"de": "Iss doch mal einen Apfel.",
+						"en": "Try eating an apple."
+					},
+					"answer": {
+						"de": "Hat dich meine Mutter geschickt?",
+						"en": "Did my mum send you?"
+					}
+				}
+			]
+		},
+		{
+			"topic": "mother at the newspaper",
+			"line": {
+				"de": "Meine Mutter ist Journalistin. Sie fragt immer: „Wer? Was? Wann? Warum?“ Ich war doch nur kurz draußen!",
+				"en": "My mum is a journalist. She always asks: \"Who? What? When? Why?\" I only went outside for a minute!"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Das ist bestimmt anstrengend.",
+						"en": "That must be exhausting."
+					},
+					"answer": {
+						"de": "Total. Aber sie kann auch gut Geheimnisse behalten. Das ist fair.",
+						"en": "Totally. But she's also good at keeping secrets. That's fair."
+					}
+				},
+				{
+					"say": {
+						"de": "Und was antwortest du?",
+						"en": "And what do you answer?"
+					},
+					"answer": {
+						"de": "„Passt schon.“ Das geht immer. Probier es mal!",
+						"en": "\"Passt schon\" (it's fine). That always works. Try it!"
+					}
+				}
+			]
+		},
+		{
+			"topic": "old films",
+			"line": {
+				"de": "Mein Opa hat mir einen Film ohne Farbe und ohne Ton gezeigt. Neunzig Minuten! Ich habe gedacht, der Computer ist kaputt.",
+				"en": "My grandad showed me a film with no colour and no sound. Ninety minutes! I thought the computer was broken."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "War er gut?",
+						"en": "Was it good?"
+					},
+					"answer": {
+						"de": "Am Ende habe ich ein bisschen … meine Augen waren trocken, okay?",
+						"en": "At the end I was a bit … my eyes were dry, okay?"
+					}
+				},
+				{
+					"say": {
+						"de": "Ich mag alte Filme.",
+						"en": "I like old films."
+					},
+					"answer": {
+						"de": "Dann geh mal zu Opa ins Kino. Aber nimm viel Popcorn mit. Er redet lange.",
+						"en": "Then go and see Grandad at the cinema. But take lots of popcorn. He talks for a long time."
+					}
+				}
+			]
+		}
+	],
+	"goodbyes": [
+		{
+			"de": "Okay. Ciao.",
+			"en": "Okay. Ciao."
+		},
+		{
+			"de": "Muss los. War okay mit dir.",
+			"en": "Gotta go. You were okay."
+		}
+	]
+}

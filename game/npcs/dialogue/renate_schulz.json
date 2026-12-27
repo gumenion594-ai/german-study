@@ -1,0 +1,206 @@
+{
+	"first_meeting": {
+		"de": "Schulz, Bürgeramt. Sie sind zugezogen? Dann weise ich Sie vorsorglich darauf hin, dass die Anmeldung der Wohnung binnen zwei Wochen nach Einzug zu erfolgen hat.",
+		"en": "Schulz, citizens' office. You have recently moved here? Then I advise you as a precaution that your residence is to be registered within two weeks of moving in."
+	},
+	"greetings": [
+		{
+			"de": "Guten Tag. Haben Sie eine Nummer gezogen?",
+			"en": "Good day. Have you taken a number?"
+		},
+		{
+			"de": "Sie wünschen? Die Sprechzeit ist noch nicht beendet, insofern bin ich zuständig.",
+			"en": "How may I help? Consultation hours have not yet ended, and to that extent I am responsible."
+		},
+		{
+			"de": "Guten Tag. Ich nehme Ihr Erscheinen zur Kenntnis.",
+			"en": "Good day. I take note of your appearance."
+		}
+	],
+	"talks": [
+		{
+			"topic": "registering an address",
+			"line": {
+				"de": "Zwecks Anmeldung sind das vollständig ausgefüllte Formular, ein gültiges Ausweisdokument sowie die Wohnungsgeberbestätigung vorzulegen. Unvollständige Unterlagen können nicht berücksichtigt werden.",
+				"en": "For the purpose of registration, the fully completed form, a valid identity document and the landlord's confirmation are to be presented. Incomplete documents cannot be considered."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Was ist eine Wohnungsgeberbestätigung?",
+						"en": "What is a \"Wohnungsgeberbestätigung\"?"
+					},
+					"answer": {
+						"de": "Ein Schriftstück, in welchem der Vermieter bestätigt, dass Sie tatsächlich eingezogen sind. Man glaubt es Ihnen, sobald es jemand anderes sagt.",
+						"en": "A document in which the landlord confirms that you have indeed moved in. You will be believed as soon as someone else says it."
+					}
+				},
+				{
+					"say": {
+						"de": "Ich habe das Formular vergessen.",
+						"en": "I forgot the form."
+					},
+					"answer": {
+						"de": "Das Formular liegt im Erdgeschoss aus. Zum Verlassen des Raumes ist ausnahmsweise kein weiteres Formular erforderlich.",
+						"en": "The form is available on the ground floor. To leave the room, no further form is required, by way of exception."
+					}
+				}
+			]
+		},
+		{
+			"topic": "an improper bench",
+			"line": {
+				"de": "Seit geraumer Zeit befindet sich vor der Bäckerei eine nicht genehmigte Sitzgelegenheit. Der Vorgang ist aktenkundig und befindet sich in Bearbeitung.",
+				"en": "For some considerable time there has been an unauthorised seating facility outside the bakery. The matter is on record and is being processed."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Muss die Bank weg?",
+						"en": "Does the bench have to go?"
+					},
+					"answer": {
+						"de": "Nach Aktenlage: ja. In Ausübung meines Ermessens habe ich dort allerdings mehrfach Platz genommen und halte weiteren Prüfungsbedarf für gegeben.",
+						"en": "According to the file: yes. In exercising my discretion, however, I have taken a seat there on several occasions and consider further examination necessary."
+					}
+				},
+				{
+					"say": {
+						"de": "Aber sie stört doch niemanden.",
+						"en": "But it doesn't bother anyone."
+					},
+					"answer": {
+						"de": "Ein Umstand, der in der Verordnung bedauerlicherweise keine Erwähnung findet.",
+						"en": "A circumstance which regrettably finds no mention in the regulations."
+					}
+				}
+			]
+		},
+		{
+			"topic": "filing",
+			"line": {
+				"de": "Ordnung ist keine Schikane, sondern in Papierform gegossene Rücksichtnahme. Eine Akte, die sich nicht wiederfinden lässt, ist gleichsam ein verschwundener Mensch.",
+				"en": "Order is not harassment but consideration cast in the form of paper. A file that cannot be found again is, as it were, a person who has disappeared."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Das ist ja fast poetisch.",
+						"en": "That is almost poetic."
+					},
+					"answer": {
+						"de": "Eine derartige Absicht lag nicht vor. Sollten Sie es dennoch weitererzählen, bitte ich um korrekte Quellenangabe.",
+						"en": "There was no such intention. Should you nevertheless pass it on, I request that the source be cited correctly."
+					}
+				},
+				{
+					"say": {
+						"de": "Haben Sie je eine Akte verloren?",
+						"en": "Have you ever lost a file?"
+					},
+					"answer": {
+						"de": "Im Jahre 2004. Sie wurde nach elf Tagen hinter der Heizung aufgefunden. Ich spreche ungern darüber.",
+						"en": "In the year 2004. It was located behind the radiator after eleven days. I do not like to talk about it."
+					}
+				}
+			]
+		},
+		{
+			"topic": "humour at the office",
+			"line": {
+				"de": "Mir wird gelegentlich nachgesagt, ich verfüge über keinerlei Humor. Dem ist entgegenzuhalten, dass ein solcher bislang von niemandem schriftlich beantragt wurde.",
+				"en": "It is occasionally said of me that I possess no humour whatsoever. Against this it must be held that to date nobody has applied for any in writing."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Dann beantrage ich ihn hiermit.",
+						"en": "Then I hereby apply for it."
+					},
+					"answer": {
+						"de": "Ihrem Antrag wird stattgegeben. Die Bearbeitungszeit beträgt sechs bis acht Wochen. Das war er übrigens bereits.",
+						"en": "Your application is granted. The processing time is six to eight weeks. That, incidentally, was it."
+					}
+				},
+				{
+					"say": {
+						"de": "Ich finde Sie sehr lustig.",
+						"en": "I think you're very funny."
+					},
+					"answer": {
+						"de": "Ich bitte, von Unterstellungen abzusehen. Gleichwohl wird die Bemerkung wohlwollend zu den Akten genommen.",
+						"en": "I ask you to refrain from allegations. Nonetheless, the remark will be favourably placed on file."
+					}
+				}
+			]
+		},
+		{
+			"topic": "balcony tomatoes",
+			"line": {
+				"de": "Außerdienstlich widme ich mich der Aufzucht von Tomaten. Sämtliche Pflanzen sind nummeriert; Nummer sieben bleibt hinter den Erwartungen zurück.",
+				"en": "Outside of work I devote myself to growing tomatoes. All plants are numbered; number seven is falling short of expectations."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Was unternehmen Sie dagegen?",
+						"en": "What are you doing about it?"
+					},
+					"answer": {
+						"de": "Sie wurde in mündlicher Form ermahnt und um vierzig Zentimeter zur Sonne hin versetzt. Eine erste Blüte ist zu verzeichnen.",
+						"en": "It has been cautioned orally and relocated forty centimetres towards the sun. A first blossom has been recorded."
+					}
+				},
+				{
+					"say": {
+						"de": "Geben Sie ihnen doch Namen.",
+						"en": "Why don't you give them names?"
+					},
+					"answer": {
+						"de": "Davon rate ich ab. Wer einer Tomate einen Namen gibt, isst im September mit schlechtem Gewissen Salat.",
+						"en": "I advise against it. Whoever gives a tomato a name eats salad with a guilty conscience in September."
+					}
+				}
+			]
+		},
+		{
+			"topic": "the gossiping husband",
+			"line": {
+				"de": "Mein Gatte ist, was die Weitergabe vertraulicher Informationen anbelangt, leider durchlässiger als jedes Sieb. Ich teile ihm daher grundsätzlich nur Veröffentlichtes mit.",
+				"en": "As regards passing on confidential information, my husband is unfortunately leakier than any sieve. As a matter of principle I therefore share with him only what has already been published."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Worüber reden Sie dann beim Abendessen?",
+						"en": "Then what do you talk about at dinner?"
+					},
+					"answer": {
+						"de": "Über das Wetter von gestern. Und er berichtet mir, was die übrige Stadt treibt. Der Informationsfluss ist, zugegeben, recht einseitig und recht unterhaltsam.",
+						"en": "About yesterday's weather. And he reports to me what the rest of the town is up to. The flow of information is, admittedly, rather one-sided and rather entertaining."
+					}
+				},
+				{
+					"say": {
+						"de": "Mir hat er auch schon viel erzählt.",
+						"en": "He has told me a lot as well."
+					},
+					"answer": {
+						"de": "Das überrascht mich in keiner Weise. Betrachten Sie sämtliche Angaben als ohne Gewähr.",
+						"en": "That does not surprise me in the least. Regard all such statements as being without guarantee."
+					}
+				}
+			]
+		}
+	],
+	"goodbyes": [
+		{
+			"de": "Der Nächste, bitte. Damit sind nicht Sie gemeint, Sie dürfen gehen.",
+			"en": "Next, please. That does not mean you, you may go."
+		},
+		{
+			"de": "Auf Wiedersehen. Ihr Anliegen gilt hiermit als erledigt.",
+			"en": "Goodbye. Your matter is hereby deemed settled."
+		}
+	]
+}

@@ -1,0 +1,206 @@
+{
+	"first_meeting": {
+		"de": "Hallo, hallo! Ich bin Fatima! Das ist mein Stand. Heute sind die Äpfel süß! Wie heißen Sie?",
+		"en": "Hello, hello! I'm Fatima! This is my stall. The apples are sweet today! What's your name?"
+	},
+	"greetings": [
+		{
+			"de": "Hallo! Kommen Sie, kommen Sie!",
+			"en": "Hello! Come, come!"
+		},
+		{
+			"de": "Guten Tag! Sie sehen gut aus heute!",
+			"en": "Good day! You look well today!"
+		},
+		{
+			"de": "Äpfel! Birnen! Ah, Sie sind es!",
+			"en": "Apples! Pears! Ah, it's you!"
+		}
+	],
+	"talks": [
+		{
+			"topic": "buying fruit",
+			"line": {
+				"de": "Ein Kilo Äpfel kostet zwei Euro. Zwei Kilo kosten drei Euro! Was nehmen Sie?",
+				"en": "One kilo of apples costs two euros. Two kilos cost three euros! What will you take?"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Ein Kilo, bitte.",
+						"en": "One kilo, please."
+					},
+					"answer": {
+						"de": "Gern! Hier, bitte. Und eine Birne für Sie! Die Birne ist ein Geschenk.",
+						"en": "With pleasure! Here you are. And a pear for you! The pear is a present."
+					}
+				},
+				{
+					"say": {
+						"de": "Zwei Kilo, bitte.",
+						"en": "Two kilos, please."
+					},
+					"answer": {
+						"de": "Sehr gut! Heute machen Sie Apfelkuchen, ja?",
+						"en": "Very good! Today you're making apple cake, yes?"
+					}
+				}
+			]
+		},
+		{
+			"topic": "colours",
+			"line": {
+				"de": "Sehen Sie? Die Tomaten sind rot, die Gurken sind grün, und die Zitronen sind gelb. Mein Stand ist ein Regenbogen!",
+				"en": "Do you see? The tomatoes are red, the cucumbers are green, and the lemons are yellow. My stall is a rainbow!"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Und was ist blau?",
+						"en": "And what is blue?"
+					},
+					"answer": {
+						"de": "Die Pflaumen! Sie sind klein und blau. Probieren Sie eine!",
+						"en": "The plums! They are small and blue. Try one!"
+					}
+				},
+				{
+					"say": {
+						"de": "Das ist sehr schön.",
+						"en": "That's very beautiful."
+					},
+					"answer": {
+						"de": "Danke! Schön und lecker, wie ich! Haha!",
+						"en": "Thank you! Beautiful and tasty, like me! Haha!"
+					}
+				}
+			]
+		},
+		{
+			"topic": "early morning",
+			"line": {
+				"de": "Ich stehe um vier Uhr auf. Dann trinke ich Tee. Dann fahre ich zum Markt. Und dann rufe ich: „Äpfel!“",
+				"en": "I get up at four o'clock. Then I drink tea. Then I drive to the market. And then I shout: \"Apples!\""
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Sind Sie nicht müde?",
+						"en": "Aren't you tired?"
+					},
+					"answer": {
+						"de": "Doch! Aber die Leute kommen, und dann bin ich wach.",
+						"en": "Yes, I am! But the people come, and then I'm awake."
+					}
+				},
+				{
+					"say": {
+						"de": "Ich höre Sie jeden Morgen!",
+						"en": "I hear you every morning!"
+					},
+					"answer": {
+						"de": "Gut! Dann brauchen Sie keinen Wecker!",
+						"en": "Good! Then you don't need an alarm clock!"
+					}
+				}
+			]
+		},
+		{
+			"topic": "mint tea",
+			"line": {
+				"de": "Möchten Sie Tee? Er ist mit Minze und viel Zucker. Meine Familie kommt aus Marokko. Dort trinken alle diesen Tee.",
+				"en": "Would you like some tea? It's with mint and lots of sugar. My family comes from Morocco. Everyone there drinks this tea."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Ja, sehr gern!",
+						"en": "Yes, with pleasure!"
+					},
+					"answer": {
+						"de": "Hier! Vorsicht, er ist heiß. Trinken Sie langsam.",
+						"en": "Here! Careful, it's hot. Drink slowly."
+					}
+				},
+				{
+					"say": {
+						"de": "Bitte ohne Zucker.",
+						"en": "Without sugar, please."
+					},
+					"answer": {
+						"de": "Ohne Zucker? Oh! Dann ist es nur Wasser mit einem Blatt!",
+						"en": "Without sugar? Oh! Then it's just water with a leaf!"
+					}
+				}
+			]
+		},
+		{
+			"topic": "soup recipe",
+			"line": {
+				"de": "Heute ist es kalt. Kochen Sie Suppe! Sie brauchen Karotten, Kartoffeln und eine Zwiebel. Das ist nicht teuer.",
+				"en": "It's cold today. Make soup! You need carrots, potatoes and an onion. That's not expensive."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Wie lange kocht die Suppe?",
+						"en": "How long does the soup cook?"
+					},
+					"answer": {
+						"de": "Dreißig Minuten. Dann kommt Salz dazu, und fertig!",
+						"en": "Thirty minutes. Then you add salt, and it's done!"
+					}
+				},
+				{
+					"say": {
+						"de": "Ich kann nicht kochen.",
+						"en": "I can't cook."
+					},
+					"answer": {
+						"de": "Jeder kann Suppe kochen! Wasser, Gemüse, Geduld.",
+						"en": "Everyone can make soup! Water, vegetables, patience."
+					}
+				}
+			]
+		},
+		{
+			"topic": "a big melon",
+			"line": {
+				"de": "Diese Melone ist riesig! Sie wiegt zwölf Kilo. Niemand kauft sie. Arme Melone!",
+				"en": "This melon is huge! It weighs twelve kilos. Nobody buys it. Poor melon!"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Ich kaufe sie!",
+						"en": "I'll buy it!"
+					},
+					"answer": {
+						"de": "Wirklich? Bravo! Aber wer trägt sie? Rosa kann helfen, sie ist stark!",
+						"en": "Really? Bravo! But who will carry it? Rosa can help, she's strong!"
+					}
+				},
+				{
+					"say": {
+						"de": "Sie ist zu groß für mich.",
+						"en": "It's too big for me."
+					},
+					"answer": {
+						"de": "Ja, für mich auch. Sie bleibt hier. Sie ist jetzt mein Stuhl.",
+						"en": "Yes, for me too. It's staying here. It's my chair now."
+					}
+				}
+			]
+		}
+	],
+	"goodbyes": [
+		{
+			"de": "Tschüss! Essen Sie viel Obst!",
+			"en": "Bye! Eat lots of fruit!"
+		},
+		{
+			"de": "Bis morgen! Morgen gibt es Erdbeeren!",
+			"en": "See you tomorrow! Tomorrow there are strawberries!"
+		}
+	]
+}

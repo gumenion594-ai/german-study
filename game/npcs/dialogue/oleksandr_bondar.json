@@ -1,0 +1,206 @@
+{
+	"first_meeting": {
+		"de": "Guten Tag! Ich heiße Oleksandr Bondar. Ich komme aus der Ukraine. Ich lerne auch Deutsch!",
+		"en": "Good day! My name is Oleksandr Bondar. I come from Ukraine. I'm learning German too!"
+	},
+	"greetings": [
+		{
+			"de": "Guten Tag! Wir üben zusammen, ja?",
+			"en": "Good day! We practise together, yes?"
+		},
+		{
+			"de": "Hallo! Heute ist ein guter Tag!",
+			"en": "Hello! Today is a good day!"
+		},
+		{
+			"de": "Ah, Sie sind es! Wie geht es Ihnen?",
+			"en": "Ah, it's you! How are you?"
+		}
+	],
+	"talks": [
+		{
+			"topic": "learning words",
+			"line": {
+				"de": "Ich lerne jeden Tag fünf Wörter. Heute lerne ich: der Karton, das Regal, die Leiter, schwer und müde.",
+				"en": "I learn five words every day. Today I'm learning: the box, the shelf, the ladder, heavy and tired."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Ich lerne auch jeden Tag.",
+						"en": "I learn every day too."
+					},
+					"answer": {
+						"de": "Sehr gut! Wir machen Fehler, aber wir sprechen!",
+						"en": "Very good! We make mistakes, but we speak!"
+					}
+				},
+				{
+					"say": {
+						"de": "Das sind Wörter von der Arbeit!",
+						"en": "Those are words from work!"
+					},
+					"answer": {
+						"de": "Ja! Der Karton ist schwer, und ich bin müde. Sehen Sie? Ein ganzer Satz!",
+						"en": "Yes! The box is heavy, and I am tired. You see? A whole sentence!"
+					}
+				}
+			]
+		},
+		{
+			"topic": "at the warehouse",
+			"line": {
+				"de": "Ich arbeite im Supermarkt. Um sechs Uhr kommt der Lkw. Er bringt Milch, Obst und Reis.",
+				"en": "I work at the supermarket. The lorry comes at six o'clock. It brings milk, fruit and rice."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Ist die Arbeit schwer?",
+						"en": "Is the work hard?"
+					},
+					"answer": {
+						"de": "Ja, aber die Kollegen sind nett. Jonas hilft mir oft.",
+						"en": "Yes, but my colleagues are nice. Jonas often helps me."
+					}
+				},
+				{
+					"say": {
+						"de": "Wo finde ich den Reis?",
+						"en": "Where can I find the rice?"
+					},
+					"answer": {
+						"de": "Der Reis ist in Regal vier, unten links. Das weiß ich genau!",
+						"en": "The rice is on shelf four, bottom left. I know that for sure!"
+					}
+				}
+			]
+		},
+		{
+			"topic": "a funny mistake",
+			"line": {
+				"de": "Im Café sage ich: „Ich bin heiß.“ Alle lachen! Was ist falsch?",
+				"en": "At the café I say: \"Ich bin heiß.\" Everybody laughs! What is wrong?"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Man sagt: „Mir ist heiß.“",
+						"en": "You say: \"Mir ist heiß.\""
+					},
+					"answer": {
+						"de": "Ah! „Mir ist heiß.“ Danke! Das vergesse ich nie.",
+						"en": "Ah! \"Mir ist heiß.\" Thank you! I'll never forget that."
+					}
+				},
+				{
+					"say": {
+						"de": "Das ist lustig!",
+						"en": "That's funny!"
+					},
+					"answer": {
+						"de": "Ja, jetzt lache ich auch. Richtig ist: „Mir ist heiß.“",
+						"en": "Yes, now I'm laughing too. The right way is: \"Mir ist heiß.\""
+					}
+				}
+			]
+		},
+		{
+			"topic": "sunflowers",
+			"line": {
+				"de": "Vor meinem Haus sind Sonnenblumen. Sie sind gelb und sehr groß. Zu Hause in Poltawa habe ich auch Sonnenblumen.",
+				"en": "There are sunflowers in front of my house. They are yellow and very big. At home in Poltava I have sunflowers too."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Vermissen Sie Poltawa?",
+						"en": "Do you miss Poltava?"
+					},
+					"answer": {
+						"de": "Ja, jeden Tag. Aber die Blumen helfen. Und die Leute hier sind gut.",
+						"en": "Yes, every day. But the flowers help. And the people here are good."
+					}
+				},
+				{
+					"say": {
+						"de": "Ich mag Sonnenblumen.",
+						"en": "I like sunflowers."
+					},
+					"answer": {
+						"de": "Ich gebe Ihnen Kerne! Sie brauchen nur Erde, Wasser und Sonne.",
+						"en": "I'll give you seeds! You only need soil, water and sun."
+					}
+				}
+			]
+		},
+		{
+			"topic": "telling the time",
+			"line": {
+				"de": "Entschuldigung, eine Frage: Halb vier, ist das drei Uhr dreißig oder vier Uhr dreißig?",
+				"en": "Excuse me, a question: \"halb vier\", is that three thirty or four thirty?"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Das ist drei Uhr dreißig.",
+						"en": "That's three thirty."
+					},
+					"answer": {
+						"de": "Oh nein! Dann komme ich heute eine Stunde zu spät!",
+						"en": "Oh no! Then I'm an hour late today!"
+					}
+				},
+				{
+					"say": {
+						"de": "Das weiß ich auch nicht.",
+						"en": "I don't know either."
+					},
+					"answer": {
+						"de": "Dann fragen wir Karl Vogel. Er weiß die Uhrzeit immer!",
+						"en": "Then let's ask Karl Vogel. He always knows the time!"
+					}
+				}
+			]
+		},
+		{
+			"topic": "playing chess outside",
+			"line": {
+				"de": "Am Abend gehe ich in den Park. Dort spreche ich mit Peter, dem Gärtner. Er spricht wenig, und ich verstehe alles!",
+				"en": "In the evening I go to the park. There I speak with Peter, the gardener. He says little, and I understand everything!"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Was sagt er?",
+						"en": "What does he say?"
+					},
+					"answer": {
+						"de": "Er sagt: „Baum.“ Ich sage: „Schön.“ Er sagt: „Ja.“ Das ist ein gutes Gespräch!",
+						"en": "He says: \"Tree.\" I say: \"Beautiful.\" He says: \"Yes.\" That's a good conversation!"
+					}
+				},
+				{
+					"say": {
+						"de": "Kommt Ihre Frau auch mit?",
+						"en": "Does your wife come too?"
+					},
+					"answer": {
+						"de": "Manchmal. Dann bringt sie Kuchen mit, und alle sind sehr glücklich.",
+						"en": "Sometimes. Then she brings cake, and everybody is very happy."
+					}
+				}
+			]
+		}
+	],
+	"goodbyes": [
+		{
+			"de": "Auf Wiedersehen! Bis morgen!",
+			"en": "Goodbye! See you tomorrow!"
+		},
+		{
+			"de": "Danke für das Gespräch! Ihr Deutsch ist gut!",
+			"en": "Thank you for the conversation! Your German is good!"
+		}
+	]
+}

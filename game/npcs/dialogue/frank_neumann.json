@@ -1,0 +1,206 @@
+{
+	"first_meeting": {
+		"de": "Neumann, Polizeihauptmeister. Keine Sorge, Sie haben nichts angestellt. Jedenfalls liegt mir bisher nichts vor.",
+		"en": "Neumann, police sergeant. Don't worry, you haven't done anything wrong. At least I have nothing on file so far."
+	},
+	"greetings": [
+		{
+			"de": "Guten Tag. Alles in Ordnung? Dann ist ja alles in Ordnung.",
+			"en": "Good day. Everything in order? Then everything is in order."
+		},
+		{
+			"de": "Ah, Sie sind es. Die Lage ist ruhig, aber ich bleibe wachsam.",
+			"en": "Ah, it's you. The situation is calm, but I remain vigilant."
+		},
+		{
+			"de": "Stehen bleiben! Nein, war nur Spaß. Guten Tag.",
+			"en": "Halt! No, only joking. Good day."
+		}
+	],
+	"talks": [
+		{
+			"topic": "the garden gnome case",
+			"line": {
+				"de": "Wir haben einen neuen Fall: In der ganzen Stadt werden Gartenzwerge gestohlen und zwei Straßen weiter wieder aufgestellt.",
+				"en": "We have a new case: all over town garden gnomes are being stolen and set up again two streets away."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Haben Sie schon eine Spur?",
+						"en": "Do you have a lead yet?"
+					},
+					"answer": {
+						"de": "Ja, einen Fußabdruck, Größe 34. Der Täter ist entweder sehr klein oder sehr schlau. Ich ermittle in der Grundschule.",
+						"en": "Yes, a footprint, size 34. The culprit is either very small or very clever. I'm investigating at the primary school."
+					}
+				},
+				{
+					"say": {
+						"de": "Das ist doch harmlos.",
+						"en": "That's harmless, surely."
+					},
+					"answer": {
+						"de": "Sagen Sie das mal dem Zwerg! Er stand drei Nächte lang neben einem Flamingo.",
+						"en": "Try telling that to the gnome! He stood next to a flamingo for three nights."
+					}
+				}
+			]
+		},
+		{
+			"topic": "a cat in a tree",
+			"line": {
+				"de": "Heute habe ich zwei Stunden lang versucht, eine Katze vom Baum zu holen. Als ich oben war, ist sie heruntergesprungen.",
+				"en": "Today I spent two hours trying to get a cat down from a tree. When I got to the top, it jumped down."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Und wer hat Sie heruntergeholt?",
+						"en": "And who got you down?"
+					},
+					"answer": {
+						"de": "Die Feuerwehr. Ich wäre Ihnen dankbar, wenn das nicht in der Zeitung stünde.",
+						"en": "The fire brigade. I'd be grateful if that didn't end up in the newspaper."
+					}
+				},
+				{
+					"say": {
+						"de": "Sie sind ein Held!",
+						"en": "You're a hero!"
+					},
+					"answer": {
+						"de": "Ach was. Obwohl, wenn Sie das meiner Frau sagen könnten, hätte ich nichts dagegen.",
+						"en": "Oh, nonsense. Although if you could tell my wife that, I wouldn't mind."
+					}
+				}
+			]
+		},
+		{
+			"topic": "bicycle lights",
+			"line": {
+				"de": "Ist Ihr Fahrradlicht in Ordnung? Ich frage nur, weil es das ist, was ich in diesem Beruf am häufigsten sage.",
+				"en": "Is your bicycle light in order? I only ask because that's what I say most often in this job."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Ich habe gar kein Fahrrad.",
+						"en": "I don't have a bicycle."
+					},
+					"answer": {
+						"de": "Dann sind Sie der einfachste Fall des Tages. Bitte gehen Sie trotzdem nicht bei Rot.",
+						"en": "Then you're the easiest case of the day. Please don't cross on red anyway."
+					}
+				},
+				{
+					"say": {
+						"de": "Es ist leider kaputt.",
+						"en": "It's broken, unfortunately."
+					},
+					"answer": {
+						"de": "Normalerweise kostet das zwanzig Euro. Wenn Sie es bis morgen reparieren, habe ich heute nichts gesehen.",
+						"en": "Normally that costs twenty euros. If you repair it by tomorrow, I haven't seen anything today."
+					}
+				}
+			]
+		},
+		{
+			"topic": "why he joined the police",
+			"line": {
+				"de": "Als Kind wurde mir mein Roller gestohlen. Ein Polizist hat ihn zurückgebracht, geputzt und mit einer neuen Klingel.",
+				"en": "As a child I had my scooter stolen. A policeman brought it back, cleaned and with a new bell."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Deshalb sind Sie Polizist geworden?",
+						"en": "Is that why you became a policeman?"
+					},
+					"answer": {
+						"de": "Genau. Die meisten denken, es geht um Verbrecher. Eigentlich geht es um die Klingel.",
+						"en": "Exactly. Most people think it's about criminals. Actually it's about the bell."
+					}
+				},
+				{
+					"say": {
+						"de": "Haben Sie den Roller noch?",
+						"en": "Do you still have the scooter?"
+					},
+					"answer": {
+						"de": "Er steht in meinem Büro. Offiziell ist er ein Beweisstück.",
+						"en": "It's in my office. Officially it's a piece of evidence."
+					}
+				}
+			]
+		},
+		{
+			"topic": "his amateur-detective friend",
+			"line": {
+				"de": "Dieter Schulz von der Bank ruft mich täglich an, um Verdächtige zu melden. Gestern hat er meinen eigenen Dienstwagen gemeldet.",
+				"en": "Dieter Schulz from the bank calls me daily to report suspects. Yesterday he reported my own patrol car."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Stört Sie das nicht?",
+						"en": "Doesn't that bother you?"
+					},
+					"answer": {
+						"de": "Er meint es gut, und wer genau hinsieht, verdient Respekt. Außerdem hat er einmal wirklich recht gehabt.",
+						"en": "He means well, and anyone who looks closely deserves respect. Besides, he was actually right once."
+					}
+				},
+				{
+					"say": {
+						"de": "Was war da los?",
+						"en": "What happened?"
+					},
+					"answer": {
+						"de": "Ein verdächtiger Koffer am Bahnhof. Darin war ein Käse, der seit drei Wochen reiste. Glauben Sie mir, das war gefährlich.",
+						"en": "A suspicious suitcase at the station. Inside was a cheese that had been travelling for three weeks. Believe me, that was dangerous."
+					}
+				}
+			]
+		},
+		{
+			"topic": "paperwork and poetry",
+			"line": {
+				"de": "Das Schlimmste an meinem Beruf sind die Berichte. Für jede Minute draußen sitze ich zehn Minuten am Schreibtisch.",
+				"en": "The worst thing about my job is the reports. For every minute outside I spend ten minutes at the desk."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Kann man das nicht kürzer machen?",
+						"en": "Can't that be done more briefly?"
+					},
+					"answer": {
+						"de": "Einmal habe ich nur geschrieben: „Alles wieder gut.“ Es kam mit elf Rückfragen zurück.",
+						"en": "Once I just wrote: \"All's well again.\" It came back with eleven queries."
+					}
+				},
+				{
+					"say": {
+						"de": "Schreiben Sie gern?",
+						"en": "Do you like writing?"
+					},
+					"answer": {
+						"de": "Heimlich, ja. In meinem letzten Bericht „glitzerte der Asphalt wie ein müdes Meer“. Mein Chef hat es gestrichen.",
+						"en": "Secretly, yes. In my last report \"the asphalt glittered like a weary sea\". My boss crossed it out."
+					}
+				}
+			]
+		}
+	],
+	"goodbyes": [
+		{
+			"de": "Kommen Sie sicher nach Hause. Das ist keine Bitte, das ist eine Dienstanweisung.",
+			"en": "Get home safely. That's not a request, it's an official instruction."
+		},
+		{
+			"de": "Auf Wiedersehen. Und schließen Sie die Tür ab!",
+			"en": "Goodbye. And lock your door!"
+		}
+	]
+}

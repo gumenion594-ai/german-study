@@ -1,0 +1,206 @@
+{
+	"first_meeting": {
+		"de": "Hallo, ich bin Paweł. Ich bin hier der Hausmeister. Ich habe viel Arbeit, aber ich mache gerade Pause.",
+		"en": "Hi, I'm Paweł. I'm the caretaker here. I have a lot of work, but I'm having a break right now."
+	},
+	"greetings": [
+		{
+			"de": "Ah, hallo. Setz dich. Ich sitze auch.",
+			"en": "Ah, hi. Have a seat. I'm sitting too."
+		},
+		{
+			"de": "Na? Alles ruhig?",
+			"en": "So? Everything calm?"
+		},
+		{
+			"de": "Hey. Du kommst genau richtig. Es ist Pause.",
+			"en": "Hey. You've come at just the right time. It's break time."
+		}
+	],
+	"talks": [
+		{
+			"topic": "break time",
+			"line": {
+				"de": "Ich habe heute schon eine Lampe repariert. Jetzt brauche ich eine Pause. Eine Lampe, eine Pause: Das ist meine Regel.",
+				"en": "I've already repaired one lamp today. Now I need a break. One lamp, one break: that's my rule."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Wie viele Lampen sind kaputt?",
+						"en": "How many lamps are broken?"
+					},
+					"answer": {
+						"de": "Acht. Also habe ich noch sieben Pausen! Ein schöner Tag.",
+						"en": "Eight. So I still have seven breaks! A lovely day."
+					}
+				},
+				{
+					"say": {
+						"de": "Das ist eine gute Regel.",
+						"en": "That's a good rule."
+					},
+					"answer": {
+						"de": "Danke. Meine Chefin findet sie nicht so gut.",
+						"en": "Thanks. My boss doesn't like it so much."
+					}
+				}
+			]
+		},
+		{
+			"topic": "the arena",
+			"line": {
+				"de": "Am Samstag ist hier ein großes Konzert. Dann kommen dreitausend Leute. Heute sind nur wir zwei da. Das ist mir lieber.",
+				"en": "There's a big concert here on Saturday. Then three thousand people will come. Today it's only the two of us. I prefer that."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Hörst du gern Musik?",
+						"en": "Do you like listening to music?"
+					},
+					"answer": {
+						"de": "Ja, aber leise. Bei Konzerten trage ich immer Ohrstöpsel und lese.",
+						"en": "Yes, but quietly. At concerts I always wear earplugs and read."
+					}
+				},
+				{
+					"say": {
+						"de": "Und nach dem Konzert?",
+						"en": "And after the concert?"
+					},
+					"answer": {
+						"de": "Dann putze ich zwei Tage lang. Letztes Mal habe ich elf Schuhe gefunden. Elf! Wer geht mit einem Schuh nach Hause?",
+						"en": "Then I clean for two days. Last time I found eleven shoes. Eleven! Who goes home with one shoe?"
+					}
+				}
+			]
+		},
+		{
+			"topic": "pierogi",
+			"line": {
+				"de": "Gestern habe ich Pierogi gemacht, mit Kartoffeln und Käse. Beim Kochen bin ich nicht faul. Gutes Essen braucht Zeit.",
+				"en": "Yesterday I made pierogi with potatoes and cheese. When it comes to cooking I'm not lazy. Good food needs time."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Kannst du mir das Rezept geben?",
+						"en": "Can you give me the recipe?"
+					},
+					"answer": {
+						"de": "Klar! Mehl, Wasser, ein Ei. Dann füllen, kochen und in Butter braten. Und nicht schnell machen!",
+						"en": "Sure! Flour, water, an egg. Then fill them, boil them and fry them in butter. And don't rush!"
+					}
+				},
+				{
+					"say": {
+						"de": "Mit Fleisch schmecken sie besser.",
+						"en": "They taste better with meat."
+					},
+					"answer": {
+						"de": "Oh, das ist ein gefährliches Thema. In meiner Familie haben wir deshalb zwei Tische.",
+						"en": "Oh, that's a dangerous subject. In my family we have two tables because of that."
+					}
+				}
+			]
+		},
+		{
+			"topic": "the cat in the arena",
+			"line": {
+				"de": "Hier wohnt eine Katze. Sie schläft auf Platz 14 in Reihe C. Sie arbeitet noch weniger als ich, und alle lieben sie.",
+				"en": "A cat lives here. She sleeps on seat 14 in row C. She works even less than I do, and everybody loves her."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Wie heißt die Katze?",
+						"en": "What's the cat's name?"
+					},
+					"answer": {
+						"de": "Chefin. Sie sitzt da, sieht mich an und sagt nichts. Der Name passt.",
+						"en": "Boss. She sits there, looks at me and says nothing. The name fits."
+					}
+				},
+				{
+					"say": {
+						"de": "Fängt sie Mäuse?",
+						"en": "Does she catch mice?"
+					},
+					"answer": {
+						"de": "Nein. Einmal ist eine Maus an ihr vorbeigelaufen. Die Katze hat nur gegähnt.",
+						"en": "No. Once a mouse ran past her. The cat just yawned."
+					}
+				}
+			]
+		},
+		{
+			"topic": "sleeping late",
+			"line": {
+				"de": "Meine Frau steht um fünf Uhr auf und singt im Bad. Um fünf! Ich liebe sie sehr, aber nicht um fünf.",
+				"en": "My wife gets up at five and sings in the bathroom. At five! I love her very much, but not at five."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Wann stehst du auf?",
+						"en": "When do you get up?"
+					},
+					"answer": {
+						"de": "Um acht. Zuerst öffne ich ein Auge. Fünf Minuten später das andere.",
+						"en": "At eight. First I open one eye. Five minutes later the other one."
+					}
+				},
+				{
+					"say": {
+						"de": "Was singt sie?",
+						"en": "What does she sing?"
+					},
+					"answer": {
+						"de": "Alte polnische Lieder. Sie singt falsch, aber laut. Sag ihr das bitte nicht!",
+						"en": "Old Polish songs. She sings out of tune, but loudly. Please don't tell her that!"
+					}
+				}
+			]
+		},
+		{
+			"topic": "bringing a sofa",
+			"line": {
+				"de": "Letzte Woche habe ich ein altes Sofa gefunden. Mehmet hat mir geholfen, und wir haben es drei Stunden lang getragen.",
+				"en": "Last week I found an old sofa. Mehmet helped me, and we carried it for three hours."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Drei Stunden? War es so weit?",
+						"en": "Three hours? Was it that far?"
+					},
+					"answer": {
+						"de": "Nein, nur zweihundert Meter. Aber wir hatten ein Sofa dabei. Da setzt man sich gern hin.",
+						"en": "No, only two hundred metres. But we had a sofa with us. You do like to sit down then."
+					}
+				},
+				{
+					"say": {
+						"de": "Wo steht es jetzt?",
+						"en": "Where is it now?"
+					},
+					"answer": {
+						"de": "Im Heizungsraum. Dort ist es warm. Bitte erzähl das keinem.",
+						"en": "In the boiler room. It's warm there. Please don't tell anyone."
+					}
+				}
+			]
+		}
+	],
+	"goodbyes": [
+		{
+			"de": "Tschüss. Und mach langsam!",
+			"en": "Bye. And take it slowly!"
+		},
+		{
+			"de": "Bis bald. Ich bin hier. Ich gehe nicht weit weg.",
+			"en": "See you soon. I'll be here. I'm not going far."
+		}
+	]
+}

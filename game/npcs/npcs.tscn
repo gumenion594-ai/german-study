@@ -1,0 +1,10 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://npcs/npc_crowd.gd" id="1"]
+[ext_resource type="PackedScene" path="res://npcs/conversation.tscn" id="2"]
+
+[node name="Crowd" type="Node3D"]
+script = ExtResource("1")
+
+[node name="Conversation" parent="." node_paths=PackedStringArray("crowd") instance=ExtResource("2")]
+crowd = NodePath("..")

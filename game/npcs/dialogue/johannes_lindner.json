@@ -1,0 +1,206 @@
+{
+	"first_meeting": {
+		"de": "Seien Sie willkommen. Johannes Lindner, ich bin der Pfarrer dieser Gemeinde. Bei uns steht die Tür offen, und zwar nicht nur, weil das Schloss klemmt.",
+		"en": "Welcome. Johannes Lindner, I'm the pastor of this parish. Our door is always open, and not only because the lock sticks."
+	},
+	"greetings": [
+		{
+			"de": "Friede sei mit Ihnen. Und auf Wunsch auch ein Keks.",
+			"en": "Peace be with you. And a biscuit too, if you wish."
+		},
+		{
+			"de": "Wie schön. Ich habe eben noch gedacht, es fehle jemand zum Plaudern.",
+			"en": "How lovely. I was just thinking that someone to chat with was missing."
+		},
+		{
+			"de": "Guten Tag. Nehmen Sie sich Zeit, ich habe auch welche.",
+			"en": "Good day. Take your time, I have some too."
+		}
+	],
+	"talks": [
+		{
+			"topic": "doubt",
+			"line": {
+				"de": "Man glaubt gern, ein Pfarrer sei sich seiner Sache sicher. Dabei ist mir ein ehrlicher Zweifel allemal lieber als eine auswendig gelernte Gewissheit.",
+				"en": "People like to believe that a pastor is sure of his ground. Yet I prefer an honest doubt to a certainty learned by heart any day."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Zweifeln Sie denn auch?",
+						"en": "So do you doubt as well?"
+					},
+					"answer": {
+						"de": "Gewiss, meistens dienstags. Der Zweifel ist wie ein Stein im Schuh: unangenehm, aber er erinnert einen daran, dass man unterwegs ist.",
+						"en": "Certainly, mostly on Tuesdays. Doubt is like a stone in your shoe: unpleasant, but it reminds you that you are on your way."
+					}
+				},
+				{
+					"say": {
+						"de": "Ich glaube eigentlich an gar nichts.",
+						"en": "I don't really believe in anything."
+					},
+					"answer": {
+						"de": "Das dürfen Sie hier unbesorgt sagen. Und dennoch sind Sie stehen geblieben, um zu reden. Damit lässt sich etwas anfangen.",
+						"en": "You may say that here without worry. And still you stopped to talk. That's something to work with."
+					}
+				}
+			]
+		},
+		{
+			"topic": "the bells",
+			"line": {
+				"de": "Kaum läuten die Glocken, beschwert sich jemand über den Lärm. Schweigen sie, erkundigt sich derselbe Mensch besorgt, ob etwas passiert sei.",
+				"en": "No sooner do the bells ring than someone complains about the noise. When they are silent, the same person inquires with concern whether something has happened."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Was antworten Sie dann?",
+						"en": "What do you answer then?"
+					},
+					"answer": {
+						"de": "Dass es sich mit der Liebe ähnlich verhält: Man bemerkt sie vor allem dann, wenn sie ausbleibt.",
+						"en": "That it is much the same with love: one notices it above all when it fails to appear."
+					}
+				},
+				{
+					"say": {
+						"de": "Sonntags sind sie wirklich laut.",
+						"en": "On Sundays they really are loud."
+					},
+					"answer": {
+						"de": "Zugegeben. Doch wer um zehn noch schläft, den hat vermutlich der Herrgott selbst gesegnet.",
+						"en": "Granted. But anyone still asleep at ten has presumably been blessed by the Lord himself."
+					}
+				}
+			]
+		},
+		{
+			"topic": "a short sermon",
+			"line": {
+				"de": "Meine kürzeste Predigt bestand aus einem einzigen Satz: „Geht hinaus und seid freundlich, der Braten wird sonst trocken.“",
+				"en": "My shortest sermon consisted of a single sentence: \"Go out and be kind, otherwise the roast will dry out.\""
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Wie hat die Gemeinde reagiert?",
+						"en": "How did the congregation react?"
+					},
+					"answer": {
+						"de": "Mit Applaus, was in unserer Kirche seltener vorkommt als ein Wunder. Seither fragt man mich vor jedem Gottesdienst nach dem Braten.",
+						"en": "With applause, which occurs less often in our church than a miracle. Since then I've been asked about the roast before every service."
+					}
+				},
+				{
+					"say": {
+						"de": "So kurz? Das würde mir gefallen.",
+						"en": "That short? I'd like that."
+					},
+					"answer": {
+						"de": "Den meisten. Lange Predigten, so mein Eindruck, dienen eher dem Prediger als dem Publikum.",
+						"en": "Most people would. Long sermons, it seems to me, serve the preacher rather than the audience."
+					}
+				}
+			]
+		},
+		{
+			"topic": "listening",
+			"line": {
+				"de": "Im Grunde besteht mein Beruf darin, zuzuhören, ohne sofort einen Rat bereitzuhalten. Sie glauben nicht, wie schwer mir das anfangs gefallen ist.",
+				"en": "Essentially my job consists of listening without having advice ready at once. You wouldn't believe how hard I found that at first."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Warum ist das so schwer?",
+						"en": "Why is that so hard?"
+					},
+					"answer": {
+						"de": "Weil der Ratschlag uns selbst beruhigt. Wer zuhört, muss die Unruhe des anderen für eine Weile mittragen.",
+						"en": "Because giving advice calms us ourselves. Whoever listens has to help carry the other person's unrest for a while."
+					}
+				},
+				{
+					"say": {
+						"de": "Hören Sie auch fröhliche Dinge?",
+						"en": "Do you hear happy things too?"
+					},
+					"answer": {
+						"de": "Oh ja. Vorige Woche erzählte mir ein Kind eine geschlagene Stunde lang von seinem Hamster. Selten war ich so gründlich informiert.",
+						"en": "Oh yes. Last week a child told me about its hamster for a solid hour. Rarely have I been so thoroughly informed."
+					}
+				}
+			]
+		},
+		{
+			"topic": "fishing",
+			"line": {
+				"de": "An freien Tagen gehe ich angeln. Gefangen habe ich seit vier Jahren nichts, was sowohl den Fischen als auch mir ausgesprochen guttut.",
+				"en": "On my days off I go fishing. I haven't caught anything for four years, which does both the fish and me a great deal of good."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Warum angeln Sie dann?",
+						"en": "Then why do you fish?"
+					},
+					"answer": {
+						"de": "Setzen Sie sich zwei Stunden ohne Angel ans Wasser, und man fragt, ob es Ihnen gut gehe. Mit Angel lässt man Sie in Frieden.",
+						"en": "Sit by the water for two hours without a rod, and people ask whether you're all right. With a rod they leave you in peace."
+					}
+				},
+				{
+					"say": {
+						"de": "Vielleicht brauchen Sie einen besseren Köder.",
+						"en": "Maybe you need better bait."
+					},
+					"answer": {
+						"de": "Ich verrate Ihnen etwas: Ich benutze gar keinen.",
+						"en": "I'll let you in on something: I don't use any at all."
+					}
+				}
+			]
+		},
+		{
+			"topic": "forgiveness",
+			"line": {
+				"de": "Zwei Nachbarn sprechen seit neun Jahren nicht miteinander, und zwar wegen einer Hecke. Inzwischen ist die Hecke eingegangen, der Streit hingegen gedeiht prächtig.",
+				"en": "Two neighbours haven't spoken for nine years, all because of a hedge. The hedge has since died, whereas the quarrel is thriving splendidly."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Kann man da nichts tun?",
+						"en": "Can't anything be done?"
+					},
+					"answer": {
+						"de": "Ich habe beide unabhängig voneinander gebeten, mir beim Tragen einer Bank zu helfen. Man glaubt gar nicht, wie sehr ein schweres Möbelstück verbindet.",
+						"en": "I asked both of them, separately, to help me carry a bench. You wouldn't believe how much a heavy piece of furniture brings people together."
+					}
+				},
+				{
+					"say": {
+						"de": "Neun Jahre wegen einer Hecke?",
+						"en": "Nine years because of a hedge?"
+					},
+					"answer": {
+						"de": "Es geht nie um die Hecke. Es geht darum, wer zuerst anklopft.",
+						"en": "It's never about the hedge. It's about who knocks first."
+					}
+				}
+			]
+		}
+	],
+	"goodbyes": [
+		{
+			"de": "Gehen Sie behütet. Und nehmen Sie ruhig noch einen Keks.",
+			"en": "Go safely. And do take another biscuit."
+		},
+		{
+			"de": "Auf bald. Die Tür klemmt nach wie vor, treten Sie einfach dagegen.",
+			"en": "See you soon. The door still sticks, just give it a kick."
+		}
+	]
+}

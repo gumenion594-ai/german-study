@@ -1,0 +1,206 @@
+{
+	"first_meeting": {
+		"de": "Hey, bleib kurz stehen, du bist genau im richtigen Takt gelaufen! Ich bin Ibrahim. Ich mache Musik, meistens hier draußen.",
+		"en": "Hey, stop a second, you were walking exactly on the beat! I'm Ibrahim. I make music, mostly out here."
+	},
+	"greetings": [
+		{
+			"de": "Hey, da kommt ja mein Publikum!",
+			"en": "Hey, here comes my audience!"
+		},
+		{
+			"de": "Hi! Hörst du das auch? Irgendwo tropft ein Wasserhahn in G-Dur.",
+			"en": "Hi! Can you hear that too? Somewhere a tap is dripping in G major."
+		},
+		{
+			"de": "Na, du? Setz dich ins Gras, es ist noch warm.",
+			"en": "Hey, you! Sit down on the grass, it's still warm."
+		}
+	],
+	"talks": [
+		{
+			"topic": "writing a song",
+			"line": {
+				"de": "Ich schreibe gerade ein Lied über den Supermarkt. Mir fehlt nur noch ein Wort, das sich auf „Tomaten“ reimt.",
+				"en": "I'm writing a song about the supermarket. I just need one more word that rhymes with \"Tomaten\"."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "„Warten“?",
+						"en": "\"Warten\" (to wait)?"
+					},
+					"answer": {
+						"de": "„Ich stehe hier und muss warten, in meiner Tasche nur Tomaten.“ Fast! Das nehme ich, klingt nach Kunst.",
+						"en": "\"I stand here and have to wait, in my bag only tomatoes.\" Nearly! I'll take it, it sounds like art."
+					}
+				},
+				{
+					"say": {
+						"de": "„Spaten“!",
+						"en": "\"Spaten\" (spade)!"
+					},
+					"answer": {
+						"de": "Perfekt! Jetzt brauche ich nur noch einen Grund, warum im Supermarkt ein Spaten vorkommt.",
+						"en": "Perfect! Now I only need a reason why there's a spade in the supermarket."
+					}
+				}
+			]
+		},
+		{
+			"topic": "money",
+			"line": {
+				"de": "Gestern habe ich zwölf Euro verdient, einen Knopf und ein halbes Käsebrötchen. Für einen Dienstag war das gar nicht schlecht.",
+				"en": "Yesterday I earned twelve euros, a button and half a cheese roll. Not bad at all for a Tuesday."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Kannst du davon leben?",
+						"en": "Can you live on that?"
+					},
+					"answer": {
+						"de": "Nicht ganz, deshalb gebe ich auch Unterricht. Aber ich habe Zeit, und davon haben die meisten zu wenig.",
+						"en": "Not quite, that's why I give lessons too. But I have time, and most people have too little of that."
+					}
+				},
+				{
+					"say": {
+						"de": "Was machst du mit dem Knopf?",
+						"en": "What will you do with the button?"
+					},
+					"answer": {
+						"de": "Der passt an meine Jacke! Manchmal weiß die Welt genau, was man braucht.",
+						"en": "It fits my jacket! Sometimes the world knows exactly what you need."
+					}
+				}
+			]
+		},
+		{
+			"topic": "the guitar",
+			"line": {
+				"de": "Meine Gitarre hat einen Kratzer, weil ich mal auf ihr eingeschlafen bin. Seitdem klingt sie besser, ich schwöre es dir.",
+				"en": "My guitar has a scratch because I once fell asleep on it. Since then it's sounded better, I swear."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Wie lange spielst du schon?",
+						"en": "How long have you been playing?"
+					},
+					"answer": {
+						"de": "Seit ich zehn bin. Mein Onkel hat mir drei Akkorde gezeigt und gesagt, dass man damit um die Welt kommt.",
+						"en": "Since I was ten. My uncle showed me three chords and said they'd get you around the world."
+					}
+				},
+				{
+					"say": {
+						"de": "Kannst du mir etwas beibringen?",
+						"en": "Can you teach me something?"
+					},
+					"answer": {
+						"de": "Klar, leg den Finger hierhin. Tut es weh? Gut, dann machst du alles richtig.",
+						"en": "Sure, put your finger here. Does it hurt? Good, then you're doing everything right."
+					}
+				}
+			]
+		},
+		{
+			"topic": "sounds of the city",
+			"line": {
+				"de": "Mach mal die Augen zu. Die Tauben, der Zug, irgendwo lacht jemand. Das ist doch schon ein halbes Lied!",
+				"en": "Close your eyes for a moment. The pigeons, the train, somebody laughing somewhere. That's already half a song!"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Ich höre nur Autos.",
+						"en": "I only hear cars."
+					},
+					"answer": {
+						"de": "Dann warte noch einen Moment. Autos sind nur der Bass.",
+						"en": "Then wait a little longer. Cars are only the bass."
+					}
+				},
+				{
+					"say": {
+						"de": "Stimmt, das ist schön.",
+						"en": "True, that's beautiful."
+					},
+					"answer": {
+						"de": "Siehst du? Jetzt hast du Ohren wie ich. Das geht leider nicht mehr weg.",
+						"en": "You see? Now you have ears like mine. Unfortunately that never goes away."
+					}
+				}
+			]
+		},
+		{
+			"topic": "big stage",
+			"line": {
+				"de": "Vielleicht darf ich bald in der Arena spielen, als Vorband. Ich tue ganz cool, aber letzte Nacht habe ich kein Auge zugemacht.",
+				"en": "Maybe I'll soon get to play at the arena, as the support act. I'm acting cool, but last night I didn't sleep a wink."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Wovor hast du Angst?",
+						"en": "What are you afraid of?"
+					},
+					"answer": {
+						"de": "Dass es zu still ist. Im Park bellt wenigstens immer ein Hund, wenn ich mich verspiele.",
+						"en": "That it'll be too quiet. In the park there's at least always a dog barking when I hit a wrong note."
+					}
+				},
+				{
+					"say": {
+						"de": "Ich komme und klatsche ganz laut!",
+						"en": "I'll come and clap really loudly!"
+					},
+					"answer": {
+						"de": "Dann stelle ich mir einfach vor, dass alle dreitausend du sind.",
+						"en": "Then I'll simply imagine that all three thousand are you."
+					}
+				}
+			]
+		},
+		{
+			"topic": "a sister who mothers him",
+			"line": {
+				"de": "Meine Schwester hat mir schon wieder eine Mütze gekauft. Das ist die vierte. Ich habe nur einen Kopf!",
+				"en": "My sister has bought me a hat again. It's the fourth one. I only have one head!"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Sie macht sich Sorgen um dich.",
+						"en": "She worries about you."
+					},
+					"answer": {
+						"de": "Ich weiß. Und wenn es richtig kalt ist, ziehe ich sie auch an. Aber nur, wenn sie nicht hinguckt.",
+						"en": "I know. And when it's really cold, I do put one on. But only when she isn't looking."
+					}
+				},
+				{
+					"say": {
+						"de": "Schenk mir doch eine!",
+						"en": "Give me one!"
+					},
+					"answer": {
+						"de": "Mach ich! Welche Farbe? Es gibt Grün, Dunkelgrün und Grün mit Bommel.",
+						"en": "I will! What colour? There's green, dark green, and green with a bobble."
+					}
+				}
+			]
+		}
+	],
+	"goodbyes": [
+		{
+			"de": "Mach's gut! Und lauf im Takt!",
+			"en": "Take care! And walk to the beat!"
+		},
+		{
+			"de": "Bis dann! Das nächste Lied ist für dich.",
+			"en": "See you! The next song is for you."
+		}
+	]
+}

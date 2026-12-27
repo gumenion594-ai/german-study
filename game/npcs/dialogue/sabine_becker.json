@@ -1,0 +1,206 @@
+{
+	"first_meeting": {
+		"de": "Guten Tag! Sie kenne ich noch nicht! Ich bin Sabine Becker, ich verkaufe hier das Brot. Woher kommen Sie?",
+		"en": "Hello! I don't know you yet! I'm Sabine Becker, I sell the bread here. Where are you from?"
+	},
+	"greetings": [
+		{
+			"de": "Ach, wie schön, Sie sind wieder da!",
+			"en": "Oh, how nice, you're back!"
+		},
+		{
+			"de": "Hallo, hallo! Was darf es heute sein?",
+			"en": "Hello, hello! What can I get you today?"
+		},
+		{
+			"de": "Guten Tag! Heute duftet es hier wieder, oder?",
+			"en": "Hello! It smells wonderful here again today, doesn't it?"
+		}
+	],
+	"talks": [
+		{
+			"topic": "ordering",
+			"line": {
+				"de": "Möchten Sie ein Brötchen oder lieber ein Stück Apfelkuchen? Der Kuchen ist noch warm!",
+				"en": "Would you like a roll or rather a piece of apple cake? The cake is still warm!"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Ich nehme den Apfelkuchen, bitte.",
+						"en": "I'll take the apple cake, please."
+					},
+					"answer": {
+						"de": "Sehr gute Idee! Mit Sahne? Ach, ich gebe Ihnen einfach Sahne dazu.",
+						"en": "Very good idea! With cream? Oh, I'll just give you some cream with it."
+					}
+				},
+				{
+					"say": {
+						"de": "Zwei Brötchen, bitte.",
+						"en": "Two rolls, please."
+					},
+					"answer": {
+						"de": "Gern! Mit Käse schmecken sie am besten. Das macht achtzig Cent.",
+						"en": "With pleasure! They taste best with cheese. That's eighty cents."
+					}
+				}
+			]
+		},
+		{
+			"topic": "a wrong cake",
+			"line": {
+				"de": "Gestern habe ich gelacht! Ein Kind hat Geburtstag, und auf der Torte steht der falsche Name. „Alles Gute, Günther!“ Aber das Mädchen heißt Lisa!",
+				"en": "I laughed so much yesterday! A child has a birthday, and the wrong name is on the cake. \"All the best, Günther!\" But the girl is called Lisa!"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Oh nein! Und dann?",
+						"en": "Oh no! And then?"
+					},
+					"answer": {
+						"de": "Dann hat Lisa gesagt: „Heute bin ich Günther.“ Alle haben gelacht, und die Torte war in fünf Minuten weg!",
+						"en": "Then Lisa said: \"Today I'm Günther.\" Everybody laughed, and the cake was gone in five minutes!"
+					}
+				},
+				{
+					"say": {
+						"de": "Wer hat das geschrieben?",
+						"en": "Who wrote that?"
+					},
+					"answer": {
+						"de": "Ich! Aber bitte sagen Sie es nicht Olena. Sie macht die Torten, und bei ihr ist immer alles perfekt.",
+						"en": "I did! But please don't tell Olena. She makes the cakes, and with her everything is always perfect."
+					}
+				}
+			]
+		},
+		{
+			"topic": "learning to dance",
+			"line": {
+				"de": "Am Mittwochabend lerne ich tanzen. Salsa! Ich kann es noch nicht gut, aber es macht so viel Spaß.",
+				"en": "On Wednesday evenings I'm learning to dance. Salsa! I can't do it well yet, but it's so much fun."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Tanzt Ihr Mann auch?",
+						"en": "Does your husband dance too?"
+					},
+					"answer": {
+						"de": "Thomas? Nein! Er schläft um acht Uhr schon. Aber einmal hat er in der Küche mit mir getanzt.",
+						"en": "Thomas? No! He's already asleep at eight. But once he danced with me in the kitchen."
+					}
+				},
+				{
+					"say": {
+						"de": "Ich möchte auch tanzen lernen.",
+						"en": "I'd like to learn to dance too."
+					},
+					"answer": {
+						"de": "Dann kommen Sie doch mit! Zuerst rechts, dann links, und immer lachen.",
+						"en": "Then come along! First right, then left, and always laugh."
+					}
+				}
+			]
+		},
+		{
+			"topic": "shopping list",
+			"line": {
+				"de": "Ich muss heute noch einkaufen: Milch, Eier, Tomaten und … was war das vierte? Ich vergesse immer eine Sache!",
+				"en": "I still have to go shopping today: milk, eggs, tomatoes and … what was the fourth thing? I always forget one!"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Butter vielleicht?",
+						"en": "Butter perhaps?"
+					},
+					"answer": {
+						"de": "Butter! Ja! Sie sind ein Schatz. Ein Bäcker ohne Butter, das geht nicht.",
+						"en": "Butter! Yes! You're a treasure. A baker without butter, that won't do."
+					}
+				},
+				{
+					"say": {
+						"de": "Schreiben Sie einen Zettel.",
+						"en": "Write a note."
+					},
+					"answer": {
+						"de": "Ich habe einen Zettel geschrieben! Er liegt zu Hause auf dem Tisch.",
+						"en": "I did write a note! It's at home on the table."
+					}
+				}
+			]
+		},
+		{
+			"topic": "holiday dreams",
+			"line": {
+				"de": "Im Sommer möchte ich ans Meer fahren. Ich möchte lange schlafen und kein einziges Brötchen sehen!",
+				"en": "In summer I'd like to go to the seaside. I want to sleep late and not see a single roll!"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Wohin möchten Sie fahren?",
+						"en": "Where would you like to go?"
+					},
+					"answer": {
+						"de": "An die Ostsee. Dort ist es nicht so heiß, und der Fisch ist frisch. Und Sie, mögen Sie das Meer?",
+						"en": "To the Baltic Sea. It isn't so hot there, and the fish is fresh. And you, do you like the sea?"
+					}
+				},
+				{
+					"say": {
+						"de": "Und die Bäckerei?",
+						"en": "And the bakery?"
+					},
+					"answer": {
+						"de": "Zwei Wochen zu! Die Leute können auch mal Müsli essen.",
+						"en": "Closed for two weeks! People can eat muesli for once."
+					}
+				}
+			]
+		},
+		{
+			"topic": "people in town",
+			"line": {
+				"de": "Ich kenne hier alle Leute. Herr Sommer kauft immer Mohnkuchen, und der kleine Emir will immer nur Schokolade. Was essen Sie gern zum Frühstück?",
+				"en": "I know everybody here. Mr Sommer always buys poppy seed cake, and little Emir only ever wants chocolate. What do you like to eat for breakfast?"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Ich esse gern Brot mit Marmelade.",
+						"en": "I like bread with jam."
+					},
+					"answer": {
+						"de": "Wie meine Oma! Sie hat die Marmelade selbst gemacht, aus Erdbeeren. Das war lecker!",
+						"en": "Like my grandma! She made the jam herself, from strawberries. That was delicious!"
+					}
+				},
+				{
+					"say": {
+						"de": "Ich trinke nur Kaffee.",
+						"en": "I only drink coffee."
+					},
+					"answer": {
+						"de": "Nur Kaffee? Das ist doch kein Frühstück! Hier, probieren Sie ein Stück Brezel.",
+						"en": "Only coffee? That's no breakfast! Here, try a piece of pretzel."
+					}
+				}
+			]
+		}
+	],
+	"goodbyes": [
+		{
+			"de": "Tschüss und einen schönen Tag noch!",
+			"en": "Bye, and have a lovely day!"
+		},
+		{
+			"de": "Bis morgen! Ich hebe Ihnen ein Brötchen auf!",
+			"en": "See you tomorrow! I'll keep a roll for you!"
+		}
+	]
+}

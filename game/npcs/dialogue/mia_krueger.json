@@ -1,0 +1,206 @@
+{
+	"first_meeting": {
+		"de": "Hi! Ich bin Mia! Ich studiere Biologie, arbeite in der Bibliothek und bin gerade für beides zu spät. Aber egal, wer bist du?",
+		"en": "Hi! I'm Mia! I study biology, work at the library, and right now I'm late for both. But never mind, who are you?"
+	},
+	"greetings": [
+		{
+			"de": "Da bist du ja! Ich muss dir unbedingt was erzählen!",
+			"en": "There you are! I absolutely have to tell you something!"
+		},
+		{
+			"de": "Hey! Hast du zufällig meinen Schlüssel gesehen?",
+			"en": "Hey! Have you seen my key by any chance?"
+		},
+		{
+			"de": "Hi! Ich habe nur kurz Zeit, also ungefähr eine halbe Stunde.",
+			"en": "Hi! I only have a moment, so about half an hour."
+		}
+	],
+	"talks": [
+		{
+			"topic": "lost key",
+			"line": {
+				"de": "Ich habe meinen Schlüssel verloren, zum dritten Mal diese Woche. Letztes Mal lag er im Kühlschrank, neben dem Käse.",
+				"en": "I've lost my key, for the third time this week. Last time it was in the fridge, next to the cheese."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Dann schau noch mal im Kühlschrank nach.",
+						"en": "Then look in the fridge again."
+					},
+					"answer": {
+						"de": "Du lachst, aber genau das mache ich jetzt! Wenn nicht, finde ich dort wenigstens etwas zu essen.",
+						"en": "You're laughing, but that's exactly what I'll do now! If not, I'll at least find something to eat there."
+					}
+				},
+				{
+					"say": {
+						"de": "Häng ihn dir doch um den Hals.",
+						"en": "Why don't you hang it round your neck?"
+					},
+					"answer": {
+						"de": "Gute Idee! Das hatte ich schon mal. Dann habe ich das Band verloren.",
+						"en": "Good idea! I tried that once. Then I lost the string."
+					}
+				}
+			]
+		},
+		{
+			"topic": "snails at university",
+			"line": {
+				"de": "In meinem Studium geht es gerade um Schnecken. Wusstest du, dass manche bis zu drei Jahre schlafen können? Traumhaft!",
+				"en": "At uni we're doing snails at the moment. Did you know that some can sleep for up to three years? Dreamy!"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Wärst du gern eine Schnecke?",
+						"en": "Would you like to be a snail?"
+					},
+					"answer": {
+						"de": "Ja! Man hat sein Haus immer dabei, da kann man den Schlüssel gar nicht verlieren.",
+						"en": "Yes! You always have your house with you, so you can't lose the key."
+					}
+				},
+				{
+					"say": {
+						"de": "Schnecken sind doch eklig.",
+						"en": "But snails are disgusting."
+					},
+					"answer": {
+						"de": "Gar nicht! Schau mal eine von ganz nah an. Die Augen auf den Stielen, das ist doch genial.",
+						"en": "Not at all! Look at one really close up. The eyes on those stalks are brilliant."
+					}
+				}
+			]
+		},
+		{
+			"topic": "working for the librarian",
+			"line": {
+				"de": "Mein Chef in der Bibliothek redet wie ein Buch aus dem 19. Jahrhundert. Gestern sollte ich „die Leiter ihrer Bestimmung zuführen“.",
+				"en": "My boss at the library talks like a book from the 19th century. Yesterday I was supposed to \"restore the ladder to its purpose\"."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Und was hat er damit gemeint?",
+						"en": "And what did he mean by that?"
+					},
+					"answer": {
+						"de": "Dass ich sie wegräumen soll! Ich habe erst mal zehn Minuten nachgedacht.",
+						"en": "That I should put it away! I thought about it for ten minutes first."
+					}
+				},
+				{
+					"say": {
+						"de": "Ist er streng?",
+						"en": "Is he strict?"
+					},
+					"answer": {
+						"de": "Er tut nur so. Als ich Prüfung hatte, lag auf meinem Platz eine Tafel Schokolade. Ohne Zettel, natürlich.",
+						"en": "He only pretends to be. When I had an exam, there was a bar of chocolate at my place. Without a note, of course."
+					}
+				}
+			]
+		},
+		{
+			"topic": "a hundred plans",
+			"line": {
+				"de": "Ich habe eine Liste mit Dingen, die ich dieses Jahr machen will: surfen, Ukulele lernen, früher aufstehen und Brot backen.",
+				"en": "I have a list of things I want to do this year: surfing, learning the ukulele, getting up earlier and baking bread."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Was hast du schon geschafft?",
+						"en": "What have you managed so far?"
+					},
+					"answer": {
+						"de": "Die Liste! Die Liste ist fertig. Man muss ja irgendwo anfangen.",
+						"en": "The list! The list is finished. You have to start somewhere, after all."
+					}
+				},
+				{
+					"say": {
+						"de": "Das ist ganz schön viel.",
+						"en": "That's quite a lot."
+					},
+					"answer": {
+						"de": "Ach, wenn nur die Hälfte klappt, war es trotzdem ein super Jahr.",
+						"en": "Oh, if only half of it works out, it'll still have been a great year."
+					}
+				}
+			]
+		},
+		{
+			"topic": "sharing a flat",
+			"line": {
+				"de": "Ich wohne mit meinem Bruder zusammen. Er räumt auf, und ich bringe Leben in die Bude. So hat jeder seine Aufgabe.",
+				"en": "I live with my brother. He tidies up, and I liven the place up. That way we each have our job."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Streitet ihr euch manchmal?",
+						"en": "Do you argue sometimes?"
+					},
+					"answer": {
+						"de": "Nur über den Abwasch. Dann spielen wir Karten, und wer verliert, muss spülen. Ich habe sehr saubere Hände.",
+						"en": "Only about the washing-up. Then we play cards, and whoever loses has to do it. I have very clean hands."
+					}
+				},
+				{
+					"say": {
+						"de": "Das klingt lustig.",
+						"en": "That sounds fun."
+					},
+					"answer": {
+						"de": "Ist es auch! Und wenn er einen schlechten Tag hat, mache ich einfach die Musik ein bisschen leiser.",
+						"en": "It is! And when he has a bad day, I just turn the music down a bit."
+					}
+				}
+			]
+		},
+		{
+			"topic": "always late",
+			"line": {
+				"de": "Weißt du, warum ich immer zu spät komme? Weil unterwegs so viel passiert! Heute saß ein Igel auf dem Weg.",
+				"en": "Do you know why I'm always late? Because so much happens on the way! Today there was a hedgehog on the path."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Und du hast ihm geholfen?",
+						"en": "And you helped it?"
+					},
+					"answer": {
+						"de": "Klar, ich habe ihn über die Straße begleitet. Sag selbst: Vorlesung oder Igel?",
+						"en": "Of course, I escorted it across the road. Tell me yourself: lecture or hedgehog?"
+					}
+				},
+				{
+					"say": {
+						"de": "Steh doch einfach früher auf.",
+						"en": "Just get up earlier."
+					},
+					"answer": {
+						"de": "Dann treffe ich nur noch mehr Igel! Das löst das Problem nicht.",
+						"en": "Then I'll just meet even more hedgehogs! That doesn't solve the problem."
+					}
+				}
+			]
+		}
+	],
+	"goodbyes": [
+		{
+			"de": "Oh nein, schon so spät! Tschüss!",
+			"en": "Oh no, is it that late already! Bye!"
+		},
+		{
+			"de": "Wir müssen unbedingt mal Kaffee trinken! Ich verspreche, dass ich fast pünktlich bin!",
+			"en": "We really must have coffee some time! I promise I'll be almost on time!"
+		}
+	]
+}

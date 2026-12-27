@@ -1,0 +1,1441 @@
+{
+	"characters": [
+		{
+			"id": "thomas_becker",
+			"name": "Thomas Becker",
+			"age": 52,
+			"gender": "male",
+			"role": {
+				"de": "Bäcker",
+				"en": "baker"
+			},
+			"personality": [
+				"grumpy",
+				"hard-working",
+				"secretly kind"
+			],
+			"speech_style": "Complains first and helps second. Dry, short remarks.",
+			"german_level": "B1",
+			"address": "Sie",
+			"family": [
+				{
+					"id": "sabine_becker",
+					"relation": "wife"
+				},
+				{
+					"id": "lena_becker",
+					"relation": "daughter"
+				}
+			],
+			"friends": [
+				"olena_bondar"
+			],
+			"home": "house_01",
+			"work": "bakery",
+			"favourite_places": [
+				"park",
+				"church"
+			],
+			"height": 1.8,
+			"colors": {
+				"skin": "#f0c8a8",
+				"shirt": "#e8e2d4",
+				"trousers": "#4a5568"
+			}
+		},
+		{
+			"id": "sabine_becker",
+			"name": "Sabine Becker",
+			"age": 49,
+			"gender": "female",
+			"role": {
+				"de": "Verkäuferin in der Bäckerei",
+				"en": "bakery saleswoman"
+			},
+			"personality": [
+				"joyful",
+				"curious",
+				"talkative"
+			],
+			"speech_style": "Warm and quick. Asks questions and laughs at her own stories.",
+			"german_level": "A2",
+			"address": "Sie",
+			"family": [
+				{
+					"id": "thomas_becker",
+					"relation": "husband"
+				},
+				{
+					"id": "lena_becker",
+					"relation": "daughter"
+				}
+			],
+			"friends": [],
+			"home": "house_01",
+			"work": "bakery",
+			"favourite_places": [
+				"supermarket",
+				"church"
+			],
+			"height": 1.66,
+			"colors": {
+				"skin": "#f3cfb3",
+				"shirt": "#e8743b",
+				"trousers": "#7a4b2a"
+			}
+		},
+		{
+			"id": "lena_becker",
+			"name": "Lena Becker",
+			"age": 17,
+			"gender": "female",
+			"role": {
+				"de": "Schülerin",
+				"en": "pupil"
+			},
+			"personality": [
+				"sarcastic",
+				"creative",
+				"impatient"
+			],
+			"speech_style": "Teenage irony. Says the opposite of what she means, then admits what she feels.",
+			"german_level": "B1",
+			"address": "du",
+			"family": [
+				{
+					"id": "thomas_becker",
+					"relation": "father"
+				},
+				{
+					"id": "sabine_becker",
+					"relation": "mother"
+				}
+			],
+			"friends": [
+				"ibrahim_diallo",
+				"mia_krueger"
+			],
+			"home": "house_01",
+			"work": "school",
+			"favourite_places": [
+				"park",
+				"library"
+			],
+			"height": 1.69,
+			"colors": {
+				"skin": "#f3cfb3",
+				"shirt": "#2f2f38",
+				"trousers": "#6b3fa0"
+			}
+		},
+		{
+			"id": "mehmet_yilmaz",
+			"name": "Mehmet Yılmaz",
+			"age": 45,
+			"gender": "male",
+			"role": {
+				"de": "Besitzer vom Döner-Laden",
+				"en": "döner shop owner"
+			},
+			"personality": [
+				"humorous",
+				"generous",
+				"proud"
+			],
+			"speech_style": "Jokes in every conversation and calls people \"mein Freund\" or \"Chef\".",
+			"german_level": "A2",
+			"address": "du",
+			"family": [
+				{
+					"id": "elif_yilmaz",
+					"relation": "wife"
+				},
+				{
+					"id": "emir_yilmaz",
+					"relation": "son"
+				}
+			],
+			"friends": [
+				"pawel_kowalski"
+			],
+			"home": "house_02",
+			"work": "doner_shop",
+			"favourite_places": [
+				"arena",
+				"supermarket"
+			],
+			"height": 1.76,
+			"colors": {
+				"skin": "#c98f66",
+				"shirt": "#c0392b",
+				"trousers": "#22252b"
+			}
+		},
+		{
+			"id": "elif_yilmaz",
+			"name": "Dr. Elif Yılmaz",
+			"age": 43,
+			"gender": "female",
+			"role": {
+				"de": "Ärztin",
+				"en": "doctor"
+			},
+			"personality": [
+				"calm",
+				"precise",
+				"caring"
+			],
+			"speech_style": "Clear and well ordered. Names the problem, then the advice.",
+			"german_level": "B2",
+			"address": "Sie",
+			"family": [
+				{
+					"id": "mehmet_yilmaz",
+					"relation": "husband"
+				},
+				{
+					"id": "emir_yilmaz",
+					"relation": "son"
+				}
+			],
+			"friends": [
+				"amina_diallo",
+				"mei_chen"
+			],
+			"home": "house_02",
+			"work": "doctor",
+			"favourite_places": [
+				"park",
+				"library"
+			],
+			"height": 1.68,
+			"colors": {
+				"skin": "#d3a27c",
+				"shirt": "#f4f6f7",
+				"trousers": "#2e86ab"
+			}
+		},
+		{
+			"id": "emir_yilmaz",
+			"name": "Emir Yılmaz",
+			"age": 9,
+			"gender": "male",
+			"role": {
+				"de": "Schulkind",
+				"en": "schoolboy"
+			},
+			"personality": [
+				"energetic",
+				"curious",
+				"impatient"
+			],
+			"speech_style": "Very short sentences, one idea after another. Everything is super.",
+			"german_level": "A1",
+			"address": "du",
+			"family": [
+				{
+					"id": "mehmet_yilmaz",
+					"relation": "father"
+				},
+				{
+					"id": "elif_yilmaz",
+					"relation": "mother"
+				}
+			],
+			"friends": [
+				"greta_brandt"
+			],
+			"home": "house_02",
+			"work": "school",
+			"favourite_places": [
+				"park",
+				"doner_shop"
+			],
+			"height": 1.34,
+			"colors": {
+				"skin": "#cf9a72",
+				"shirt": "#27ae60",
+				"trousers": "#1f4e79"
+			}
+		},
+		{
+			"id": "hildegard_vogel",
+			"name": "Hildegard Vogel",
+			"age": 78,
+			"gender": "female",
+			"role": {
+				"de": "Rentnerin und Chorsängerin",
+				"en": "pensioner and choir singer"
+			},
+			"personality": [
+				"warm",
+				"nostalgic",
+				"a little forgetful"
+			],
+			"speech_style": "Gentle stories about the past that wander off and come back.",
+			"german_level": "B1",
+			"address": "Sie",
+			"family": [
+				{
+					"id": "karl_vogel",
+					"relation": "husband"
+				},
+				{
+					"id": "markus_vogel",
+					"relation": "son"
+				},
+				{
+					"id": "claudia_vogel",
+					"relation": "daughter-in-law"
+				}
+			],
+			"friends": [
+				"johannes_lindner"
+			],
+			"home": "house_03",
+			"work": "church",
+			"favourite_places": [
+				"bakery",
+				"park"
+			],
+			"height": 1.58,
+			"colors": {
+				"skin": "#f5d6c0",
+				"shirt": "#b784a7",
+				"trousers": "#5d5a6b"
+			}
+		},
+		{
+			"id": "karl_vogel",
+			"name": "Karl Vogel",
+			"age": 81,
+			"gender": "male",
+			"role": {
+				"de": "Rentner, früher Lokführer",
+				"en": "pensioner, former train driver"
+			},
+			"personality": [
+				"grumpy",
+				"punctual",
+				"stubborn"
+			],
+			"speech_style": "Grumbles about delays and noise. Gives times to the minute.",
+			"german_level": "B1",
+			"address": "Sie",
+			"family": [
+				{
+					"id": "hildegard_vogel",
+					"relation": "wife"
+				},
+				{
+					"id": "markus_vogel",
+					"relation": "son"
+				},
+				{
+					"id": "claudia_vogel",
+					"relation": "daughter-in-law"
+				}
+			],
+			"friends": [],
+			"home": "house_03",
+			"work": "train_station",
+			"favourite_places": [
+				"park",
+				"bakery"
+			],
+			"height": 1.73,
+			"colors": {
+				"skin": "#efc4a4",
+				"shirt": "#5b7553",
+				"trousers": "#6b5b45"
+			}
+		},
+		{
+			"id": "friedrich_von_arnsberg",
+			"name": "Dr. Friedrich von Arnsberg",
+			"age": 63,
+			"gender": "male",
+			"role": {
+				"de": "Bibliothekar",
+				"en": "librarian"
+			},
+			"personality": [
+				"pedantic",
+				"learned",
+				"lonely"
+			],
+			"speech_style": "Long literary sentences, rare words, subjunctive and dry irony.",
+			"german_level": "C2",
+			"address": "Sie",
+			"family": [],
+			"friends": [
+				"tim_hoffmann"
+			],
+			"home": "house_04",
+			"work": "library",
+			"favourite_places": [
+				"park",
+				"church"
+			],
+			"height": 1.84,
+			"colors": {
+				"skin": "#f1cdb4",
+				"shirt": "#5a2a27",
+				"trousers": "#2b2b2b"
+			}
+		},
+		{
+			"id": "markus_vogel",
+			"name": "Markus Vogel",
+			"age": 47,
+			"gender": "male",
+			"role": {
+				"de": "Filialleiter der Bank",
+				"en": "bank manager"
+			},
+			"personality": [
+				"ambitious",
+				"stressed",
+				"polite"
+			],
+			"speech_style": "Business German full of nouns. Keeps looking at the time.",
+			"german_level": "C1",
+			"address": "Sie",
+			"family": [
+				{
+					"id": "hildegard_vogel",
+					"relation": "mother"
+				},
+				{
+					"id": "karl_vogel",
+					"relation": "father"
+				},
+				{
+					"id": "claudia_vogel",
+					"relation": "wife"
+				}
+			],
+			"friends": [],
+			"home": "house_05",
+			"work": "bank",
+			"favourite_places": [
+				"office",
+				"arena"
+			],
+			"height": 1.82,
+			"colors": {
+				"skin": "#efc4a4",
+				"shirt": "#1f3a5f",
+				"trousers": "#1b1f2a"
+			}
+		},
+		{
+			"id": "claudia_vogel",
+			"name": "Claudia Vogel",
+			"age": 44,
+			"gender": "female",
+			"role": {
+				"de": "Deutschlehrerin",
+				"en": "German teacher"
+			},
+			"personality": [
+				"patient",
+				"optimistic",
+				"encouraging"
+			],
+			"speech_style": "Speaks slowly and simply on purpose. Praises and explains small words.",
+			"german_level": "A2",
+			"address": "Sie",
+			"family": [
+				{
+					"id": "markus_vogel",
+					"relation": "husband"
+				},
+				{
+					"id": "hildegard_vogel",
+					"relation": "mother-in-law"
+				},
+				{
+					"id": "karl_vogel",
+					"relation": "father-in-law"
+				}
+			],
+			"friends": [
+				"oleksandr_bondar"
+			],
+			"home": "house_05",
+			"work": "school",
+			"favourite_places": [
+				"library",
+				"park"
+			],
+			"height": 1.7,
+			"colors": {
+				"skin": "#f0c9ad",
+				"shirt": "#f2b134",
+				"trousers": "#3d6b5c"
+			}
+		},
+		{
+			"id": "jonas_krueger",
+			"name": "Jonas Krüger",
+			"age": 28,
+			"gender": "male",
+			"role": {
+				"de": "Kassierer im Supermarkt",
+				"en": "supermarket cashier"
+			},
+			"personality": [
+				"depressed",
+				"gentle",
+				"honest"
+			],
+			"speech_style": "Quiet, tired, unfinished sentences. Small signs of hope.",
+			"german_level": "B1",
+			"address": "du",
+			"family": [
+				{
+					"id": "mia_krueger",
+					"relation": "sister"
+				}
+			],
+			"friends": [
+				"ingrid_sommer"
+			],
+			"home": "house_06",
+			"work": "supermarket",
+			"favourite_places": [
+				"church",
+				"park"
+			],
+			"height": 1.79,
+			"colors": {
+				"skin": "#f2d2bd",
+				"shirt": "#7f8c8d",
+				"trousers": "#34495e"
+			}
+		},
+		{
+			"id": "mia_krueger",
+			"name": "Mia Krüger",
+			"age": 24,
+			"gender": "female",
+			"role": {
+				"de": "Studentin, Aushilfe in der Bibliothek",
+				"en": "student, library assistant"
+			},
+			"personality": [
+				"optimistic",
+				"chatty",
+				"disorganised"
+			],
+			"speech_style": "Jumps between ideas, always late, always sure it will work out.",
+			"german_level": "B1",
+			"address": "du",
+			"family": [
+				{
+					"id": "jonas_krueger",
+					"relation": "brother"
+				}
+			],
+			"friends": [
+				"lena_becker"
+			],
+			"home": "house_06",
+			"work": "library",
+			"favourite_places": [
+				"park",
+				"doner_shop"
+			],
+			"height": 1.65,
+			"colors": {
+				"skin": "#f2d2bd",
+				"shirt": "#ff7fa5",
+				"trousers": "#3a6ea5"
+			}
+		},
+		{
+			"id": "johannes_lindner",
+			"name": "Johannes Lindner",
+			"age": 58,
+			"gender": "male",
+			"role": {
+				"de": "Pfarrer",
+				"en": "pastor"
+			},
+			"personality": [
+				"thoughtful",
+				"serene",
+				"witty"
+			],
+			"speech_style": "Calm images and paradoxes, and a joke where nobody expects one.",
+			"german_level": "C1",
+			"address": "Sie",
+			"family": [],
+			"friends": [
+				"hildegard_vogel"
+			],
+			"home": "house_07",
+			"work": "church",
+			"favourite_places": [
+				"park",
+				"doctor"
+			],
+			"height": 1.78,
+			"colors": {
+				"skin": "#eec1a0",
+				"shirt": "#20222a",
+				"trousers": "#20222a"
+			}
+		},
+		{
+			"id": "ingrid_sommer",
+			"name": "Ingrid Sommer",
+			"age": 66,
+			"gender": "female",
+			"role": {
+				"de": "Chorleiterin",
+				"en": "choir conductor"
+			},
+			"personality": [
+				"strict",
+				"passionate",
+				"impatient"
+			],
+			"speech_style": "Gives orders. Compares everything to music.",
+			"german_level": "B2",
+			"address": "Sie",
+			"family": [
+				{
+					"id": "peter_sommer",
+					"relation": "husband"
+				}
+			],
+			"friends": [
+				"jonas_krueger"
+			],
+			"home": "house_08",
+			"work": "church",
+			"favourite_places": [
+				"library",
+				"park"
+			],
+			"height": 1.72,
+			"colors": {
+				"skin": "#f4d3bb",
+				"shirt": "#8e1b3a",
+				"trousers": "#2d2a32"
+			}
+		},
+		{
+			"id": "peter_sommer",
+			"name": "Peter Sommer",
+			"age": 64,
+			"gender": "male",
+			"role": {
+				"de": "Gärtner",
+				"en": "gardener"
+			},
+			"personality": [
+				"cheerful",
+				"calm",
+				"quiet"
+			],
+			"speech_style": "A man of few words. Trees, flowers and weather in tiny sentences.",
+			"german_level": "A1",
+			"address": "Sie",
+			"family": [
+				{
+					"id": "ingrid_sommer",
+					"relation": "wife"
+				}
+			],
+			"friends": [
+				"walter_brandt"
+			],
+			"home": "house_08",
+			"work": "park",
+			"favourite_places": [
+				"maze",
+				"bakery"
+			],
+			"height": 1.77,
+			"colors": {
+				"skin": "#d9a07a",
+				"shirt": "#4f8a3c",
+				"trousers": "#7b5e3b"
+			}
+		},
+		{
+			"id": "daria_kowalska",
+			"name": "Daria Kowalska",
+			"age": 34,
+			"gender": "female",
+			"role": {
+				"de": "Mitarbeiterin am Bahnhof",
+				"en": "railway employee"
+			},
+			"personality": [
+				"confident",
+				"humorous",
+				"quick-tempered"
+			],
+			"speech_style": "Fast and ironic about late trains. Imitates announcements.",
+			"german_level": "B1",
+			"address": "Sie",
+			"family": [
+				{
+					"id": "pawel_kowalski",
+					"relation": "husband"
+				}
+			],
+			"friends": [],
+			"home": "house_09",
+			"work": "train_station",
+			"favourite_places": [
+				"supermarket",
+				"arena"
+			],
+			"height": 1.74,
+			"colors": {
+				"skin": "#f3ccb0",
+				"shirt": "#d4202a",
+				"trousers": "#27303f"
+			}
+		},
+		{
+			"id": "pawel_kowalski",
+			"name": "Paweł Kowalski",
+			"age": 36,
+			"gender": "male",
+			"role": {
+				"de": "Hausmeister der Arena",
+				"en": "arena caretaker"
+			},
+			"personality": [
+				"relaxed",
+				"lazy",
+				"good-natured"
+			],
+			"speech_style": "Slow and easy. There is always time for a break.",
+			"german_level": "A2",
+			"address": "du",
+			"family": [
+				{
+					"id": "daria_kowalska",
+					"relation": "wife"
+				}
+			],
+			"friends": [
+				"mehmet_yilmaz"
+			],
+			"home": "house_09",
+			"work": "arena",
+			"favourite_places": [
+				"doner_shop",
+				"park"
+			],
+			"height": 1.86,
+			"colors": {
+				"skin": "#edc09f",
+				"shirt": "#3f6fb5",
+				"trousers": "#5a5a5a"
+			}
+		},
+		{
+			"id": "nina_hoffmann",
+			"name": "Nina Hoffmann",
+			"age": 31,
+			"gender": "female",
+			"role": {
+				"de": "Fußballtrainerin",
+				"en": "football coach"
+			},
+			"personality": [
+				"energetic",
+				"competitive",
+				"direct"
+			],
+			"speech_style": "Commands and challenges. Counts, times and wins everything.",
+			"german_level": "A2",
+			"address": "du",
+			"family": [
+				{
+					"id": "tim_hoffmann",
+					"relation": "twin brother"
+				}
+			],
+			"friends": [
+				"leon_wagner"
+			],
+			"home": "house_10",
+			"work": "arena",
+			"favourite_places": [
+				"park",
+				"supermarket"
+			],
+			"height": 1.75,
+			"colors": {
+				"skin": "#8d5a3b",
+				"shirt": "#00a6a6",
+				"trousers": "#111827"
+			}
+		},
+		{
+			"id": "tim_hoffmann",
+			"name": "Tim Hoffmann",
+			"age": 31,
+			"gender": "male",
+			"role": {
+				"de": "Programmierer",
+				"en": "programmer"
+			},
+			"personality": [
+				"shy",
+				"clever",
+				"awkward"
+			],
+			"speech_style": "Hesitates, corrects himself, explains life as if it were software.",
+			"german_level": "B2",
+			"address": "du",
+			"family": [
+				{
+					"id": "nina_hoffmann",
+					"relation": "twin sister"
+				}
+			],
+			"friends": [
+				"friedrich_von_arnsberg"
+			],
+			"home": "house_10",
+			"work": "office",
+			"favourite_places": [
+				"library",
+				"doner_shop"
+			],
+			"height": 1.81,
+			"colors": {
+				"skin": "#8d5a3b",
+				"shirt": "#6c5ce7",
+				"trousers": "#4b5563"
+			}
+		},
+		{
+			"id": "renate_schulz",
+			"name": "Renate Schulz",
+			"age": 59,
+			"gender": "female",
+			"role": {
+				"de": "Beamtin im Bürgeramt",
+				"en": "civil servant at the citizens' office"
+			},
+			"personality": [
+				"strict",
+				"orderly",
+				"dry"
+			],
+			"speech_style": "Pure officialese: passives, compound nouns, rules. Very rare, very dry humour.",
+			"german_level": "C2",
+			"address": "Sie",
+			"family": [
+				{
+					"id": "dieter_schulz",
+					"relation": "husband"
+				}
+			],
+			"friends": [],
+			"home": "house_11",
+			"work": "office",
+			"favourite_places": [
+				"bank",
+				"bakery"
+			],
+			"height": 1.64,
+			"colors": {
+				"skin": "#f0cbb2",
+				"shirt": "#8a8f98",
+				"trousers": "#4c4f57"
+			}
+		},
+		{
+			"id": "dieter_schulz",
+			"name": "Dieter Schulz",
+			"age": 61,
+			"gender": "male",
+			"role": {
+				"de": "Wachmann in der Bank",
+				"en": "bank security guard"
+			},
+			"personality": [
+				"suspicious",
+				"gossipy",
+				"loyal"
+			],
+			"speech_style": "Lowers his voice, hints at secrets, has seen everything.",
+			"german_level": "B2",
+			"address": "Sie",
+			"family": [
+				{
+					"id": "renate_schulz",
+					"relation": "wife"
+				}
+			],
+			"friends": [
+				"frank_neumann"
+			],
+			"home": "house_11",
+			"work": "bank",
+			"favourite_places": [
+				"supermarket",
+				"park"
+			],
+			"height": 1.88,
+			"colors": {
+				"skin": "#e9b995",
+				"shirt": "#1c2833",
+				"trousers": "#1c2833"
+			}
+		},
+		{
+			"id": "amina_diallo",
+			"name": "Amina Diallo",
+			"age": 26,
+			"gender": "female",
+			"role": {
+				"de": "Krankenpflegerin",
+				"en": "nurse"
+			},
+			"personality": [
+				"kind",
+				"optimistic",
+				"tired"
+			],
+			"speech_style": "Friendly and soft. Looks after others and forgets herself.",
+			"german_level": "A2",
+			"address": "du",
+			"family": [
+				{
+					"id": "ibrahim_diallo",
+					"relation": "brother"
+				}
+			],
+			"friends": [
+				"elif_yilmaz"
+			],
+			"home": "house_12",
+			"work": "doctor",
+			"favourite_places": [
+				"supermarket",
+				"church"
+			],
+			"height": 1.67,
+			"colors": {
+				"skin": "#6b4226",
+				"shirt": "#76c7c0",
+				"trousers": "#ffffff"
+			}
+		},
+		{
+			"id": "ibrahim_diallo",
+			"name": "Ibrahim Diallo",
+			"age": 22,
+			"gender": "male",
+			"role": {
+				"de": "Straßenmusiker",
+				"en": "street musician"
+			},
+			"personality": [
+				"carefree",
+				"dreamy",
+				"charming"
+			],
+			"speech_style": "Hears music in everything. Lives from day to day.",
+			"german_level": "B1",
+			"address": "du",
+			"family": [
+				{
+					"id": "amina_diallo",
+					"relation": "sister"
+				}
+			],
+			"friends": [
+				"lena_becker"
+			],
+			"home": "house_12",
+			"work": "park",
+			"favourite_places": [
+				"train_station",
+				"doner_shop"
+			],
+			"height": 1.83,
+			"colors": {
+				"skin": "#6b4226",
+				"shirt": "#f39c12",
+				"trousers": "#2c3e50"
+			}
+		},
+		{
+			"id": "walter_brandt",
+			"name": "Walter Brandt",
+			"age": 70,
+			"gender": "male",
+			"role": {
+				"de": "Wächter des Labyrinths",
+				"en": "keeper of the maze"
+			},
+			"personality": [
+				"mysterious",
+				"playful",
+				"patient"
+			],
+			"speech_style": "Riddles, proverbs and hints. Answers questions with questions.",
+			"german_level": "C1",
+			"address": "Sie",
+			"family": [
+				{
+					"id": "greta_brandt",
+					"relation": "granddaughter"
+				}
+			],
+			"friends": [
+				"peter_sommer"
+			],
+			"home": "house_13",
+			"work": "maze",
+			"favourite_places": [
+				"park",
+				"library"
+			],
+			"height": 1.75,
+			"colors": {
+				"skin": "#eac0a0",
+				"shirt": "#4b3b6b",
+				"trousers": "#3b3024"
+			}
+		},
+		{
+			"id": "greta_brandt",
+			"name": "Greta Brandt",
+			"age": 8,
+			"gender": "female",
+			"role": {
+				"de": "Schulkind",
+				"en": "schoolgirl"
+			},
+			"personality": [
+				"fearless",
+				"cheeky",
+				"joyful"
+			],
+			"speech_style": "Bold little sentences. Knows everything better than adults.",
+			"german_level": "A1",
+			"address": "du",
+			"family": [
+				{
+					"id": "walter_brandt",
+					"relation": "grandfather"
+				}
+			],
+			"friends": [
+				"emir_yilmaz"
+			],
+			"home": "house_13",
+			"work": "school",
+			"favourite_places": [
+				"maze",
+				"park"
+			],
+			"height": 1.28,
+			"colors": {
+				"skin": "#f6d5bd",
+				"shirt": "#ffd23f",
+				"trousers": "#d1495b"
+			}
+		},
+		{
+			"id": "sophie_wagner",
+			"name": "Sophie Wagner",
+			"age": 39,
+			"gender": "female",
+			"role": {
+				"de": "Journalistin",
+				"en": "journalist"
+			},
+			"personality": [
+				"curious",
+				"sceptical",
+				"witty"
+			],
+			"speech_style": "Sharp questions, irony and long, well-built sentences.",
+			"german_level": "C1",
+			"address": "Sie",
+			"family": [
+				{
+					"id": "leon_wagner",
+					"relation": "son"
+				},
+				{
+					"id": "viktor_albrecht",
+					"relation": "father"
+				}
+			],
+			"friends": [],
+			"home": "house_14",
+			"work": "office",
+			"favourite_places": [
+				"train_station",
+				"bakery"
+			],
+			"height": 1.71,
+			"colors": {
+				"skin": "#e2b08c",
+				"shirt": "#a44a3f",
+				"trousers": "#30343f"
+			}
+		},
+		{
+			"id": "leon_wagner",
+			"name": "Leon Wagner",
+			"age": 13,
+			"gender": "male",
+			"role": {
+				"de": "Schüler",
+				"en": "pupil"
+			},
+			"personality": [
+				"bored",
+				"moody",
+				"funny"
+			],
+			"speech_style": "As few words as possible: \"Keine Ahnung\", \"Egal\". Wakes up for games and football.",
+			"german_level": "A2",
+			"address": "du",
+			"family": [
+				{
+					"id": "sophie_wagner",
+					"relation": "mother"
+				},
+				{
+					"id": "viktor_albrecht",
+					"relation": "grandfather"
+				}
+			],
+			"friends": [
+				"nina_hoffmann"
+			],
+			"home": "house_14",
+			"work": "school",
+			"favourite_places": [
+				"arena",
+				"doner_shop"
+			],
+			"height": 1.58,
+			"colors": {
+				"skin": "#e2b08c",
+				"shirt": "#3d3d5c",
+				"trousers": "#6b7280"
+			}
+		},
+		{
+			"id": "oleksandr_bondar",
+			"name": "Oleksandr Bondar",
+			"age": 41,
+			"gender": "male",
+			"role": {
+				"de": "Lagerarbeiter im Supermarkt",
+				"en": "supermarket stock worker"
+			},
+			"personality": [
+				"optimistic",
+				"diligent",
+				"brave"
+			],
+			"speech_style": "New in town and learning German too. Simple, careful, correct sentences.",
+			"german_level": "A1",
+			"address": "Sie",
+			"family": [
+				{
+					"id": "olena_bondar",
+					"relation": "wife"
+				}
+			],
+			"friends": [
+				"claudia_vogel"
+			],
+			"home": "house_15",
+			"work": "supermarket",
+			"favourite_places": [
+				"park",
+				"library"
+			],
+			"height": 1.8,
+			"colors": {
+				"skin": "#f1cbb0",
+				"shirt": "#ffd54f",
+				"trousers": "#1e5aa8"
+			}
+		},
+		{
+			"id": "olena_bondar",
+			"name": "Olena Bondar",
+			"age": 38,
+			"gender": "female",
+			"role": {
+				"de": "Konditorin",
+				"en": "pastry chef"
+			},
+			"personality": [
+				"perfectionist",
+				"proud",
+				"funny"
+			],
+			"speech_style": "Exact and self-assured. Everything must be perfect, above all cake.",
+			"german_level": "A2",
+			"address": "Sie",
+			"family": [
+				{
+					"id": "oleksandr_bondar",
+					"relation": "husband"
+				}
+			],
+			"friends": [
+				"thomas_becker"
+			],
+			"home": "house_15",
+			"work": "bakery",
+			"favourite_places": [
+				"library",
+				"supermarket"
+			],
+			"height": 1.69,
+			"colors": {
+				"skin": "#f3d0b7",
+				"shirt": "#e6a4b4",
+				"trousers": "#5e3a4a"
+			}
+		},
+		{
+			"id": "frank_neumann",
+			"name": "Frank Neumann",
+			"age": 55,
+			"gender": "male",
+			"role": {
+				"de": "Polizist",
+				"en": "police officer"
+			},
+			"personality": [
+				"dutiful",
+				"pompous",
+				"kind"
+			],
+			"speech_style": "Reports small events as if they were great cases. Has a soft heart.",
+			"german_level": "B2",
+			"address": "Sie",
+			"family": [
+				{
+					"id": "rosa_neumann",
+					"relation": "wife"
+				}
+			],
+			"friends": [
+				"dieter_schulz"
+			],
+			"home": "house_16",
+			"work": "police_station",
+			"favourite_places": [
+				"bakery",
+				"cafe"
+			],
+			"height": 1.85,
+			"colors": {
+				"skin": "#f0c5a5",
+				"shirt": "#24508c",
+				"trousers": "#1a2740"
+			}
+		},
+		{
+			"id": "rosa_neumann",
+			"name": "Rosa Neumann",
+			"age": 53,
+			"gender": "female",
+			"role": {
+				"de": "Postbotin",
+				"en": "postwoman"
+			},
+			"personality": [
+				"cheerful",
+				"fast",
+				"impatient"
+			],
+			"speech_style": "Always on the move. Short, quick sentences about letters, dogs and stairs.",
+			"german_level": "A2",
+			"address": "Sie",
+			"family": [
+				{
+					"id": "frank_neumann",
+					"relation": "husband"
+				}
+			],
+			"friends": [
+				"fatima_haddad"
+			],
+			"home": "house_16",
+			"work": "post_office",
+			"favourite_places": [
+				"market_square",
+				"park"
+			],
+			"height": 1.63,
+			"colors": {
+				"skin": "#dba981",
+				"shirt": "#ffcc00",
+				"trousers": "#27364a"
+			}
+		},
+		{
+			"id": "mei_chen",
+			"name": "Mei Chen",
+			"age": 36,
+			"gender": "female",
+			"role": {
+				"de": "Apothekerin",
+				"en": "pharmacist"
+			},
+			"personality": [
+				"meticulous",
+				"ironic",
+				"discreet"
+			],
+			"speech_style": "Exact instructions followed by a dry remark.",
+			"german_level": "B2",
+			"address": "Sie",
+			"family": [],
+			"friends": [
+				"elif_yilmaz"
+			],
+			"home": "house_17",
+			"work": "pharmacy",
+			"favourite_places": [
+				"library",
+				"market_square"
+			],
+			"height": 1.62,
+			"colors": {
+				"skin": "#f1cda6",
+				"shirt": "#eef7f0",
+				"trousers": "#2f7d5b"
+			}
+		},
+		{
+			"id": "luca_romano",
+			"name": "Luca Romano",
+			"age": 29,
+			"gender": "male",
+			"role": {
+				"de": "Barista",
+				"en": "barista"
+			},
+			"personality": [
+				"romantic",
+				"dramatic",
+				"charming"
+			],
+			"speech_style": "Everything is love or tragedy, above all coffee.",
+			"german_level": "B1",
+			"address": "du",
+			"family": [],
+			"friends": [
+				"viktor_albrecht"
+			],
+			"home": "house_18",
+			"work": "cafe",
+			"favourite_places": [
+				"market_square",
+				"cinema"
+			],
+			"height": 1.78,
+			"colors": {
+				"skin": "#dcab80",
+				"shirt": "#5c3a21",
+				"trousers": "#d8c3a5"
+			}
+		},
+		{
+			"id": "viktor_albrecht",
+			"name": "Viktor Albrecht",
+			"age": 67,
+			"gender": "male",
+			"role": {
+				"de": "Filmvorführer im Kino",
+				"en": "cinema projectionist"
+			},
+			"personality": [
+				"melancholic",
+				"nostalgic",
+				"sharp-witted"
+			],
+			"speech_style": "Talks about life as if it were a film, with tender pessimism.",
+			"german_level": "C1",
+			"address": "Sie",
+			"family": [
+				{
+					"id": "sophie_wagner",
+					"relation": "daughter"
+				},
+				{
+					"id": "leon_wagner",
+					"relation": "grandson"
+				}
+			],
+			"friends": [
+				"luca_romano"
+			],
+			"home": "house_19",
+			"work": "cinema",
+			"favourite_places": [
+				"cafe",
+				"park"
+			],
+			"height": 1.79,
+			"colors": {
+				"skin": "#eac3a6",
+				"shirt": "#6d2e46",
+				"trousers": "#2e2e38"
+			}
+		},
+		{
+			"id": "fatima_haddad",
+			"name": "Fatima Haddad",
+			"age": 50,
+			"gender": "female",
+			"role": {
+				"de": "Marktverkäuferin",
+				"en": "market seller"
+			},
+			"personality": [
+				"joyful",
+				"loud",
+				"generous"
+			],
+			"speech_style": "Calls out fruit and prices. Tiny sentences, big heart.",
+			"german_level": "A1",
+			"address": "Sie",
+			"family": [],
+			"friends": [
+				"rosa_neumann"
+			],
+			"home": "house_20",
+			"work": "market_square",
+			"favourite_places": [
+				"cafe",
+				"bakery"
+			],
+			"height": 1.65,
+			"colors": {
+				"skin": "#b9825a",
+				"shirt": "#e63973",
+				"trousers": "#4b2e83"
+			}
+		}
+	]
+}

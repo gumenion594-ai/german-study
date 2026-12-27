@@ -1,0 +1,206 @@
+{
+	"first_meeting": {
+		"de": "Willkommen, willkommen! Ich bin Mehmet, und das ist der beste Döner der Stadt. Es ist auch der einzige Döner der Stadt!",
+		"en": "Welcome, welcome! I'm Mehmet, and this is the best döner in town. It's also the only döner in town!"
+	},
+	"greetings": [
+		{
+			"de": "Mein Freund! Hast du Hunger?",
+			"en": "My friend! Are you hungry?"
+		},
+		{
+			"de": "Hallo, Chef! Wie immer?",
+			"en": "Hi, boss! The usual?"
+		},
+		{
+			"de": "Da bist du ja! Der Döner hat schon nach dir gefragt.",
+			"en": "There you are! The döner has been asking about you."
+		}
+	],
+	"talks": [
+		{
+			"topic": "ordering a döner",
+			"line": {
+				"de": "So, was möchtest du? Mit allem? Mit Zwiebeln? Mit scharfer Soße? Vorsicht, scharf heißt hier wirklich scharf!",
+				"en": "So, what would you like? With everything? With onions? With hot sauce? Careful, hot really means hot here!"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Mit allem, aber ohne Zwiebeln.",
+						"en": "With everything, but no onions."
+					},
+					"answer": {
+						"de": "Ah, du hast heute noch ein Date! Alles klar, ohne Zwiebeln.",
+						"en": "Ah, you have a date today! All right, no onions."
+					}
+				},
+				{
+					"say": {
+						"de": "Sehr scharf, bitte!",
+						"en": "Very hot, please!"
+					},
+					"answer": {
+						"de": "Mutig! Hier ist der Döner, und hier ist ein Glas Ayran. Das brauchst du gleich.",
+						"en": "Brave! Here's the döner, and here's a glass of ayran. You'll need it in a moment."
+					}
+				}
+			]
+		},
+		{
+			"topic": "the secret sauce",
+			"line": {
+				"de": "Alle fragen nach meiner Soße. Das Rezept ist von meinem Vater. Nur zwei Menschen kennen es: ich und mein Kopf.",
+				"en": "Everyone asks about my sauce. The recipe is from my father. Only two people know it: me and my head."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Ist da Knoblauch drin?",
+						"en": "Is there garlic in it?"
+					},
+					"answer": {
+						"de": "Ja, Knoblauch und Joghurt. Mehr sage ich nicht. Bist du von der Polizei?",
+						"en": "Yes, garlic and yoghurt. I'm not saying any more. Are you from the police?"
+					}
+				},
+				{
+					"say": {
+						"de": "Und wenn du es vergisst?",
+						"en": "And if you forget it?"
+					},
+					"answer": {
+						"de": "Dann frage ich meine Mutter in Köln. Sie sagt mir alles, aber zuerst sagt sie: „Ruf öfter an!“",
+						"en": "Then I'll ask my mother in Cologne. She tells me everything, but first she says: \"Call more often!\""
+					}
+				}
+			]
+		},
+		{
+			"topic": "football",
+			"line": {
+				"de": "Hast du das Spiel gestern gesehen? Drei zu drei! Ich habe so laut geschrien, die Nachbarn haben mitgefeiert.",
+				"en": "Did you see the match yesterday? Three all! I shouted so loudly, the neighbours celebrated with me."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Welche Mannschaft magst du?",
+						"en": "Which team do you like?"
+					},
+					"answer": {
+						"de": "Köln, immer Köln! Ich bin dort geboren. Man liebt seine Mannschaft auch, wenn sie verliert. Vor allem dann.",
+						"en": "Cologne, always Cologne! I was born there. You love your team even when it loses. Especially then."
+					}
+				},
+				{
+					"say": {
+						"de": "Ich mag Fußball nicht so gern.",
+						"en": "I don't like football that much."
+					},
+					"answer": {
+						"de": "Kein Problem. Dann reden wir über Essen. Das ist auch Sport, nur besser.",
+						"en": "No problem. Then we'll talk about food. That's a sport too, only better."
+					}
+				}
+			]
+		},
+		{
+			"topic": "healthy food",
+			"line": {
+				"de": "Meine Frau ist Ärztin. Sie sagt: „Mehmet, iss mehr Salat!“ Und ich sage: „Im Döner ist doch Salat!“",
+				"en": "My wife is a doctor. She says: \"Mehmet, eat more salad!\" And I say: \"But there's salad in the döner!\""
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Und was sagt sie dann?",
+						"en": "And what does she say then?"
+					},
+					"answer": {
+						"de": "Nichts. Sie guckt nur. Kennst du diesen Blick? Danach habe ich drei Tage Salat gegessen.",
+						"en": "Nothing. She just looks. Do you know that look? After that I ate salad for three days."
+					}
+				},
+				{
+					"say": {
+						"de": "Sie hat recht.",
+						"en": "She's right."
+					},
+					"answer": {
+						"de": "Ich weiß. Sie hat immer recht. Aber sag ihr das nicht, sie weiß es schon.",
+						"en": "I know. She's always right. But don't tell her, she already knows."
+					}
+				}
+			]
+		},
+		{
+			"topic": "opening the shop",
+			"line": {
+				"de": "Vor zwölf Jahren habe ich diesen Laden aufgemacht. Am ersten Tag sind nur vier Kunden gekommen. Vier!",
+				"en": "I opened this shop twelve years ago. On the first day only four customers came. Four!"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Warst du traurig?",
+						"en": "Were you sad?"
+					},
+					"answer": {
+						"de": "Ein bisschen. Aber alle vier sind am nächsten Tag wieder da gewesen. Da habe ich gewusst: Das wird gut.",
+						"en": "A little. But all four were back the next day. Then I knew: this is going to be good."
+					}
+				},
+				{
+					"say": {
+						"de": "Und heute?",
+						"en": "And today?"
+					},
+					"answer": {
+						"de": "Heute kommen hundert! Und die ersten vier bekommen den Tee immer noch umsonst.",
+						"en": "Today a hundred come! And the first four still get their tea for free."
+					}
+				}
+			]
+		},
+		{
+			"topic": "a bad joke",
+			"line": {
+				"de": "Ich habe einen neuen Witz: Was ist grün und klopft an die Tür?",
+				"en": "I have a new joke: what is green and knocks at the door?"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Keine Ahnung. Was?",
+						"en": "No idea. What?"
+					},
+					"answer": {
+						"de": "Ein Klopfsalat! Verstehst du? Kopfsalat, Klopfsalat! Ach, komm, der ist gut!",
+						"en": "A knocking lettuce! Do you get it? \"Kopfsalat\" is lettuce, \"Klopfsalat\" is a knocking one! Oh come on, that's a good one!"
+					}
+				},
+				{
+					"say": {
+						"de": "Bitte nicht noch ein Witz!",
+						"en": "Please, not another joke!"
+					},
+					"answer": {
+						"de": "Du klingst wie mein Sohn. Aber er lacht dann doch immer.",
+						"en": "You sound like my son. But he always laughs in the end."
+					}
+				}
+			]
+		}
+	],
+	"goodbyes": [
+		{
+			"de": "Mach's gut, mein Freund! Und iss was!",
+			"en": "Take care, my friend! And eat something!"
+		},
+		{
+			"de": "Bis bald, Chef!",
+			"en": "See you soon, boss!"
+		}
+	]
+}

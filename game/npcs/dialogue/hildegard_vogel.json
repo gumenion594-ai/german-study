@@ -1,0 +1,206 @@
+{
+	"first_meeting": {
+		"de": "Guten Tag, ich bin Hildegard Vogel. Sie wohnen in dem Haus, das so lange leer stand, nicht wahr? Wie schön, dass dort wieder Licht brennt.",
+		"en": "Hello, I'm Hildegard Vogel. You live in the house that was empty for so long, don't you? How lovely that there's a light on there again."
+	},
+	"greetings": [
+		{
+			"de": "Ach, wie nett. Kommen Sie, bleiben Sie einen Moment bei mir.",
+			"en": "Oh, how nice. Come, stay with me for a moment."
+		},
+		{
+			"de": "Guten Tag, mein Kind. Haben Sie heute schon etwas Schönes erlebt?",
+			"en": "Hello, my dear. Has anything nice happened to you today?"
+		},
+		{
+			"de": "Sie sind es! Einen Augenblick, ich suche nur meine Brille.",
+			"en": "It's you! One moment, I'm just looking for my glasses."
+		}
+	],
+	"talks": [
+		{
+			"topic": "singing in the choir",
+			"line": {
+				"de": "Ich singe seit sechzig Jahren im Kirchenchor. Früher habe ich Sopran gesungen, heute singe ich lieber ein bisschen tiefer.",
+				"en": "I've been singing in the church choir for sixty years. I used to sing soprano, now I prefer to sing a little lower."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Kann ich beim Chor mitmachen?",
+						"en": "Can I join the choir?"
+					},
+					"answer": {
+						"de": "Natürlich! Man muss nicht perfekt singen. Man muss nur zuhören können, das ist viel schwerer.",
+						"en": "Of course! You don't have to sing perfectly. You just have to be able to listen, which is much harder."
+					}
+				},
+				{
+					"say": {
+						"de": "Welches Lied mögen Sie am liebsten?",
+						"en": "Which song do you like best?"
+					},
+					"answer": {
+						"de": "„Der Mond ist aufgegangen“. Das hat meine Mutter mir vorgesungen, wenn ich nicht einschlafen konnte.",
+						"en": "\"The moon has risen\". My mother used to sing it to me when I couldn't fall asleep."
+					}
+				}
+			]
+		},
+		{
+			"topic": "how they met",
+			"line": {
+				"de": "Meinen Mann habe ich im Zug kennengelernt. Er war der Lokführer, und ich hatte meinen Hut im Abteil vergessen.",
+				"en": "I met my husband on a train. He was the driver, and I had left my hat in the compartment."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Hat er Ihnen den Hut zurückgebracht?",
+						"en": "Did he bring you the hat back?"
+					},
+					"answer": {
+						"de": "Ja, am nächsten Tag, mit Blumen darin. Karl! Können Sie sich das vorstellen?",
+						"en": "Yes, the next day, with flowers in it. Karl! Can you imagine that?"
+					}
+				},
+				{
+					"say": {
+						"de": "Wie romantisch!",
+						"en": "How romantic!"
+					},
+					"answer": {
+						"de": "Er behauptet bis heute, die Blumen seien aus Versehen hineingefallen.",
+						"en": "To this day he claims that the flowers fell in by accident."
+					}
+				}
+			]
+		},
+		{
+			"topic": "lost glasses",
+			"line": {
+				"de": "Ich suche schon den ganzen Tag meine Brille. Ich war im Garten, in der Küche und im Keller. Sie ist einfach weg.",
+				"en": "I've been looking for my glasses all day. I've been in the garden, in the kitchen and in the cellar. They're simply gone."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Frau Vogel, sie ist auf Ihrem Kopf.",
+						"en": "Mrs Vogel, they're on your head."
+					},
+					"answer": {
+						"de": "Ach du liebe Zeit! Darum konnte ich beim Suchen nichts sehen.",
+						"en": "Good heavens! That's why I couldn't see anything while I was looking."
+					}
+				},
+				{
+					"say": {
+						"de": "Wann haben Sie sie zuletzt gehabt?",
+						"en": "When did you last have them?"
+					},
+					"answer": {
+						"de": "Als ich die Brille gesucht habe … nein, das war gestern. Oder war das der Schlüssel?",
+						"en": "When I was looking for the glasses … no, that was yesterday. Or was that the key?"
+					}
+				}
+			]
+		},
+		{
+			"topic": "letters",
+			"line": {
+				"de": "Heute schreibt niemand mehr Briefe. Ich habe noch alle Briefe von meiner Freundin Erna, in einer alten Keksdose.",
+				"en": "Nobody writes letters any more. I still have all the letters from my friend Erna, in an old biscuit tin."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Worüber hat sie geschrieben?",
+						"en": "What did she write about?"
+					},
+					"answer": {
+						"de": "Über alles: das Wetter, die Liebe, den Preis der Kartoffeln. Wenn ich sie lese, höre ich ihre Stimme.",
+						"en": "About everything: the weather, love, the price of potatoes. When I read them, I hear her voice."
+					}
+				},
+				{
+					"say": {
+						"de": "Ich schreibe Ihnen einen Brief.",
+						"en": "I'll write you a letter."
+					},
+					"answer": {
+						"de": "Das würden Sie tun? Dann backe ich neue Kekse, damit wieder eine Dose leer wird.",
+						"en": "You would do that? Then I'll bake new biscuits so that another tin gets empty."
+					}
+				}
+			]
+		},
+		{
+			"topic": "the town in the past",
+			"line": {
+				"de": "Wo heute der Supermarkt steht, war früher eine Wiese. Dort haben wir als Kinder Drachen steigen lassen.",
+				"en": "Where the supermarket stands today there used to be a meadow. We flew kites there as children."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Vermissen Sie die alte Zeit?",
+						"en": "Do you miss the old days?"
+					},
+					"answer": {
+						"de": "Manchmal. Aber damals mussten wir im Winter das Eis vom Fenster kratzen, und zwar von innen.",
+						"en": "Sometimes. But back then we had to scrape the ice off the window in winter, and from the inside at that."
+					}
+				},
+				{
+					"say": {
+						"de": "Gibt es noch Orte von damals?",
+						"en": "Are there still places from back then?"
+					},
+					"answer": {
+						"de": "Ja, der große Baum im Park. In den hat jemand meinen Namen geschnitzt. Ich verrate nicht, wer.",
+						"en": "Yes, the big tree in the park. Somebody carved my name into it. I won't tell you who."
+					}
+				}
+			]
+		},
+		{
+			"topic": "poppy seed cake",
+			"line": {
+				"de": "Ich wollte heute einen Mohnkuchen backen, aber ich weiß nicht mehr, ob ich schon Zucker hineingetan habe.",
+				"en": "I wanted to bake a poppy seed cake today, but I can't remember whether I've already put sugar in."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Probieren Sie doch den Teig.",
+						"en": "Just taste the dough."
+					},
+					"answer": {
+						"de": "Das habe ich schon getan. Viermal. Jetzt ist kaum noch Teig da.",
+						"en": "I already have. Four times. Now there's hardly any dough left."
+					}
+				},
+				{
+					"say": {
+						"de": "Ein bisschen mehr Zucker schadet nicht.",
+						"en": "A little more sugar does no harm."
+					},
+					"answer": {
+						"de": "Sie gefallen mir! Aber sagen Sie das nicht vor Frau Doktor Yılmaz.",
+						"en": "I like you! But don't say that in front of Dr Yılmaz."
+					}
+				}
+			]
+		}
+	],
+	"goodbyes": [
+		{
+			"de": "Auf Wiedersehen, mein Kind. Und ziehen Sie sich warm an.",
+			"en": "Goodbye, my dear. And dress warmly."
+		},
+		{
+			"de": "Kommen Sie bald wieder. Ich erzähle Ihnen dann … ach, irgendetwas fällt mir schon ein.",
+			"en": "Come back soon. Then I'll tell you about … oh, I'll think of something."
+		}
+	]
+}
