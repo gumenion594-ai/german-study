@@ -1,0 +1,32 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://city/block.gd" id="1"]
+
+[node name="PostOffice" type="Node3D"]
+
+[node name="Body" type="StaticBody3D" parent="."]
+script = ExtResource("1")
+size = Vector3(14, 7, 12)
+color = Color(0.91, 0.784, 0.196, 1)
+
+[node name="Roof" type="StaticBody3D" parent="."]
+position = Vector3(0, 7, 0)
+script = ExtResource("1")
+size = Vector3(14, 0.4, 12)
+color = Color(0.635, 0.549, 0.137, 1)
+
+[node name="Door" type="StaticBody3D" parent="."]
+position = Vector3(0, 0, 6)
+script = ExtResource("1")
+size = Vector3(2, 2.4, 0.2)
+color = Color(0.29, 0.231, 0.196, 1)
+
+[node name="Sign" type="Label3D" parent="."]
+position = Vector3(0, 3.6, 6.06)
+pixel_size = 0.01
+double_sided = false
+modulate = Color(1, 1, 1, 1)
+text = "Post"
+font_size = 96
+outline_size = 24
+visibility_range_end = 90.0

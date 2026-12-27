@@ -1,0 +1,75 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://city/block.gd" id="1"]
+
+[node name="Arena" type="Node3D"]
+
+[node name="Field" type="StaticBody3D" parent="."]
+script = ExtResource("1")
+size = Vector3(40, 0.07, 26)
+color = Color(0.435, 0.702, 0.361, 1)
+solid = false
+
+[node name="StandBack" type="StaticBody3D" parent="."]
+position = Vector3(0, 0, -16.5)
+script = ExtResource("1")
+size = Vector3(54, 9, 7)
+color = Color(0.604, 0.639, 0.678, 1)
+
+[node name="StandLeft" type="StaticBody3D" parent="."]
+position = Vector3(-23.5, 0, 0)
+script = ExtResource("1")
+size = Vector3(7, 9, 26)
+color = Color(0.604, 0.639, 0.678, 1)
+
+[node name="StandRight" type="StaticBody3D" parent="."]
+position = Vector3(23.5, 0, 0)
+script = ExtResource("1")
+size = Vector3(7, 9, 26)
+color = Color(0.604, 0.639, 0.678, 1)
+
+[node name="StandFrontLeft" type="StaticBody3D" parent="."]
+position = Vector3(-15.5, 0, 16.5)
+script = ExtResource("1")
+size = Vector3(23, 9, 7)
+color = Color(0.604, 0.639, 0.678, 1)
+
+[node name="StandFrontRight" type="StaticBody3D" parent="."]
+position = Vector3(15.5, 0, 16.5)
+script = ExtResource("1")
+size = Vector3(23, 9, 7)
+color = Color(0.604, 0.639, 0.678, 1)
+
+[node name="SeatsBack" type="StaticBody3D" parent="."]
+position = Vector3(0, 0, -11.75)
+script = ExtResource("1")
+size = Vector3(40, 4, 2.5)
+color = Color(0.761, 0.357, 0.306, 1)
+
+[node name="SeatsLeft" type="StaticBody3D" parent="."]
+position = Vector3(-18.75, 0, 0)
+script = ExtResource("1")
+size = Vector3(2.5, 4, 21)
+color = Color(0.761, 0.357, 0.306, 1)
+
+[node name="SeatsRight" type="StaticBody3D" parent="."]
+position = Vector3(18.75, 0, 0)
+script = ExtResource("1")
+size = Vector3(2.5, 4, 21)
+color = Color(0.761, 0.357, 0.306, 1)
+
+[node name="GateBeam" type="StaticBody3D" parent="."]
+position = Vector3(0, 6, 16.5)
+script = ExtResource("1")
+size = Vector3(8, 3, 7)
+color = Color(0.482, 0.51, 0.541, 1)
+
+[node name="Sign" type="Label3D" parent="."]
+position = Vector3(0, 7.5, 20.06)
+pixel_size = 0.018
+double_sided = false
+modulate = Color(1, 1, 1, 1)
+text = "Arena"
+font_size = 96
+outline_size = 24
+visibility_range_end = 90.0
