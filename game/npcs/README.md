@@ -5,11 +5,18 @@
 | File | Holds |
 | --- | --- |
 | `data/characters.json` | Who everyone is. This comes first; scripts follow from it |
+| `data/open_places.json` | Which places are finished, so people go there |
 | `dialogue/<id>.json` | What one person says |
 | `npc_database.gd` | Reads both: `NpcDatabase.shared()` |
 | `npc.tscn`, `npc.gd` | The body, walking, and picking the next topic |
 | `npc_crowd.gd` | Puts everyone in the city and decides where they go |
 | `conversation.tscn`, `conversation.gd` | The name prompt and the conversation panel |
+
+## Sending people to a finished place
+
+For now everyone is on the market square. When a location is finished, add its id to `places` in `data/open_places.json`, for example `"places": ["bakery", "house_01"]`. The people who work there, like going there or live there then walk there by themselves, and visit the square in between. Nothing else needs to change: jobs and homes are already in `characters.json`.
+
+They stand in front of the building, beside the door. To place someone by hand, for example behind a counter, use `stand_at()` on their `Npc`.
 
 ## Changing someone
 

@@ -34,6 +34,7 @@ func _run() -> void:
 	var crowd: NpcCrowd = main.get_node("Location/City/NPCs/Crowd")
 	var player: Player = main.get_node("Player")
 	_check(crowd.people.size() == db.characters.size(), "everyone is in the city")
+	_check_in_center(crowd)
 	_check_spots(crowd)
 	await _check_walking(crowd)
 	await _check_talking(crowd, player)
@@ -88,37 +89,59 @@ func _check_dialogues(db: NpcDatabase) -> void:
 	_check(problems.is_empty(), "every script is complete and nobody shares lines", problems)
 
 
+func _check_in_center(crowd: NpcCrowd) -> void:
+	var square := CityMap.shared().footprint(NpcCrowd.SQUARE)
+	var elsewhere: Array[String] = []
+	var spots: Dictionary[Vector3, bool] = {}
+	for npc: Npc in crowd.people.values():
+		spots[npc.global_position] = true
+		var at_open_place := crowd.open_places.any(func(place: String) -> bool:
+			return npc.global_position.distance_to(CityMap.shared().entrance(place)) < 10.0)
+		if not square.has_point(Vector2(npc.global_position.x, npc.global_position.z)) and not at_open_place:
+			elsewhere.append(npc.name)
+	_check(elsewhere.is_empty(), "everyone is on the market square or at a finished place", elsewhere)
+	_check(spots.size() == crowd.people.size(), "nobody shares a spot")
+
+
 func _check_spots(crowd: NpcCrowd) -> void:
-	var used: Dictionary[String, bool] = {}
+	var used: Dictionary[String, bool] = {NpcCrowd.SQUARE: true}
 	for npc: Npc in crowd.people.values():
 		for place: String in [npc.character.home, npc.character.work] + npc.character.favourite_places:
 			used[place] = true
 	var blocked: Array[String] = []
 	for place in used:
-		for spot in NpcCrowd.SPOTS_PER_PLACE:
+		for spot in crowd.spot_count(place):
 			if _hits_wall(crowd, crowd.spot_position(place, spot)):
 				blocked.append("%s %d" % [place, spot])
 	_check(blocked.is_empty(), "every standing spot is free", blocked)
 
 
-## Everyone walks from home to work, three times as fast to save time.
+## Three trips at three times the speed to save time: across the square, to work
+## as if every place were finished, and back.
 func _check_walking(crowd: NpcCrowd) -> void:
+	crowd.set_physics_process(false)
 	for npc: Npc in crowd.people.values():
 		npc.walk_speed *= 3.0
-		crowd.send(npc, npc.character.work)
 	var in_walls: Dictionary[String, bool] = {}
-	var start: Dictionary[Npc, Vector3] = {}
-	for npc: Npc in crowd.people.values():
-		start[npc] = npc.global_position
-	for i in 200:
-		await _ticks(10)
+	for trip: String in ["across the square", "to work", "back to the square"]:
+		var start: Dictionary[Npc, Vector3] = {}
 		for npc: Npc in crowd.people.values():
-			if _hits_wall(crowd, npc.global_position):
-				in_walls[npc.name + " at " + str(npc.global_position)] = true
-	var moved := crowd.people.values().filter(
-			func(npc: Npc) -> bool: return npc.global_position.distance_to(start[npc]) > 1.0)
-	_check(moved.size() > crowd.people.size() / 2.0, "people walk around")
+			start[npc] = npc.global_position
+			crowd.send(npc, npc.character.work if trip == "to work" else NpcCrowd.SQUARE)
+		for i in 700:
+			await _ticks(10)
+			var walking := false
+			for npc: Npc in crowd.people.values():
+				walking = walking or npc.is_walking()
+				if _hits_wall(crowd, npc.global_position):
+					in_walls["%s %s at %s" % [npc.name, trip, npc.global_position]] = true
+			if not walking:
+				break
+		var late := crowd.people.values().filter(func(npc: Npc) -> bool:
+			return npc.is_walking() or npc.global_position.distance_to(start[npc]) < 0.5)
+		_check(late.is_empty(), "everyone gets %s" % trip, late.map(func(npc: Npc) -> String: return npc.name))
 	_check(in_walls.is_empty(), "nobody walks through walls", in_walls.keys())
+	crowd.set_physics_process(true)
 
 
 func _check_talking(crowd: NpcCrowd, player: Player) -> void:
