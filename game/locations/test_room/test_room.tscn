@@ -1,0 +1,116 @@
+[gd_scene format=3]
+
+[ext_resource type="Shader" path="res://locations/test_room/floor_tiles.gdshader" id="1"]
+
+[sub_resource type="Environment" id="Environment"]
+background_mode = 1
+background_color = Color(0.7, 0.78, 0.85, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.9, 0.93, 1, 1)
+ambient_light_energy = 0.55
+tonemap_mode = 2
+
+[sub_resource type="ShaderMaterial" id="FloorMaterial"]
+shader = ExtResource("1")
+
+[sub_resource type="StandardMaterial3D" id="WallMaterial"]
+albedo_color = Color(0.86, 0.83, 0.77, 1)
+
+[sub_resource type="StandardMaterial3D" id="AccentMaterial"]
+albedo_color = Color(0.45, 0.6, 0.62, 1)
+
+[sub_resource type="StandardMaterial3D" id="CeilingMaterial"]
+albedo_color = Color(0.93, 0.93, 0.91, 1)
+
+[sub_resource type="BoxMesh" id="SlabMesh"]
+size = Vector3(10.4, 0.2, 8.4)
+
+[sub_resource type="BoxShape3D" id="SlabShape"]
+size = Vector3(10.4, 0.2, 8.4)
+
+[sub_resource type="BoxMesh" id="LongWallMesh"]
+size = Vector3(10.4, 3, 0.2)
+
+[sub_resource type="BoxShape3D" id="LongWallShape"]
+size = Vector3(10.4, 3, 0.2)
+
+[sub_resource type="BoxMesh" id="SideWallMesh"]
+size = Vector3(0.2, 3, 8)
+
+[sub_resource type="BoxShape3D" id="SideWallShape"]
+size = Vector3(0.2, 3, 8)
+
+[node name="TestRoom" type="Node3D"]
+
+[node name="Environment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment")
+
+[node name="Light" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.2, 0)
+light_energy = 1.0
+light_color = Color(1, 0.95, 0.86, 1)
+shadow_enabled = true
+omni_range = 12.0
+
+[node name="Spawn" type="Marker3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 3)
+
+[node name="Floor" type="StaticBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+
+[node name="Mesh" type="MeshInstance3D" parent="Floor"]
+mesh = SubResource("SlabMesh")
+surface_material_override/0 = SubResource("FloorMaterial")
+
+[node name="Collision" type="CollisionShape3D" parent="Floor"]
+shape = SubResource("SlabShape")
+
+[node name="Ceiling" type="StaticBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.1, 0)
+
+[node name="Mesh" type="MeshInstance3D" parent="Ceiling"]
+mesh = SubResource("SlabMesh")
+surface_material_override/0 = SubResource("CeilingMaterial")
+
+[node name="Collision" type="CollisionShape3D" parent="Ceiling"]
+shape = SubResource("SlabShape")
+
+[node name="WallFront" type="StaticBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, -4.1)
+
+[node name="Mesh" type="MeshInstance3D" parent="WallFront"]
+mesh = SubResource("LongWallMesh")
+surface_material_override/0 = SubResource("AccentMaterial")
+
+[node name="Collision" type="CollisionShape3D" parent="WallFront"]
+shape = SubResource("LongWallShape")
+
+[node name="WallBack" type="StaticBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 4.1)
+
+[node name="Mesh" type="MeshInstance3D" parent="WallBack"]
+mesh = SubResource("LongWallMesh")
+surface_material_override/0 = SubResource("WallMaterial")
+
+[node name="Collision" type="CollisionShape3D" parent="WallBack"]
+shape = SubResource("LongWallShape")
+
+[node name="WallLeft" type="StaticBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.1, 1.5, 0)
+
+[node name="Mesh" type="MeshInstance3D" parent="WallLeft"]
+mesh = SubResource("SideWallMesh")
+surface_material_override/0 = SubResource("WallMaterial")
+
+[node name="Collision" type="CollisionShape3D" parent="WallLeft"]
+shape = SubResource("SideWallShape")
+
+[node name="WallRight" type="StaticBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.1, 1.5, 0)
+
+[node name="Mesh" type="MeshInstance3D" parent="WallRight"]
+mesh = SubResource("SideWallMesh")
+surface_material_override/0 = SubResource("WallMaterial")
+
+[node name="Collision" type="CollisionShape3D" parent="WallRight"]
+shape = SubResource("SideWallShape")

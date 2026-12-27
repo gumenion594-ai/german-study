@@ -2,7 +2,7 @@
 
 The goal is an installable 3D game where you walk around, talk to people and use things to learn German. The plan is in [docs/game-plan.md](docs/game-plan.md).
 
-What is in the repo today is a 2D browser prototype, described below.
+The 3D game is in [game/](game/README.md): so far, a first-person player in one empty test room. The 2D browser prototype it grew out of is described below.
 
 ## Prototype: Omas Geburtstag
 

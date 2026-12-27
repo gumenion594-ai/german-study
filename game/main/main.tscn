@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://main/main.gd" id="1"]
+[ext_resource type="PackedScene" path="res://locations/test_room/test_room.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://player/player.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://ui/start_hint.tscn" id="4"]
+
+[node name="Main" type="Node3D"]
+script = ExtResource("1")
+start_location = ExtResource("2")
+
+[node name="Location" type="Node3D" parent="."]
+
+[node name="Player" parent="." instance=ExtResource("3")]
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="StartHint" parent="UI" instance=ExtResource("4")]
