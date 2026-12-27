@@ -13,6 +13,8 @@ Open this folder's `project.godot` in Godot and press **F5**. Click the window t
 | Mouse | Look around |
 | Esc | Free the mouse |
 
+On Windows the game uses Vulkan. With Direct3D 12, a laptop with an older Intel Iris Xe driver (30.0.101.1692) showed only a black window. When testing graphics changes, look at the real window: screenshots taken inside the game looked fine while the window was black.
+
 The game uses the Mobile renderer, which on a laptop with Intel Iris Xe graphics ran this room at about twice the frame rate of Forward+. Leave SSAO off: in Forward+ it cut 86 fps to 20.
 
 Speed, acceleration, mouse sensitivity and look limits are in the Inspector on `player/player.tscn`.
