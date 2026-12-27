@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Omas Geburtstag</title>
+<meta name="claude:search" content="A German learning video game for beginners. You walk around a small pixel-art German town, talk to people, order at the bakery, buy apples and meet a train, all in German, to get Grandma's birthday party ready. You collect words with der, die and das in a wordbook and practise them later. Also known as a language learning RPG or adventure, like Duolingo as a small Zelda-style town.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffcc00">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main id="game">
+  <canvas id="view" tabindex="0" aria-label="The town of Kleinbach. Move with the arrow keys or tap where you want to go."></canvas>
+
+  <header id="hud" hidden>
+    <button id="goal" title="Walk there"><span id="goalText"></span><small id="goalHint">Tap to walk there</small></button>
+    <nav>
+      <button id="bookBtn" class="small">Words <b id="bookCount">0</b></button>
+      <button id="soundBtn" class="small" aria-pressed="true">Sound on</button>
+    </nav>
+  </header>
+
+  <button id="act" hidden></button>
+  <p id="toast" role="status" aria-live="polite"></p>
+
+  <section id="talk" hidden aria-live="polite">
+    <div class="who"><canvas id="face" width="18" height="16"></canvas><strong id="speaker"></strong><span id="role"></span><progress id="prog" max="1" value="0" aria-label="Progress in this conversation"></progress><button id="leave" class="plain">Leave</button></div>
+    <div id="line"><p lang="de" id="german"></p><p id="english"></p>
+      <div class="tools"><button id="hear" class="plain">Hear it</button><button id="trans" class="plain" aria-pressed="false">Show English</button></div></div>
+    <div id="task"></div>
+  </section>
+
+  <form id="title">
+    <div class="sign"><h1 lang="de">Omas Geburtstag</h1><hr><p>A German adventure in Kleinbach</p></div>
+    <div class="start">
+      <p>Grandma Hilde turns eighty today, and nothing is ready. Get everything she needs, in German.</p>
+      <div id="newGame"><label for="name">Your name</label><input id="name" maxlength="14" autocomplete="off" spellcheck="false" placeholder="Alex"></div>
+      <button id="play" class="go">Start</button>
+      <button id="again" type="button" class="plain" hidden>Start over</button>
+    </div>
+  </form>
+</main>
+
+<dialog id="book" aria-labelledby="bookTitle">
+  <div class="top"><h2 id="bookTitle" lang="de">Wörterbuch</h2><button id="bookClose" class="small">Close</button></div>
+  <div id="bookBody"></div>
+</dialog>
+
+<script src="js/data.js"></script>
+<script src="js/world.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
