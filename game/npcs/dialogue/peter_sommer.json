@@ -1,0 +1,206 @@
+{
+	"first_meeting": {
+		"de": "Guten Tag. Ich bin Peter. Ich bin Gärtner. Das ist mein Park.",
+		"en": "Good day. I'm Peter. I'm a gardener. This is my park."
+	},
+	"greetings": [
+		{
+			"de": "Ah, hallo. Schönes Wetter.",
+			"en": "Ah, hello. Nice weather."
+		},
+		{
+			"de": "Guten Tag. Die Rosen sind da.",
+			"en": "Good day. The roses are here."
+		},
+		{
+			"de": "Hallo. Kommen Sie. Hier ist Schatten.",
+			"en": "Hello. Come. There's shade here."
+		}
+	],
+	"talks": [
+		{
+			"topic": "roses",
+			"line": {
+				"de": "Das ist eine Rose. Sie ist rot. Sie heißt Ingrid, wie meine Frau.",
+				"en": "This is a rose. It is red. It's called Ingrid, like my wife."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Sie ist sehr schön.",
+						"en": "It's very beautiful."
+					},
+					"answer": {
+						"de": "Ja. Aber Vorsicht! Sie hat Dornen.",
+						"en": "Yes. But careful! It has thorns."
+					}
+				},
+				{
+					"say": {
+						"de": "Weiß Ihre Frau das?",
+						"en": "Does your wife know?"
+					},
+					"answer": {
+						"de": "Ja. Sie lacht. Dann sagt sie: „Die Rose ist zu klein.“",
+						"en": "Yes. She laughs. Then she says: \"The rose is too small.\""
+					}
+				}
+			]
+		},
+		{
+			"topic": "weather",
+			"line": {
+				"de": "Die Wolke dort ist dunkel. Der Regen kommt. Das ist gut.",
+				"en": "That cloud is dark. The rain is coming. That's good."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Mögen Sie Regen?",
+						"en": "Do you like rain?"
+					},
+					"answer": {
+						"de": "Ja. Die Blumen trinken, und ich trinke Tee.",
+						"en": "Yes. The flowers drink, and I drink tea."
+					}
+				},
+				{
+					"say": {
+						"de": "Ich habe keinen Regenschirm.",
+						"en": "I don't have an umbrella."
+					},
+					"answer": {
+						"de": "Kein Problem. Der Baum hier ist groß.",
+						"en": "No problem. This tree is big."
+					}
+				}
+			]
+		},
+		{
+			"topic": "his favourite tree",
+			"line": {
+				"de": "Der Baum ist zweihundert Jahre alt. Er ist mein Freund.",
+				"en": "The tree is two hundred years old. He is my friend."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Sprechen Sie mit dem Baum?",
+						"en": "Do you talk to the tree?"
+					},
+					"answer": {
+						"de": "Nein. Wir sind beide still. Das ist schön.",
+						"en": "No. We're both quiet. That's nice."
+					}
+				},
+				{
+					"say": {
+						"de": "Das ist sehr alt!",
+						"en": "That's very old!"
+					},
+					"answer": {
+						"de": "Ja. Ich bin vierundsechzig. Hier bin ich jung!",
+						"en": "Yes. I'm sixty-four. Here I'm young!"
+					}
+				}
+			]
+		},
+		{
+			"topic": "birds",
+			"line": {
+				"de": "Hören Sie? Das ist eine Amsel. Sie singt jeden Morgen.",
+				"en": "Can you hear? That's a blackbird. It sings every morning."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Wo ist sie?",
+						"en": "Where is it?"
+					},
+					"answer": {
+						"de": "Dort oben. Sie ist schwarz, und der Schnabel ist gelb.",
+						"en": "Up there. It is black, and its beak is yellow."
+					}
+				},
+				{
+					"say": {
+						"de": "Sie singt gut.",
+						"en": "It sings well."
+					},
+					"answer": {
+						"de": "Sehr gut. Meine Frau sagt: „Besser als die Tenöre!“",
+						"en": "Very well. My wife says: \"Better than the tenors!\""
+					}
+				}
+			]
+		},
+		{
+			"topic": "lunch",
+			"line": {
+				"de": "Es ist zwölf Uhr. Ich esse jetzt. Ich habe Brot, Käse und einen Apfel. Möchten Sie den Apfel?",
+				"en": "It's twelve o'clock. I'm eating now. I have bread, cheese and an apple. Would you like the apple?"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Ja, gern. Danke!",
+						"en": "Yes, please. Thank you!"
+					},
+					"answer": {
+						"de": "Bitte. Er ist aus meinem Garten. Er ist süß.",
+						"en": "You're welcome. It's from my garden. It's sweet."
+					}
+				},
+				{
+					"say": {
+						"de": "Nein, danke. Ich bin satt.",
+						"en": "No, thank you. I'm full."
+					},
+					"answer": {
+						"de": "Gut. Dann isst die Amsel den Apfel.",
+						"en": "Good. Then the blackbird will eat the apple."
+					}
+				}
+			]
+		},
+		{
+			"topic": "the maze hedges",
+			"line": {
+				"de": "Heute arbeite ich im Labyrinth. Die Hecken sind hoch. Ich schneide sie.",
+				"en": "Today I'm working in the maze. The hedges are high. I cut them."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Finden Sie den Ausgang?",
+						"en": "Do you find the exit?"
+					},
+					"answer": {
+						"de": "Ja. Aber Walter sagt nichts. Er sitzt da und lacht.",
+						"en": "Yes. But Walter doesn't say anything. He sits there and laughs."
+					}
+				},
+				{
+					"say": {
+						"de": "Ist das schwer?",
+						"en": "Is it hard?"
+					},
+					"answer": {
+						"de": "Nein. Es ist nur langsam. Langsam ist gut.",
+						"en": "No. It's just slow. Slow is good."
+					}
+				}
+			]
+		}
+	],
+	"goodbyes": [
+		{
+			"de": "Auf Wiedersehen. Und Vorsicht, die Tulpen!",
+			"en": "Goodbye. And careful, the tulips!"
+		},
+		{
+			"de": "Tschüss. Morgen ist auch ein schöner Tag.",
+			"en": "Bye. Tomorrow is a nice day too."
+		}
+	]
+}

@@ -1,0 +1,206 @@
+{
+	"first_meeting": {
+		"de": "Hi. Lena. Ja, die Tochter vom Bäcker, und nein, ich habe kein Brot dabei. Das fragen nämlich alle.",
+		"en": "Hi. Lena. Yes, the baker's daughter, and no, I don't have any bread with me. Everyone asks that, you see."
+	},
+	"greetings": [
+		{
+			"de": "Ach, du. Ich dachte schon, es passiert heute gar nichts mehr.",
+			"en": "Oh, you. I was starting to think nothing would happen today."
+		},
+		{
+			"de": "Hey. Bist du freiwillig hier?",
+			"en": "Hey. Are you here by choice?"
+		},
+		{
+			"de": "Na, hast du dich verlaufen?",
+			"en": "So, did you get lost?"
+		}
+	],
+	"talks": [
+		{
+			"topic": "drawing",
+			"line": {
+				"de": "Ich zeichne gerade die Leute, die vorbeigehen. Die meisten sehen aus, als hätten sie Zahnschmerzen.",
+				"en": "I'm drawing the people who walk past. Most of them look as if they had toothache."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Darf ich mal sehen?",
+						"en": "Can I have a look?"
+					},
+					"answer": {
+						"de": "Okay, aber nur kurz. Und sag nicht „hübsch“. Hübsch sind Servietten.",
+						"en": "Okay, but only for a second. And don't say \"pretty\". Napkins are pretty."
+					}
+				},
+				{
+					"say": {
+						"de": "Zeichnest du mich auch?",
+						"en": "Will you draw me too?"
+					},
+					"answer": {
+						"de": "Schon passiert. Du hast eine interessante Nase. Das ist ein Kompliment, glaube ich.",
+						"en": "Already done. You have an interesting nose. That's a compliment, I think."
+					}
+				}
+			]
+		},
+		{
+			"topic": "maths test",
+			"line": {
+				"de": "Morgen schreiben wir eine Matheklausur. Ich bin super vorbereitet: Ich weiß schon, in welchem Raum sie ist.",
+				"en": "We have a maths exam tomorrow. I'm extremely well prepared: I already know which room it's in."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Soll ich dir beim Lernen helfen?",
+						"en": "Shall I help you study?"
+					},
+					"answer": {
+						"de": "Das ist echt nett. Aber wenn du mir jetzt Brüche erklärst, muss ich leider weglaufen.",
+						"en": "That's really nice. But if you explain fractions to me now, I'll unfortunately have to run away."
+					}
+				},
+				{
+					"say": {
+						"de": "Du schaffst das bestimmt.",
+						"en": "I'm sure you'll manage."
+					},
+					"answer": {
+						"de": "Klar. Und wenn nicht, war es Kunst.",
+						"en": "Sure. And if I don't, it was art."
+					}
+				}
+			]
+		},
+		{
+			"topic": "life in a small town",
+			"line": {
+				"de": "Das Spannendste, was hier letzte Woche passiert ist: Der Supermarkt hat die Nudeln umgestellt. Drei Leute haben geweint.",
+				"en": "The most exciting thing that happened here last week: the supermarket moved the pasta. Three people cried."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Willst du später wegziehen?",
+						"en": "Do you want to move away later?"
+					},
+					"answer": {
+						"de": "Ja, nach Leipzig oder Hamburg. Aber wahrscheinlich vermisse ich dann den Geruch von frischem Brot. Schrecklich, oder?",
+						"en": "Yes, to Leipzig or Hamburg. But I'll probably miss the smell of fresh bread then. Awful, isn't it?"
+					}
+				},
+				{
+					"say": {
+						"de": "Ich finde es hier schön ruhig.",
+						"en": "I find it nice and quiet here."
+					},
+					"answer": {
+						"de": "Ruhig, genau. So ruhig, dass man die Pflanzen wachsen hört.",
+						"en": "Quiet, exactly. So quiet that you can hear the plants growing."
+					}
+				}
+			]
+		},
+		{
+			"topic": "music",
+			"line": {
+				"de": "Kennst du Ibrahim, der im Park Gitarre spielt? Er hat gesagt, ich soll ein Plakat für ihn malen. Mein erster richtiger Auftrag!",
+				"en": "Do you know Ibrahim, who plays the guitar in the park? He said I should paint a poster for him. My first real commission!"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Das ist toll! Was malst du?",
+						"en": "That's great! What will you paint?"
+					},
+					"answer": {
+						"de": "Eine Gitarre, aus der Vögel fliegen. Oder Kaffee. Er trinkt nämlich mehr Kaffee, als er Lieder schreibt.",
+						"en": "A guitar with birds flying out of it. Or coffee. He drinks more coffee than he writes songs, you know."
+					}
+				},
+				{
+					"say": {
+						"de": "Bezahlt er dich dafür?",
+						"en": "Is he paying you for it?"
+					},
+					"answer": {
+						"de": "Mit einem Lied. Davon kann ich mir leider keine Farben kaufen, aber es ist ein gutes Lied.",
+						"en": "With a song. I can't buy paint with that, sadly, but it's a good song."
+					}
+				}
+			]
+		},
+		{
+			"topic": "getting around on a bike",
+			"line": {
+				"de": "Mein Fahrrad quietscht so laut, dass die Leute mich schon hören, bevor sie mich sehen. Wie bei einer Königin, nur ohne Trompeten.",
+				"en": "My bike squeaks so loudly that people hear me before they see me. Like a queen, only without trumpets."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Du brauchst nur ein bisschen Öl.",
+						"en": "You just need a bit of oil."
+					},
+					"answer": {
+						"de": "Ich weiß. Aber dann müsste ich ja klingeln wie alle anderen.",
+						"en": "I know. But then I'd have to ring my bell like everyone else."
+					}
+				},
+				{
+					"say": {
+						"de": "Fährst du immer mit dem Fahrrad?",
+						"en": "Do you always go by bike?"
+					},
+					"answer": {
+						"de": "Ja, auch wenn es regnet. Der Bus kommt nämlich nur, wenn er Lust hat.",
+						"en": "Yes, even when it rains. The bus only comes when it feels like it, you see."
+					}
+				}
+			]
+		},
+		{
+			"topic": "vegetarian",
+			"line": {
+				"de": "Ich esse seit einem Jahr kein Fleisch mehr. Seitdem fragt mich jede Tante, ob ich krank bin.",
+				"en": "I haven't eaten meat for a year. Since then every aunt has been asking me if I'm ill."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Warum hast du damit aufgehört?",
+						"en": "Why did you stop?"
+					},
+					"answer": {
+						"de": "Wegen der Tiere und wegen des Klimas. Und weil ich gern diskutiere, wenn ich ehrlich bin.",
+						"en": "Because of the animals and because of the climate. And because I like arguing, if I'm honest."
+					}
+				},
+				{
+					"say": {
+						"de": "Vermisst du nichts?",
+						"en": "Don't you miss anything?"
+					},
+					"answer": {
+						"de": "Doch, Salami. Aber sag das bloß nicht weiter, ich habe einen Ruf zu verlieren.",
+						"en": "Yes, salami. But don't you dare tell anyone, I have a reputation to lose."
+					}
+				}
+			]
+		}
+	],
+	"goodbyes": [
+		{
+			"de": "Ich muss los. Leider. Also nicht leider.",
+			"en": "I have to go. Sadly. Well, not sadly."
+		},
+		{
+			"de": "Man sieht sich. In dieser Stadt sowieso.",
+			"en": "See you around. In this town, anyway."
+		}
+	]
+}

@@ -1,0 +1,206 @@
+{
+	"first_meeting": {
+		"de": "Ciao! Ich bin Luca. Ich mache Kaffee, aber eigentlich mache ich Menschen glücklich. Der Kaffee ist nur der Weg dorthin.",
+		"en": "Ciao! I'm Luca. I make coffee, but actually I make people happy. The coffee is only the way there."
+	},
+	"greetings": [
+		{
+			"de": "Endlich! Ohne dich war der Vormittag eine Tragödie!",
+			"en": "At last! Without you the morning was a tragedy!"
+		},
+		{
+			"de": "Ciao! Du kommst genau in dem Moment, in dem die Milch perfekt ist.",
+			"en": "Ciao! You've come at the exact moment when the milk is perfect."
+		},
+		{
+			"de": "Da bist du ja! Frag mich nicht, wie es mir geht. Na gut, frag mich!",
+			"en": "There you are! Don't ask me how I am. All right, ask me!"
+		}
+	],
+	"talks": [
+		{
+			"topic": "ordering coffee",
+			"line": {
+				"de": "Was darf ich dir machen? Einen Espresso, wenn du mutig bist, oder einen Cappuccino, wenn du heute eine Umarmung brauchst?",
+				"en": "What can I make you? An espresso if you're brave, or a cappuccino if you need a hug today?"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Einen Cappuccino, bitte.",
+						"en": "A cappuccino, please."
+					},
+					"answer": {
+						"de": "Ich wusste es! Schau, ich habe dir ein Herz in den Schaum gemalt. Na ja, heute ist es eher eine Kartoffel, aber mit Gefühl.",
+						"en": "I knew it! Look, I've drawn you a heart in the foam. Well, today it's more of a potato, but made with feeling."
+					}
+				},
+				{
+					"say": {
+						"de": "Hast du auch Tee?",
+						"en": "Do you have tea as well?"
+					},
+					"answer": {
+						"de": "Tee? In meinem Café? Das tut weh, hier drin. Pfefferminze oder Kamille?",
+						"en": "Tea? In my café? That hurts, in here. Peppermint or chamomile?"
+					}
+				}
+			]
+		},
+		{
+			"topic": "cappuccino after dinner",
+			"line": {
+				"de": "Heute hat jemand einen Cappuccino zur Pizza bestellt. Ich habe gelächelt, aber innerlich habe ich meine Großmutter weinen gehört.",
+				"en": "Today someone ordered a cappuccino with pizza. I smiled, but inside I heard my grandmother crying."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Darf man das nicht?",
+						"en": "Aren't you allowed to do that?"
+					},
+					"answer": {
+						"de": "Man darf alles. Man darf auch Socken in Sandalen tragen. Die Frage ist, ob man damit leben kann.",
+						"en": "You're allowed to do anything. You're also allowed to wear socks in sandals. The question is whether you can live with it."
+					}
+				},
+				{
+					"say": {
+						"de": "Das mache ich auch manchmal.",
+						"en": "I do that sometimes too."
+					},
+					"answer": {
+						"de": "Psst! Sag es leise. Ich mag dich, deshalb vergesse ich es sofort wieder.",
+						"en": "Shh! Say it quietly. I like you, so I'll forget it again at once."
+					}
+				}
+			]
+		},
+		{
+			"topic": "being in love",
+			"line": {
+				"de": "Ich bin verliebt! Sie bestellt immer einen doppelten Espresso und liest dabei ein Buch. Ich weiß nicht einmal, wie sie heißt.",
+				"en": "I'm in love! She always orders a double espresso and reads a book while she drinks it. I don't even know her name."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Frag sie doch nach dem Buch!",
+						"en": "Ask her about the book!"
+					},
+					"answer": {
+						"de": "Das ist genial! Aber dann muss ich es auch lesen. Es hat achthundert Seiten. Für die Liebe schaffe ich zweihundert.",
+						"en": "That's brilliant! But then I'll have to read it too. It has eight hundred pages. For love I can manage two hundred."
+					}
+				},
+				{
+					"say": {
+						"de": "Letzte Woche warst du auch verliebt.",
+						"en": "You were in love last week too."
+					},
+					"answer": {
+						"de": "Das war etwas ganz anderes! Das war letzte Woche.",
+						"en": "That was something completely different! That was last week."
+					}
+				}
+			]
+		},
+		{
+			"topic": "the coffee machine",
+			"line": {
+				"de": "Meine Kaffeemaschine heißt Giulietta. Sie ist alt und launisch, und wenn man sie nicht lobt, macht sie nur heißes Wasser.",
+				"en": "My coffee machine is called Giulietta. She's old and moody, and if you don't praise her, she only makes hot water."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Was sagst du zu ihr?",
+						"en": "What do you say to her?"
+					},
+					"answer": {
+						"de": "„Du bist die Schönste, Giulietta.“ Dann zischt sie, und das heißt: „Ich weiß.“",
+						"en": "\"You're the most beautiful, Giulietta.\" Then she hisses, and that means: \"I know.\""
+					}
+				},
+				{
+					"say": {
+						"de": "Kauf doch eine neue Maschine.",
+						"en": "Buy a new machine."
+					},
+					"answer": {
+						"de": "Bitte nicht so laut! Wenn sie das gehört hat, gibt es heute für niemanden mehr Kaffee.",
+						"en": "Not so loud, please! If she heard that, there'll be no more coffee for anyone today."
+					}
+				}
+			]
+		},
+		{
+			"topic": "missing the sea",
+			"line": {
+				"de": "Ich komme aus Triest. Wenn dort der Wind weht, müssen sich die Leute an der Laterne festhalten. Hier fliegt nicht einmal eine Serviette weg.",
+				"en": "I'm from Trieste. When the wind blows there, people have to hold on to the lamp posts. Here not even a napkin flies away."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Warum bist du weggegangen?",
+						"en": "Why did you leave?"
+					},
+					"answer": {
+						"de": "Wegen einer Frau. Sie ist gegangen, aber ich bin geblieben, weil die Stadt freundlich zu mir war.",
+						"en": "Because of a woman. She left, but I stayed, because the town was kind to me."
+					}
+				},
+				{
+					"say": {
+						"de": "Hast du Heimweh?",
+						"en": "Are you homesick?"
+					},
+					"answer": {
+						"de": "Sonntags, wenn es still ist. Dann rufe ich meine Mutter an, und danach ist es drei Stunden lang nicht mehr still.",
+						"en": "On Sundays when it's quiet. Then I call my mother, and after that it isn't quiet for three hours."
+					}
+				}
+			]
+		},
+		{
+			"topic": "the cinema friend",
+			"line": {
+				"de": "Mittwochs gehe ich ins Kino. Viktor zeigt dann alte Liebesfilme, und wir sitzen zu zweit im Saal und weinen.",
+				"en": "On Wednesdays I go to the cinema. Viktor shows old romantic films then, and the two of us sit in the auditorium and cry."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Welcher Film war der traurigste?",
+						"en": "Which film was the saddest?"
+					},
+					"answer": {
+						"de": "Der, in dem sie am Ende in den Zug steigt. Ich habe „Bleib!“ gerufen. Viktor hat gesagt, dass sie mich seit 1951 nicht hört.",
+						"en": "The one where she gets on the train at the end. I shouted \"Stay!\". Viktor said she hasn't been able to hear me since 1951."
+					}
+				},
+				{
+					"say": {
+						"de": "Ich mag lieber Komödien.",
+						"en": "I prefer comedies."
+					},
+					"answer": {
+						"de": "Eine Komödie ist nur eine Tragödie, bei der jemand hinfällt. Aber gut, nächsten Mittwoch wählst du aus.",
+						"en": "A comedy is only a tragedy in which somebody falls over. But fine, next Wednesday you choose."
+					}
+				}
+			]
+		}
+	],
+	"goodbyes": [
+		{
+			"de": "Ciao! Vergiss mich nicht! Oder wenigstens den Kaffee nicht!",
+			"en": "Ciao! Don't forget me! Or at least not the coffee!"
+		},
+		{
+			"de": "Geh nur! Ich bleibe hier, allein, mit zwölf Kunden.",
+			"en": "Just go! I'll stay here, alone, with twelve customers."
+		}
+	]
+}

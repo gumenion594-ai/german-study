@@ -1,0 +1,206 @@
+{
+	"first_meeting": {
+		"de": "Guten Tag! Ich heiße Claudia Vogel und bin Lehrerin für Deutsch. Lernen Sie Deutsch? Ich spreche gern langsam mit Ihnen.",
+		"en": "Hello! My name is Claudia Vogel and I'm a German teacher. Are you learning German? I'm happy to speak slowly with you."
+	},
+	"greetings": [
+		{
+			"de": "Hallo! Ihr Deutsch ist heute schon besser als gestern.",
+			"en": "Hello! Your German is already better today than yesterday."
+		},
+		{
+			"de": "Guten Tag! Haben Sie heute ein neues Wort gelernt?",
+			"en": "Hello! Have you learned a new word today?"
+		},
+		{
+			"de": "Wie schön! Wir üben ein bisschen, ja?",
+			"en": "How nice! Let's practise a little, shall we?"
+		}
+	],
+	"talks": [
+		{
+			"topic": "der, die, das",
+			"line": {
+				"de": "Viele Leute fragen: Warum heißt es „der Löffel“, „die Gabel“ und „das Messer“? Es gibt leider keinen Grund! Lernen Sie das Wort immer mit dem Artikel.",
+				"en": "Many people ask: why is it \"der Löffel\", \"die Gabel\" and \"das Messer\"? Unfortunately there is no reason! Always learn the word with its article."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Haben Sie einen Tipp für mich?",
+						"en": "Do you have a tip for me?"
+					},
+					"answer": {
+						"de": "Ja! Wörter mit „-ung“ sind immer feminin: die Wohnung, die Zeitung, die Übung. Das hilft sehr.",
+						"en": "Yes! Words with \"-ung\" are always feminine: die Wohnung, die Zeitung, die Übung. That helps a lot."
+					}
+				},
+				{
+					"say": {
+						"de": "Das ist so schwer!",
+						"en": "That's so hard!"
+					},
+					"answer": {
+						"de": "Ich weiß. Aber auch mit einem falschen Artikel bekommen Sie eine Gabel. Haben Sie keine Angst!",
+						"en": "I know. But even with the wrong article you'll get a fork. Don't be afraid!"
+					}
+				}
+			]
+		},
+		{
+			"topic": "mistakes are good",
+			"line": {
+				"de": "In meiner Klasse feiern wir Fehler. Der schönste Fehler der Woche kommt an die Tafel, und alle klatschen.",
+				"en": "In my class we celebrate mistakes. The nicest mistake of the week goes on the board, and everyone claps."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Was war der schönste Fehler?",
+						"en": "What was the nicest mistake?"
+					},
+					"answer": {
+						"de": "Ein Schüler hat geschrieben: „Ich habe meine Oma gekocht.“ Er wollte sagen: „Ich habe für meine Oma gekocht“!",
+						"en": "A pupil wrote: \"I cooked my grandma.\" He wanted to say: \"I cooked for my grandma\"!"
+					}
+				},
+				{
+					"say": {
+						"de": "Ich mache viele Fehler.",
+						"en": "I make lots of mistakes."
+					},
+					"answer": {
+						"de": "Wunderbar! Dann sprechen Sie viel. Nur wer nichts sagt, macht keine Fehler.",
+						"en": "Wonderful! Then you're speaking a lot. Only people who say nothing make no mistakes."
+					}
+				}
+			]
+		},
+		{
+			"topic": "long words",
+			"line": {
+				"de": "Kennen Sie das Wort „Handschuh“? Es ist ein Schuh für die Hand! Deutsche Wörter sind oft wie kleine Bilder.",
+				"en": "Do you know the word \"Handschuh\"? It's a shoe for the hand! German words are often like little pictures."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Gibt es noch mehr davon?",
+						"en": "Are there more of them?"
+					},
+					"answer": {
+						"de": "Ja, viele! Der Staubsauger saugt Staub, und der Kühlschrank ist ein Schrank, und er ist kühl.",
+						"en": "Yes, lots! The \"dust sucker\" sucks up dust, and the \"cool cupboard\" is a cupboard, and it's cool."
+					}
+				},
+				{
+					"say": {
+						"de": "Manche Wörter sind so lang!",
+						"en": "Some words are so long!"
+					},
+					"answer": {
+						"de": "Beginnen Sie am Ende: Eine Haustür ist eine Tür. Das letzte Wort ist immer das wichtigste.",
+						"en": "Start at the end: a \"Haustür\" is a door. The last word is always the most important one."
+					}
+				}
+			]
+		},
+		{
+			"topic": "garden vegetables",
+			"line": {
+				"de": "Ich habe einen kleinen Garten. Dieses Jahr habe ich Tomaten und Gurken gepflanzt, und die Schnecken haben alles gegessen!",
+				"en": "I have a small garden. This year I planted tomatoes and cucumbers, and the snails ate everything!"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Das tut mir leid.",
+						"en": "I'm sorry."
+					},
+					"answer": {
+						"de": "Danke. Aber es geht den Schnecken jetzt sehr gut. Das ist doch auch schön, oder?",
+						"en": "Thank you. But the snails are doing very well now. That's nice too, isn't it?"
+					}
+				},
+				{
+					"say": {
+						"de": "Fragen Sie Herrn Sommer, den Gärtner.",
+						"en": "Ask Mr Sommer, the gardener."
+					},
+					"answer": {
+						"de": "Das habe ich gemacht. Er hat nur „Bier“ gesagt. Ich weiß nicht: für die Schnecken oder für mich?",
+						"en": "I did. He just said \"beer\". I don't know: for the snails or for me?"
+					}
+				}
+			]
+		},
+		{
+			"topic": "her favourite pupils",
+			"line": {
+				"de": "Heute hat Leon zum ersten Mal ein Gedicht vorgelesen. Er hat leise gelesen, aber sehr schön. Ich war so stolz!",
+				"en": "Today Leon read out a poem for the first time. He read quietly, but beautifully. I was so proud!"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Mag er Gedichte?",
+						"en": "Does he like poems?"
+					},
+					"answer": {
+						"de": "Er sagt: „Nein, voll langweilig.“ Aber er hat das Gedicht selbst geschrieben!",
+						"en": "He says: \"No, totally boring.\" But he wrote the poem himself!"
+					}
+				},
+				{
+					"say": {
+						"de": "Sie sind eine gute Lehrerin.",
+						"en": "You're a good teacher."
+					},
+					"answer": {
+						"de": "Vielen Dank! Wissen Sie, ich lerne jeden Tag auch etwas von den Kindern.",
+						"en": "Thank you very much! You know, every day I learn something from the children too."
+					}
+				}
+			]
+		},
+		{
+			"topic": "Sunday breakfast",
+			"line": {
+				"de": "Am Sonntag frühstücken wir lange. Mein Mann legt dann sein Telefon in den Kühlschrank. Das war meine Idee!",
+				"en": "On Sundays we have a long breakfast. My husband then puts his phone in the fridge. That was my idea!"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "In den Kühlschrank? Warum?",
+						"en": "In the fridge? Why?"
+					},
+					"answer": {
+						"de": "Dort hört man es nicht. Einmal hat es geklingelt, und er hat zur Butter „Guten Tag“ gesagt.",
+						"en": "You can't hear it there. Once it rang, and he said \"good day\" to the butter."
+					}
+				},
+				{
+					"say": {
+						"de": "Was essen Sie am Sonntag?",
+						"en": "What do you eat on Sundays?"
+					},
+					"answer": {
+						"de": "Brötchen, Eier, Käse und Obst. Und viel Kaffee! Am Sonntag haben wir Zeit.",
+						"en": "Rolls, eggs, cheese and fruit. And lots of coffee! On Sundays we have time."
+					}
+				}
+			]
+		}
+	],
+	"goodbyes": [
+		{
+			"de": "Auf Wiedersehen! Sie machen das sehr gut.",
+			"en": "Goodbye! You're doing very well."
+		},
+		{
+			"de": "Bis bald! Und lernen Sie heute drei neue Wörter, ja?",
+			"en": "See you soon! And learn three new words today, all right?"
+		}
+	]
+}

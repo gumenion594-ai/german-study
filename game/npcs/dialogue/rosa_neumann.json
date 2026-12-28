@@ -1,0 +1,206 @@
+{
+	"first_meeting": {
+		"de": "Hallo! Rosa Neumann, die Post! Sie wohnen jetzt in dem leeren Haus, richtig? Endlich kann ich dort wieder klingeln!",
+		"en": "Hello! Rosa Neumann, the post! You live in the empty house now, right? At last I can ring the bell there again!"
+	},
+	"greetings": [
+		{
+			"de": "Hallo! Kein Brief heute, aber ein Lächeln!",
+			"en": "Hello! No letter today, but a smile!"
+		},
+		{
+			"de": "Schnell, schnell, ich habe noch vierzig Häuser!",
+			"en": "Quick, quick, I still have forty houses to go!"
+		},
+		{
+			"de": "Guten Tag! Haben Sie den Hund gesehen? Nein? Gut!",
+			"en": "Good day! Have you seen the dog? No? Good!"
+		}
+	],
+	"talks": [
+		{
+			"topic": "the dog",
+			"line": {
+				"de": "In der Straße dort wohnt ein Hund. Er heißt Prinz. Er ist so klein wie ein Schuh, aber er hasst mich!",
+				"en": "A dog lives in that street. His name is Prinz. He's as small as a shoe, but he hates me!"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Hat er Sie schon gebissen?",
+						"en": "Has he ever bitten you?"
+					},
+					"answer": {
+						"de": "Nein, nur den Katalog. Seitdem trage ich immer einen Katalog vor mir her.",
+						"en": "No, only the catalogue. Since then I always carry a catalogue in front of me."
+					}
+				},
+				{
+					"say": {
+						"de": "Geben Sie ihm doch Wurst.",
+						"en": "Give him some sausage."
+					},
+					"answer": {
+						"de": "Das habe ich gemacht. Er hat die Wurst gegessen und dann weiter gebellt.",
+						"en": "I did. He ate the sausage and then went on barking."
+					}
+				}
+			]
+		},
+		{
+			"topic": "a love letter",
+			"line": {
+				"de": "Gestern hatte ich einen rosa Brief, ohne Absender. Er hat nach Rosen gerochen! Seit fünf Jahren habe ich so einen Brief nicht gesehen.",
+				"en": "Yesterday I had a pink letter with no sender. It smelled of roses! I haven't seen a letter like that for five years."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Für wen war er?",
+						"en": "Who was it for?"
+					},
+					"answer": {
+						"de": "Das darf ich nicht sagen! Aber die Person ist ganz rot geworden. Und jetzt fragen Sie bitte nicht weiter.",
+						"en": "I'm not allowed to say! But the person went bright red. And now please don't ask any more."
+					}
+				},
+				{
+					"say": {
+						"de": "Haben Sie ihn gelesen?",
+						"en": "Did you read it?"
+					},
+					"answer": {
+						"de": "Niemals! Ich habe nur daran gerochen. Das ist erlaubt.",
+						"en": "Never! I only smelled it. That's allowed."
+					}
+				}
+			]
+		},
+		{
+			"topic": "sending a parcel",
+			"line": {
+				"de": "Möchten Sie ein Paket schicken? Dann schreiben Sie die Adresse bitte groß und deutlich. Manche Leute schreiben wie Ärzte!",
+				"en": "Would you like to send a parcel? Then please write the address large and clearly. Some people write like doctors!"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Was kostet ein kleines Paket?",
+						"en": "How much is a small parcel?"
+					},
+					"answer": {
+						"de": "Bis zwei Kilo kostet es 6,19 Euro. Morgen oder übermorgen ist es da.",
+						"en": "Up to two kilos it costs 6.19 euros. It'll be there tomorrow or the day after."
+					}
+				},
+				{
+					"say": {
+						"de": "Ich warte auf ein Paket.",
+						"en": "I'm waiting for a parcel."
+					},
+					"answer": {
+						"de": "Dann bleiben Sie zu Hause! Das Paket kommt immer dann, wenn man gerade duscht.",
+						"en": "Then stay at home! The parcel always comes just when you're in the shower."
+					}
+				}
+			]
+		},
+		{
+			"topic": "many steps",
+			"line": {
+				"de": "Ich gehe jeden Tag achtzehntausend Schritte. Meine Schuhe halten nur drei Monate. Aber meine Beine sind stark!",
+				"en": "I walk eighteen thousand steps every day. My shoes only last three months. But my legs are strong!"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Fahren Sie nicht mit dem Fahrrad?",
+						"en": "Don't you go by bike?"
+					},
+					"answer": {
+						"de": "Doch, aber dann muss ich vierzigmal auf- und absteigen. Zu Fuß bin ich schneller.",
+						"en": "I do, but then I have to get on and off forty times. I'm faster on foot."
+					}
+				},
+				{
+					"say": {
+						"de": "Ich bin nach tausend Schritten müde.",
+						"en": "I'm tired after a thousand steps."
+					},
+					"answer": {
+						"de": "Dann kommen Sie morgen mit! Um sechs Uhr. Warum lachen Sie?",
+						"en": "Then come with me tomorrow! At six o'clock. Why are you laughing?"
+					}
+				}
+			]
+		},
+		{
+			"topic": "fewer letters",
+			"line": {
+				"de": "Früher war meine Tasche voll mit Briefen. Heute sind es Rechnungen und Schuhe. So viele Schuhe!",
+				"en": "My bag used to be full of letters. Today it's bills and shoes. So many shoes!"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Schicken die Leute sie zurück?",
+						"en": "Do people send them back?"
+					},
+					"answer": {
+						"de": "Ja! Montag bringe ich fünf Paar, und Mittwoch hole ich vier wieder ab.",
+						"en": "Yes! On Monday I bring five pairs, and on Wednesday I collect four again."
+					}
+				},
+				{
+					"say": {
+						"de": "Ich schreibe gern Postkarten.",
+						"en": "I like writing postcards."
+					},
+					"answer": {
+						"de": "Bravo! Postkarten lese ich … also, ich meine: Postkarten bringe ich besonders gern.",
+						"en": "Bravo! I read … I mean: I especially like delivering postcards."
+					}
+				}
+			]
+		},
+		{
+			"topic": "dancing in the kitchen",
+			"line": {
+				"de": "Mein Mann ist den ganzen Tag ein strenger Polizist. Aber am Abend trägt er rosa Hausschuhe mit Ohren!",
+				"en": "My husband is a strict policeman all day. But in the evening he wears pink slippers with ears!"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Mit Ohren?",
+						"en": "With ears?"
+					},
+					"answer": {
+						"de": "Hasenohren! Ich habe sie ihm geschenkt, als Witz. Jetzt zieht er sie nicht mehr aus.",
+						"en": "Rabbit ears! I gave them to him as a joke. Now he won't take them off."
+					}
+				},
+				{
+					"say": {
+						"de": "Das erzähle ich ihm!",
+						"en": "I'll tell him that!"
+					},
+					"answer": {
+						"de": "Oh nein, bitte nicht! Sonst bekommen Sie nur noch Rechnungen von mir.",
+						"en": "Oh no, please don't! Otherwise you'll only get bills from me."
+					}
+				}
+			]
+		}
+	],
+	"goodbyes": [
+		{
+			"de": "Tschüss! Die Post wartet nicht!",
+			"en": "Bye! The post doesn't wait!"
+		},
+		{
+			"de": "Bis morgen! Und machen Sie Ihren Namen an die Klingel!",
+			"en": "See you tomorrow! And put your name on the doorbell!"
+		}
+	]
+}

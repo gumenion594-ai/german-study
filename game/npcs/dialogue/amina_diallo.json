@@ -1,0 +1,206 @@
+{
+	"first_meeting": {
+		"de": "Hallo, ich bin Amina. Ich arbeite als Krankenpflegerin in der Praxis. Geht es dir gut? Du siehst ein bisschen müde aus.",
+		"en": "Hi, I'm Amina. I work as a nurse at the practice. Are you all right? You look a little tired."
+	},
+	"greetings": [
+		{
+			"de": "Hallo, du! Hast du heute genug getrunken?",
+			"en": "Hi, you! Have you drunk enough today?"
+		},
+		{
+			"de": "Schön, dich zu sehen! Wie geht es dir?",
+			"en": "Nice to see you! How are you?"
+		},
+		{
+			"de": "Hallo! Ich habe kurz Pause, komm her.",
+			"en": "Hi! I have a short break, come here."
+		}
+	],
+	"talks": [
+		{
+			"topic": "how are you",
+			"line": {
+				"de": "Sag mal ehrlich: Wie geht es dir heute? Viele Leute sagen „gut“, und dann tut ihnen der Kopf weh.",
+				"en": "Tell me honestly: how are you today? Many people say \"fine\", and then their head hurts."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Mein Kopf tut wirklich weh.",
+						"en": "My head really does hurt."
+					},
+					"answer": {
+						"de": "Siehst du! Trink zuerst ein großes Glas Wasser und geh zehn Minuten an die frische Luft.",
+						"en": "You see! First drink a big glass of water and get some fresh air for ten minutes."
+					}
+				},
+				{
+					"say": {
+						"de": "Mir geht es wirklich gut!",
+						"en": "I really am fine!"
+					},
+					"answer": {
+						"de": "Das freut mich! Dann hast du heute gute Laune für zwei. Ich nehme gern etwas davon.",
+						"en": "I'm glad! Then you have enough good mood for two today. I'd like some of it."
+					}
+				}
+			]
+		},
+		{
+			"topic": "night shift",
+			"line": {
+				"de": "Früher habe ich nachts im Krankenhaus gearbeitet. Um vier Uhr morgens ist die Stadt ganz still. Das war schön, aber sehr anstrengend.",
+				"en": "I used to work nights at the hospital. At four in the morning the town is completely quiet. That was beautiful, but very tiring."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Bist du jetzt weniger müde?",
+						"en": "Are you less tired now?"
+					},
+					"answer": {
+						"de": "Ein bisschen. Aber gestern bin ich im Bus eingeschlafen und bis zur letzten Station gefahren!",
+						"en": "A little. But yesterday I fell asleep on the bus and rode to the last stop!"
+					}
+				},
+				{
+					"say": {
+						"de": "Was hast du nachts gegessen?",
+						"en": "What did you eat at night?"
+					},
+					"answer": {
+						"de": "Kekse! Alle Krankenschwestern essen nachts Kekse. Das steht in keinem Buch.",
+						"en": "Biscuits! All nurses eat biscuits at night. You won't find that in any book."
+					}
+				}
+			]
+		},
+		{
+			"topic": "an old patient",
+			"line": {
+				"de": "Heute war ein Mann bei uns, er ist zweiundneunzig. Er hat mir ein Bonbon geschenkt, weil ich so vorsichtig war.",
+				"en": "Today we had a man with us, he's ninety-two. He gave me a sweet because I was so careful."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Das ist süß!",
+						"en": "That's sweet!"
+					},
+					"answer": {
+						"de": "Ja, und es war mit Honig. Kleine Dinge machen mich glücklich.",
+						"en": "Yes, and it was a honey one. Small things make me happy."
+					}
+				},
+				{
+					"say": {
+						"de": "Hatte er Angst vor der Spritze?",
+						"en": "Was he scared of the injection?"
+					},
+					"answer": {
+						"de": "Ja! Wir haben zusammen bis drei gezählt. Bei zwei war ich schon fertig. Das ist mein Trick.",
+						"en": "Yes! We counted to three together. At two I was already finished. That's my trick."
+					}
+				}
+			]
+		},
+		{
+			"topic": "studying medicine",
+			"line": {
+				"de": "Ich habe einen Plan. Ich möchte Medizin studieren. Jeden Abend lerne ich eine Stunde, auch wenn ich müde bin.",
+				"en": "I have a plan. I want to study medicine. Every evening I study for an hour, even when I'm tired."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Du wirst eine gute Ärztin!",
+						"en": "You'll be a good doctor!"
+					},
+					"answer": {
+						"de": "Danke! Frau Doktor Yılmaz hat mir ihre alten Bücher gegeben. In einem war noch ein Käsebrot.",
+						"en": "Thank you! Dr Yılmaz gave me her old books. In one of them there was still a cheese sandwich."
+					}
+				},
+				{
+					"say": {
+						"de": "Ist das nicht zu viel Arbeit?",
+						"en": "Isn't that too much work?"
+					},
+					"answer": {
+						"de": "Vielleicht. Aber ein Weg wird nicht kürzer, wenn man nur darauf steht.",
+						"en": "Maybe. But a path doesn't get shorter if you just stand on it."
+					}
+				}
+			]
+		},
+		{
+			"topic": "cooking on Sunday",
+			"line": {
+				"de": "Am Sonntag koche ich immer Reis mit Fisch und viel Gemüse. Das Rezept ist von meiner Mutter aus Dakar.",
+				"en": "On Sundays I always cook rice with fish and lots of vegetables. The recipe is from my mother in Dakar."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Das klingt lecker.",
+						"en": "That sounds delicious."
+					},
+					"answer": {
+						"de": "Komm doch mal vorbei! Ich koche immer für sechs Personen, und wir sind nur zu zweit.",
+						"en": "Come round some time! I always cook for six people, and there are only two of us."
+					}
+				},
+				{
+					"say": {
+						"de": "Ist das schwer zu kochen?",
+						"en": "Is it hard to cook?"
+					},
+					"answer": {
+						"de": "Nein, aber es dauert lange. Ich höre dabei Musik und tanze. Der Fisch sagt nichts.",
+						"en": "No, but it takes a long time. I listen to music and dance while I do it. The fish doesn't say anything."
+					}
+				}
+			]
+		},
+		{
+			"topic": "worry about her brother",
+			"line": {
+				"de": "Mein kleiner Bruder spielt im Park Gitarre. Bei Regen auch! Und er trägt nie eine Mütze.",
+				"en": "My little brother plays guitar in the park. In the rain too! And he never wears a hat."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Er ist doch schon groß.",
+						"en": "But he's grown up already."
+					},
+					"answer": {
+						"de": "Ich weiß, zweiundzwanzig. Aber für mich ist er immer noch fünf und hat Schokolade im Gesicht.",
+						"en": "I know, twenty-two. But for me he's still five and has chocolate on his face."
+					}
+				},
+				{
+					"say": {
+						"de": "Spielt er gut?",
+						"en": "Does he play well?"
+					},
+					"answer": {
+						"de": "Ja, sehr gut. Einmal habe ich hinter einem Baum gestanden und geweint. Das weiß er nicht.",
+						"en": "Yes, very well. Once I stood behind a tree and cried. He doesn't know that."
+					}
+				}
+			]
+		}
+	],
+	"goodbyes": [
+		{
+			"de": "Tschüss! Pass gut auf dich auf, ja?",
+			"en": "Bye! Take good care of yourself, okay?"
+		},
+		{
+			"de": "Bis bald! Und geh heute früh schlafen!",
+			"en": "See you soon! And go to bed early today!"
+		}
+	]
+}

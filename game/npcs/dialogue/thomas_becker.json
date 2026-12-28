@@ -1,0 +1,206 @@
+{
+	"first_meeting": {
+		"de": "Becker. Ich bin der Bäcker hier. Sie sind neu in der Stadt, oder? Dann merken Sie sich eins: Um zehn sind die guten Brötchen weg.",
+		"en": "Becker. I'm the baker here. You're new in town, aren't you? Then remember one thing: by ten the good rolls are gone."
+	},
+	"greetings": [
+		{
+			"de": "Ach, Sie schon wieder.",
+			"en": "Oh, you again."
+		},
+		{
+			"de": "Morgen. Oder was davon übrig ist.",
+			"en": "Morning. Or what's left of it."
+		},
+		{
+			"de": "Machen Sie schnell, ich habe Teig an den Händen.",
+			"en": "Be quick, I have dough on my hands."
+		}
+	],
+	"talks": [
+		{
+			"topic": "getting up early",
+			"line": {
+				"de": "Ich stehe jeden Tag um halb drei auf. Seit dreißig Jahren. Und wissen Sie, wer sich bedankt? Niemand.",
+				"en": "I get up at half past two every day. For thirty years. And do you know who says thank you? Nobody."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Dann sage ich jetzt danke. Ihr Brot ist sehr gut.",
+						"en": "Then I'll say thank you now. Your bread is very good."
+					},
+					"answer": {
+						"de": "Hm. Na ja. Moment, hier ist noch ein warmes Brötchen. Aber sagen Sie das keinem.",
+						"en": "Hm. Well. Wait, here's a roll that's still warm. But don't tell anyone."
+					}
+				},
+				{
+					"say": {
+						"de": "Halb drei? Das könnte ich nie.",
+						"en": "Half past two? I could never do that."
+					},
+					"answer": {
+						"de": "Das sagen alle. Aber um sieben wollen dann alle frisches Brot.",
+						"en": "That's what everyone says. But at seven they all want fresh bread."
+					}
+				}
+			]
+		},
+		{
+			"topic": "industrial bread",
+			"line": {
+				"de": "Im Supermarkt kostet ein Brot 1,49 Euro. Das ist kein Brot, das ist Luft mit Kruste.",
+				"en": "At the supermarket a loaf costs 1.49 euros. That isn't bread, that's air with a crust."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Was ist an Ihrem Brot anders?",
+						"en": "What's different about your bread?"
+					},
+					"answer": {
+						"de": "Zeit. Mein Sauerteig ruht einen ganzen Tag. Gutes Brot braucht Mehl, Wasser, Salz und Geduld.",
+						"en": "Time. My sourdough rests for a whole day. Good bread needs flour, water, salt and patience."
+					}
+				},
+				{
+					"say": {
+						"de": "Aber es ist billig.",
+						"en": "But it's cheap."
+					},
+					"answer": {
+						"de": "Billig ist es, ja. Mein Rücken ist auch billig, wenn man ihn so behandelt.",
+						"en": "It's cheap, yes. My back is cheap too, if you treat it like that."
+					}
+				}
+			]
+		},
+		{
+			"topic": "daughter's future",
+			"line": {
+				"de": "Meine Tochter will nach der Schule Kunst studieren. Kunst! Wer soll denn später die Bäckerei übernehmen?",
+				"en": "My daughter wants to study art after school. Art! Who's supposed to take over the bakery later?"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Vielleicht macht Kunst sie glücklich.",
+						"en": "Maybe art makes her happy."
+					},
+					"answer": {
+						"de": "Ja, ja. Das sagt meine Frau auch. Ihre Bilder sind ja gut. Eins hängt in der Backstube, hinter der Tür.",
+						"en": "Yes, yes. My wife says that too. Her pictures are good, after all. One is hanging in the bakehouse, behind the door."
+					}
+				},
+				{
+					"say": {
+						"de": "Suchen Sie doch einen Lehrling.",
+						"en": "Why don't you look for an apprentice?"
+					},
+					"answer": {
+						"de": "Einen Lehrling, der um drei Uhr nachts kommt? Wenn Sie einen kennen, schicken Sie ihn sofort zu mir.",
+						"en": "An apprentice who comes at three in the morning? If you know one, send them to me straight away."
+					}
+				}
+			]
+		},
+		{
+			"topic": "argument with a customer",
+			"line": {
+				"de": "Der alte Vogel war heute wieder da. Jeden Morgen zählt er sein Wechselgeld zweimal, obwohl ich mich noch nie verrechnet habe.",
+				"en": "Old Vogel was here again today. Every morning he counts his change twice, although I've never made a mistake."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Ärgert Sie das?",
+						"en": "Does that annoy you?"
+					},
+					"answer": {
+						"de": "Natürlich! Aber als er letzten Winter krank war, habe ich ihm das Brot nach Hause gebracht. Es war zu ruhig ohne ihn.",
+						"en": "Of course! But when he was ill last winter, I took the bread to his house. It was too quiet without him."
+					}
+				},
+				{
+					"say": {
+						"de": "Zählen Sie doch einfach mit!",
+						"en": "Just count along with him!"
+					},
+					"answer": {
+						"de": "Das mache ich schon. Laut. Dann verzählt er sich und fängt von vorne an.",
+						"en": "I already do. Out loud. Then he loses count and starts again."
+					}
+				}
+			]
+		},
+		{
+			"topic": "dough and weather",
+			"line": {
+				"de": "Bei diesem Wetter macht der Teig, was er will. Mal ist er zu weich, mal geht er nicht auf. Wie meine Kundschaft.",
+				"en": "In this weather the dough does what it wants. Sometimes it's too soft, sometimes it doesn't rise. Like my customers."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Kann man da nichts machen?",
+						"en": "Is there nothing you can do?"
+					},
+					"answer": {
+						"de": "Doch. Wenn es warm ist, nimmt man kälteres Wasser. Das lernt man nicht aus Büchern, das merkt man in den Fingern.",
+						"en": "There is. When it's warm, you use colder water. You don't learn that from books, you feel it in your fingers."
+					}
+				},
+				{
+					"say": {
+						"de": "Sie sprechen vom Teig wie von einem Menschen.",
+						"en": "You talk about dough as if it were a person."
+					},
+					"answer": {
+						"de": "Der Teig ist mir manchmal lieber. Er redet nicht.",
+						"en": "Sometimes I prefer the dough. It doesn't talk."
+					}
+				}
+			]
+		},
+		{
+			"topic": "pigeons in the park",
+			"line": {
+				"de": "Wenn ich Feierabend habe, sitze ich gern im Park. Da sind nur die Tauben, und die wollen wenigstens mein altes Brot.",
+				"en": "When I finish work, I like to sit in the park. There are only pigeons there, and at least they want my old bread."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Darf man die Tauben denn füttern?",
+						"en": "Are you allowed to feed the pigeons?"
+					},
+					"answer": {
+						"de": "Nein. Und wenn Frau Schulz vom Bürgeramt fragt, dann sind mir die Krümel heruntergefallen.",
+						"en": "No. And if Mrs Schulz from the citizens' office asks, I dropped the crumbs by accident."
+					}
+				},
+				{
+					"say": {
+						"de": "Das klingt gemütlich.",
+						"en": "That sounds cosy."
+					},
+					"answer": {
+						"de": "Ist es auch. Solange sich keiner neben mich setzt. Na gut, Sie dürfen.",
+						"en": "It is. As long as nobody sits down next to me. All right, you may."
+					}
+				}
+			]
+		}
+	],
+	"goodbyes": [
+		{
+			"de": "So. Der Ofen wartet nicht.",
+			"en": "Right. The oven won't wait."
+		},
+		{
+			"de": "Na dann. Und kommen Sie morgen früher.",
+			"en": "Well then. And come earlier tomorrow."
+		}
+	]
+}

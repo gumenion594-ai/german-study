@@ -1,0 +1,206 @@
+{
+	"first_meeting": {
+		"de": "Albrecht. Ich führe im Kino die Filme vor, sofern jemand kommt, und sonst mir selbst. Sie haben übrigens einen guten Auftritt, so aus dem Gegenlicht.",
+		"en": "Albrecht. I show the films at the cinema if anyone comes, and otherwise I show them to myself. You make a good entrance, by the way, out of the backlight like that."
+	},
+	"greetings": [
+		{
+			"de": "Sie. Und wieder ohne Musik im Hintergrund. Schade eigentlich.",
+			"en": "You. And once more without music in the background. A pity, really."
+		},
+		{
+			"de": "Schnitt. Neue Szene. Guten Tag.",
+			"en": "Cut. New scene. Good day."
+		},
+		{
+			"de": "Ah, eine Fortsetzung. Meistens sind die ja schwächer, aber in Ihrem Fall habe ich Hoffnung.",
+			"en": "Ah, a sequel. They're usually weaker, but in your case I have hope."
+		}
+	],
+	"talks": [
+		{
+			"topic": "an empty cinema",
+			"line": {
+				"de": "Gestern saßen vier Menschen in einem Saal für hundertachtzig. Trotzdem habe ich den Vorhang so langsam geöffnet, als wäre es eine Premiere.",
+				"en": "Yesterday there were four people in an auditorium for a hundred and eighty. Even so, I opened the curtain as slowly as if it were a premiere."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Warum machen Sie das?",
+						"en": "Why do you do that?"
+					},
+					"answer": {
+						"de": "Weil Würde nichts damit zu tun hat, wie viele zuschauen. Und weil der Motor klemmt, wenn man ihn hetzt.",
+						"en": "Because dignity has nothing to do with how many are watching. And because the motor jams if you rush it."
+					}
+				},
+				{
+					"say": {
+						"de": "Macht Sie das traurig?",
+						"en": "Does that make you sad?"
+					},
+					"answer": {
+						"de": "Ein wenig, doch es ist eine angenehme Traurigkeit, wie der Abspann eines guten Films. Man bleibt noch sitzen.",
+						"en": "A little, but it's a pleasant sadness, like the closing credits of a good film. One stays in one's seat for a while."
+					}
+				}
+			]
+		},
+		{
+			"topic": "real film reels",
+			"line": {
+				"de": "Früher trug ich einen Film in sechs schweren Rollen die Treppe hinauf. Heute wird er mir geschickt wie eine Rechnung.",
+				"en": "I used to carry a film up the stairs in six heavy reels. Today it is sent to me like an invoice."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Ist das nicht viel bequemer?",
+						"en": "Isn't that much more convenient?"
+					},
+					"answer": {
+						"de": "Für meinen Rücken zweifellos. Doch was man getragen hat, das behandelt man anders als das, was man anklickt.",
+						"en": "For my back, without a doubt. But what you have carried you treat differently from what you click on."
+					}
+				},
+				{
+					"say": {
+						"de": "Haben Sie noch alte Rollen?",
+						"en": "Do you still have old reels?"
+					},
+					"answer": {
+						"de": "Drei, unter meinem Bett. Andere haben dort Staub, ich habe dort Marlene Dietrich.",
+						"en": "Three, under my bed. Other people have dust there, I have Marlene Dietrich."
+					}
+				}
+			]
+		},
+		{
+			"topic": "happy endings",
+			"line": {
+				"de": "Glückliche Enden halte ich für eine Frage des Schnitts. Man muss lediglich im richtigen Augenblick aufhören zu erzählen.",
+				"en": "I consider happy endings a question of editing. You merely have to stop telling the story at the right moment."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Das ist ziemlich pessimistisch.",
+						"en": "That's quite pessimistic."
+					},
+					"answer": {
+						"de": "Finden Sie? Es bedeutet doch auch, dass jede traurige Szene bloß noch nicht zu Ende erzählt ist.",
+						"en": "Do you think so? Surely it also means that every sad scene simply hasn't been told to the end yet."
+					}
+				},
+				{
+					"say": {
+						"de": "Wann würden Sie bei sich schneiden?",
+						"en": "When would you cut in your own story?"
+					},
+					"answer": {
+						"de": "Im Sommer 1983, auf einer Brücke, kurz bevor es zu regnen begann. Aber dann hätte ich meinen Enkel verpasst.",
+						"en": "In the summer of 1983, on a bridge, just before it began to rain. But then I would have missed my grandson."
+					}
+				}
+			]
+		},
+		{
+			"topic": "popcorn",
+			"line": {
+				"de": "Über die Jahre habe ich einen stillen Hass auf Popcorn entwickelt. Ausgerechnet in den leisesten Szenen fängt immer jemand an, danach zu graben.",
+				"en": "Over the years I have developed a quiet hatred of popcorn. It's always in the quietest scenes, of all moments, that somebody starts digging for it."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Dann verbieten Sie es doch!",
+						"en": "Then ban it!"
+					},
+					"answer": {
+						"de": "Leider finanziert das Popcorn die Kunst und nicht umgekehrt. Das ist im Übrigen die kürzeste Filmgeschichte, die ich kenne.",
+						"en": "Unfortunately popcorn finances art and not the other way round. That, incidentally, is the shortest history of film I know."
+					}
+				},
+				{
+					"say": {
+						"de": "Süß oder salzig?",
+						"en": "Sweet or salty?"
+					},
+					"answer": {
+						"de": "Süß. Verachtung schließt Genuss nicht aus.",
+						"en": "Sweet. Contempt does not rule out enjoyment."
+					}
+				}
+			]
+		},
+		{
+			"topic": "a daughter with questions",
+			"line": {
+				"de": "Meine Tochter ist Journalistin geworden, vermutlich weil ich ihr als Kind auf die Frage, wie der Film ausgeht, nie geantwortet habe.",
+				"en": "My daughter became a journalist, presumably because as a child I never answered her when she asked how the film ended."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Sind Sie stolz auf sie?",
+						"en": "Are you proud of her?"
+					},
+					"answer": {
+						"de": "Unendlich. Ich schneide jeden ihrer Artikel aus. Gesagt habe ich es ihr bislang nur durch Kritik an der Kommasetzung.",
+						"en": "Infinitely. I cut out every one of her articles. So far I've only told her so by criticising her commas."
+					}
+				},
+				{
+					"say": {
+						"de": "Das war aber gemein von Ihnen.",
+						"en": "But that was mean of you."
+					},
+					"answer": {
+						"de": "Es war Erziehung. Allerdings gebe ich zu, dass die beiden Begriffe damals näher beieinanderlagen.",
+						"en": "It was upbringing. Although I admit that the two concepts were closer together in those days."
+					}
+				}
+			]
+		},
+		{
+			"topic": "casting the town",
+			"line": {
+				"de": "Mitunter verteile ich in Gedanken Filmrollen an die Leute der Stadt. Der Bäcker gäbe einen großartigen Schurken ab, der am Ende das Waisenkind rettet.",
+				"en": "Sometimes, in my mind, I hand out film roles to the people of this town. The baker would make a splendid villain who rescues the orphan in the end."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Und welche Rolle hätte ich?",
+						"en": "And what part would I have?"
+					},
+					"answer": {
+						"de": "Die Hauptrolle, fürchte ich. Fremde kommen in die Stadt: Damit beginnt die Hälfte aller guten Geschichten.",
+						"en": "The lead, I'm afraid. Strangers come to town: half of all good stories begin that way."
+					}
+				},
+				{
+					"say": {
+						"de": "Und Sie selbst?",
+						"en": "And you yourself?"
+					},
+					"answer": {
+						"de": "Ich bin der Mann, den man nur von hinten sieht, während das Licht angeht. Eine kleine, aber unverzichtbare Rolle.",
+						"en": "I'm the man you see only from behind as the lights come up. A small but indispensable part."
+					}
+				}
+			]
+		}
+	],
+	"goodbyes": [
+		{
+			"de": "Ende. Sie dürfen noch sitzen bleiben, bis der Abspann vorbei ist.",
+			"en": "The end. You may stay in your seat until the credits are over."
+		},
+		{
+			"de": "Gehen Sie langsam ab. Nicht umdrehen, das wirkt stärker.",
+			"en": "Make a slow exit. Don't turn around, it's more effective."
+		}
+	]
+}

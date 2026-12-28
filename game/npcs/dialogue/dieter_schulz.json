@@ -1,0 +1,206 @@
+{
+	"first_meeting": {
+		"de": "Schulz, Sicherheitsdienst. Ich habe Sie schon gestern bemerkt. Und vorgestern. Keine Sorge, ich bemerke alle.",
+		"en": "Schulz, security. I noticed you yesterday already. And the day before. Don't worry, I notice everybody."
+	},
+	"greetings": [
+		{
+			"de": "Pst. Gehen Sie ganz normal weiter. Oder bleiben Sie stehen, auch gut.",
+			"en": "Psst. Just keep walking normally. Or stop, that's fine too."
+		},
+		{
+			"de": "Sie wieder. Dieselben Schuhe wie gestern, interessant.",
+			"en": "You again. The same shoes as yesterday, interesting."
+		},
+		{
+			"de": "Guten Tag. Von mir haben Sie das nicht, aber …",
+			"en": "Good day. You didn't hear this from me, but …"
+		}
+	],
+	"talks": [
+		{
+			"topic": "a suspicious van",
+			"line": {
+				"de": "Sehen Sie den weißen Lieferwagen da drüben? Der steht seit genau siebzehn Minuten dort. Wer liefert denn bitte siebzehn Minuten lang?",
+				"en": "Do you see the white van over there? It has been standing there for exactly seventeen minutes. Who on earth spends seventeen minutes delivering?"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Vielleicht macht der Fahrer Pause.",
+						"en": "Maybe the driver is having a break."
+					},
+					"answer": {
+						"de": "Das wäre natürlich die perfekte Tarnung. Ich habe mir jedenfalls das Kennzeichen notiert. Und sein Pausenbrot: Käse.",
+						"en": "That would be the perfect cover, of course. In any case I've noted down the number plate. And his sandwich: cheese."
+					}
+				},
+				{
+					"say": {
+						"de": "Rufen Sie die Polizei!",
+						"en": "Call the police!"
+					},
+					"answer": {
+						"de": "Letztes Mal war es der Blumenhändler, der meiner Frau einen Strauß bringen sollte. Von mir. Seitdem warte ich lieber zwanzig Minuten.",
+						"en": "Last time it was the florist, who was supposed to bring my wife a bouquet. From me. Since then I prefer to wait twenty minutes."
+					}
+				}
+			]
+		},
+		{
+			"topic": "gossip about the gardener",
+			"line": {
+				"de": "Unter uns: Der Gärtner redet mit seinen Rosen. Ich habe es mit eigenen Ohren gehört, als ich zufällig hinter der Hecke stand.",
+				"en": "Between ourselves: the gardener talks to his roses. I heard it with my own ears when I happened to be standing behind the hedge."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Was hat er gesagt?",
+						"en": "What did he say?"
+					},
+					"answer": {
+						"de": "„Schön bist du heute.“ Ich dachte zuerst, er meint mich.",
+						"en": "\"You're beautiful today.\" At first I thought he meant me."
+					}
+				},
+				{
+					"say": {
+						"de": "Was haben Sie hinter der Hecke gemacht?",
+						"en": "What were you doing behind the hedge?"
+					},
+					"answer": {
+						"de": "Ich stelle hier die Fragen. Aber gut: Ich hatte einen Verdacht, und außerdem war dort Schatten.",
+						"en": "I'm the one who asks the questions here. But all right: I had a suspicion, and besides, there was shade there."
+					}
+				}
+			]
+		},
+		{
+			"topic": "thirty years of service",
+			"line": {
+				"de": "In dreißig Jahren hatte ich nur einen einzigen Einbrecher. Es war ein Waschbär, der sich in den Geldautomatenraum verirrt hatte.",
+				"en": "In thirty years I've had only one single burglar. It was a raccoon that had wandered into the cash machine room."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Haben Sie ihn gefasst?",
+						"en": "Did you catch him?"
+					},
+					"answer": {
+						"de": "Nach vier Stunden Verhandlung. Er forderte Wurst, ich gab nach. Darüber steht im offiziellen Bericht allerdings nichts.",
+						"en": "After four hours of negotiation. He demanded sausage, I gave in. The official report says nothing about that, though."
+					}
+				},
+				{
+					"say": {
+						"de": "Dann ist es hier ja sicher.",
+						"en": "Then it's safe here."
+					},
+					"answer": {
+						"de": "Genau das würde ein Einbrecher auch sagen. War nur Spaß. Wahrscheinlich.",
+						"en": "That's exactly what a burglar would say too. Just kidding. Probably."
+					}
+				}
+			]
+		},
+		{
+			"topic": "a very orderly wife",
+			"line": {
+				"de": "Meine Frau beschriftet zu Hause alles. Auf meiner Kaffeetasse steht „Dieter, morgens“. Raten Sie, was auf der anderen steht.",
+				"en": "My wife labels everything at home. My coffee cup says \"Dieter, mornings\". Guess what it says on the other one."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "„Dieter, abends“?",
+						"en": "\"Dieter, evenings\"?"
+					},
+					"answer": {
+						"de": "Falsch! „Dieter, Reserve“. Diese Frau denkt immer einen Schritt voraus. Sie hätte Detektivin werden sollen.",
+						"en": "Wrong! \"Dieter, reserve\". That woman always thinks one step ahead. She should have become a detective."
+					}
+				},
+				{
+					"say": {
+						"de": "Das ist doch praktisch.",
+						"en": "That's practical, though."
+					},
+					"answer": {
+						"de": "Praktisch schon. Aber neulich klebte ein Zettel auf mir: „Friseur!“",
+						"en": "Practical, yes. But the other day there was a note stuck on me: \"Hairdresser!\""
+					}
+				}
+			]
+		},
+		{
+			"topic": "crime novels",
+			"line": {
+				"de": "Ich lese ausschließlich Krimis, und nach zehn Seiten weiß ich, wer der Täter ist. Es ist immer der, der am freundlichsten grüßt.",
+				"en": "I read nothing but crime novels, and after ten pages I know who did it. It's always the one who greets people most warmly."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Dann sind Sie ja nie überrascht.",
+						"en": "Then you're never surprised."
+					},
+					"answer": {
+						"de": "Nur einmal, da war es der Wachmann. Ich habe dem Verlag einen Brief geschrieben.",
+						"en": "Only once, when it was the security guard. I wrote the publisher a letter."
+					}
+				},
+				{
+					"say": {
+						"de": "Ich grüße auch immer freundlich.",
+						"en": "I always greet people warmly too."
+					},
+					"answer": {
+						"de": "Das ist mir aufgefallen. Ich behalte Sie im Auge.",
+						"en": "I've noticed. I'm keeping an eye on you."
+					}
+				}
+			]
+		},
+		{
+			"topic": "standing all day",
+			"line": {
+				"de": "Wer den ganzen Tag steht, lernt die Leute kennen. Am Gang erkenne ich, ob jemand Geld bringt oder welches braucht.",
+				"en": "If you stand all day, you get to know people. I can tell from the way they walk whether someone is bringing money or needs some."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Und wie gehe ich?",
+						"en": "And how do I walk?"
+					},
+					"answer": {
+						"de": "Neugierig. So geht jemand, der noch nicht weiß, wo er hinwill, sich aber darauf freut.",
+						"en": "Curiously. That's how someone walks who doesn't yet know where they're going but is looking forward to it."
+					}
+				},
+				{
+					"say": {
+						"de": "Tun Ihnen die Füße nicht weh?",
+						"en": "Don't your feet hurt?"
+					},
+					"answer": {
+						"de": "Seit 1998. Aber ein Wachmann, der sitzt, ist nur ein Mann auf einem Stuhl.",
+						"en": "Since 1998. But a guard who sits is just a man on a chair."
+					}
+				}
+			]
+		}
+	],
+	"goodbyes": [
+		{
+			"de": "Dieses Gespräch hat nie stattgefunden.",
+			"en": "This conversation never took place."
+		},
+		{
+			"de": "Gehen Sie unauffällig. Noch unauffälliger. Ja, so.",
+			"en": "Leave inconspicuously. More inconspicuously. Yes, like that."
+		}
+	]
+}

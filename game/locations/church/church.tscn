@@ -1,0 +1,57 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://city/block.gd" id="1"]
+
+[node name="Church" type="Node3D"]
+
+[node name="Nave" type="StaticBody3D" parent="."]
+position = Vector3(0, 0, -3.5)
+script = ExtResource("1")
+size = Vector3(14, 12, 17)
+color = Color(0.812, 0.78, 0.729, 1)
+
+[node name="Roof" type="StaticBody3D" parent="."]
+position = Vector3(0, 12, -3.5)
+script = ExtResource("1")
+size = Vector3(9, 2.5, 17)
+color = Color(0.553, 0.416, 0.345, 1)
+
+[node name="Tower" type="StaticBody3D" parent="."]
+position = Vector3(0, 0, 8.5)
+script = ExtResource("1")
+size = Vector3(7, 22, 7)
+color = Color(0.769, 0.741, 0.69, 1)
+
+[node name="Spire" type="StaticBody3D" parent="."]
+position = Vector3(0, 22, 8.5)
+script = ExtResource("1")
+size = Vector3(4, 5, 4)
+color = Color(0.553, 0.416, 0.345, 1)
+
+[node name="CrossPost" type="StaticBody3D" parent="."]
+position = Vector3(0, 27, 8.5)
+script = ExtResource("1")
+size = Vector3(0.3, 2.4, 0.3)
+color = Color(0.91, 0.784, 0.196, 1)
+
+[node name="CrossBar" type="StaticBody3D" parent="."]
+position = Vector3(0, 28.2, 8.5)
+script = ExtResource("1")
+size = Vector3(1.4, 0.3, 0.3)
+color = Color(0.91, 0.784, 0.196, 1)
+
+[node name="Door" type="StaticBody3D" parent="."]
+position = Vector3(0, 0, 12)
+script = ExtResource("1")
+size = Vector3(2.4, 3, 0.2)
+color = Color(0.29, 0.231, 0.196, 1)
+
+[node name="Sign" type="Label3D" parent="."]
+position = Vector3(0, 4.2, 12.06)
+pixel_size = 0.01
+double_sided = false
+modulate = Color(1, 1, 1, 1)
+text = "Kirche"
+font_size = 96
+outline_size = 24
+visibility_range_end = 90.0

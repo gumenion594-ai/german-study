@@ -1,0 +1,206 @@
+{
+	"first_meeting": {
+		"de": "Guten Tag, Vogel mein Name, ich leite die hiesige Filiale. Hätten Sie Interesse an einem Beratungsgespräch? Verzeihung, reine Gewohnheit.",
+		"en": "Good day, Vogel is my name, I manage the local branch. Would you be interested in a consultation? Forgive me, sheer habit."
+	},
+	"greetings": [
+		{
+			"de": "Ah, guten Tag. Ich habe exakt drei Minuten.",
+			"en": "Ah, good day. I have exactly three minutes."
+		},
+		{
+			"de": "Schön, dass Sie da sind. Einen Moment, ich muss nur eben diese Mail abschicken.",
+			"en": "Good to see you. One moment, I just have to send this e-mail."
+		},
+		{
+			"de": "Guten Tag. Sie erwischen mich zwischen zwei Terminen, wie immer.",
+			"en": "Good day. You've caught me between two appointments, as always."
+		}
+	],
+	"talks": [
+		{
+			"topic": "opening an account",
+			"line": {
+				"de": "Haben Sie eigentlich schon ein Konto bei uns eröffnet? Dafür benötigen Sie lediglich einen gültigen Ausweis und Ihre Meldebescheinigung.",
+				"en": "Have you actually opened an account with us yet? All you need is valid identification and your proof of registration."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Was kostet das Konto?",
+						"en": "What does the account cost?"
+					},
+					"answer": {
+						"de": "Bei einem regelmäßigen Geldeingang entfallen die Gebühren. Andernfalls sind es 4,90 Euro im Monat. Lesen Sie bitte trotzdem das Kleingedruckte, ich habe es selbst gekürzt.",
+						"en": "If money comes in regularly, there are no fees. Otherwise it's 4.90 euros a month. Please do read the small print anyway, I shortened it myself."
+					}
+				},
+				{
+					"say": {
+						"de": "Ich bewahre mein Geld lieber zu Hause auf.",
+						"en": "I'd rather keep my money at home."
+					},
+					"answer": {
+						"de": "Bei allem Respekt vor Ihrer Matratze: Einbruch und Inflation nehmen darauf keine Rücksicht.",
+						"en": "With all due respect to your mattress: burglary and inflation show it no consideration."
+					}
+				}
+			]
+		},
+		{
+			"topic": "no time",
+			"line": {
+				"de": "Mein Kalender ist derart voll, dass ich mir neulich einen Termin eintragen musste, um den Kalender aufzuräumen.",
+				"en": "My calendar is so full that I recently had to enter an appointment to tidy up the calendar."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Und? Haben Sie den Termin eingehalten?",
+						"en": "And? Did you keep the appointment?"
+					},
+					"answer": {
+						"de": "Er wurde verschoben. Zweimal. Ich fürchte, das sagt mehr über mich aus, als mir lieb ist.",
+						"en": "It was postponed. Twice. I'm afraid that says more about me than I would like."
+					}
+				},
+				{
+					"say": {
+						"de": "Streichen Sie einfach alles für einen Tag.",
+						"en": "Just cancel everything for a day."
+					},
+					"answer": {
+						"de": "Der Gedanke ist verlockend und zugleich beängstigend. Ich werde ihn prüfen lassen. Sehen Sie, genau das meine ich.",
+						"en": "The idea is tempting and frightening at once. I shall have it examined. You see, that's exactly what I mean."
+					}
+				}
+			]
+		},
+		{
+			"topic": "saving money",
+			"line": {
+				"de": "Die meisten Menschen scheitern beim Sparen nicht an zu geringem Einkommen, sondern daran, dass sie am Monatsende sparen wollen, was übrig bleibt.",
+				"en": "Most people fail at saving not because their income is too low, but because they want to save whatever is left at the end of the month."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Wie sollte man es besser machen?",
+						"en": "What would be the better way?"
+					},
+					"answer": {
+						"de": "Drehen Sie es um: Legen Sie gleich am Monatsanfang einen festen Betrag zurück und leben Sie vom Rest. Unspektakulär, aber wirksam.",
+						"en": "Turn it around: put aside a fixed sum right at the start of the month and live on the rest. Unspectacular, but effective."
+					}
+				},
+				{
+					"say": {
+						"de": "Bei mir bleibt nie etwas übrig.",
+						"en": "I never have anything left over."
+					},
+					"answer": {
+						"de": "Dann schreiben Sie vier Wochen lang jede Ausgabe auf. Bei mir war es der Kaffee zum Mitnehmen: achtundsiebzig Euro im Monat!",
+						"en": "Then write down every expense for four weeks. In my case it was takeaway coffee: seventy-eight euros a month!"
+					}
+				}
+			]
+		},
+		{
+			"topic": "running",
+			"line": {
+				"de": "Ich laufe neuerdings morgens um sechs, um Stress abzubauen. Inzwischen setzt mich die Uhr, die mich dabei überwacht, stärker unter Druck als meine Arbeit.",
+				"en": "I've recently started running at six in the morning to reduce stress. By now the watch that monitors me puts me under more pressure than my work."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Laufen Sie doch mal ohne Uhr.",
+						"en": "Try running without a watch."
+					},
+					"answer": {
+						"de": "Ohne Daten? Dann wüsste ich ja gar nicht, ob es mir gutgetan hat. Obwohl … vermutlich würde ich es merken.",
+						"en": "Without data? Then I wouldn't even know whether it had done me good. Although … presumably I would notice."
+					}
+				},
+				{
+					"say": {
+						"de": "Um sechs Uhr schlafe ich noch.",
+						"en": "At six I'm still asleep."
+					},
+					"answer": {
+						"de": "Beneidenswert. Behalten Sie das bei, und sagen Sie meiner Uhr nichts davon.",
+						"en": "Enviable. Keep it up, and don't mention it to my watch."
+					}
+				}
+			]
+		},
+		{
+			"topic": "childhood on the trains",
+			"line": {
+				"de": "Als Junge durfte ich gelegentlich auf der Lokomotive mitfahren. Von dort oben wirkte die Welt übersichtlich: ein Gleis, ein Ziel, ein Fahrplan.",
+				"en": "As a boy I was occasionally allowed to ride on the locomotive. From up there the world seemed clear: one track, one destination, one timetable."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Wären Sie gern Lokführer geworden?",
+						"en": "Would you have liked to become a train driver?"
+					},
+					"answer": {
+						"de": "Insgeheim ja. Stattdessen lenke ich nun Kredite. Mein Vater fragt übrigens stets nur nach meinen Autoreifen.",
+						"en": "Secretly, yes. Instead I now steer loans. Incidentally, my father only ever asks about my car tyres."
+					}
+				},
+				{
+					"say": {
+						"de": "Und heute ist alles kompliziert?",
+						"en": "And today everything is complicated?"
+					},
+					"answer": {
+						"de": "Heute gibt es unendlich viele Gleise, und auf jedem kommt mir jemand entgegen.",
+						"en": "Today there are endless tracks, and on every one of them somebody is coming towards me."
+					}
+				}
+			]
+		},
+		{
+			"topic": "an odd customer",
+			"line": {
+				"de": "Vorhin wollte ein Kunde vierhundert Euro in Ein-Cent-Münzen einzahlen. Aus grundsätzlichen Erwägungen, wie er betonte.",
+				"en": "Earlier a customer wanted to pay in four hundred euros in one-cent coins. As a matter of principle, as he stressed."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Mussten Sie die alle zählen?",
+						"en": "Did you have to count them all?"
+					},
+					"answer": {
+						"de": "Dafür haben wir glücklicherweise eine Maschine. Sie hat nach zwanzig Minuten gekündigt, wenn man so will.",
+						"en": "Fortunately we have a machine for that. After twenty minutes it handed in its notice, so to speak."
+					}
+				},
+				{
+					"say": {
+						"de": "Vierzigtausend Münzen! Wie hat er die getragen?",
+						"en": "Forty thousand coins! How did he carry them?"
+					},
+					"answer": {
+						"de": "Mit einer Schubkarre. Herr Schulz am Eingang hielt es zunächst für einen besonders langsamen Überfall.",
+						"en": "In a wheelbarrow. At first Mr Schulz at the entrance took it for a particularly slow robbery."
+					}
+				}
+			]
+		}
+	],
+	"goodbyes": [
+		{
+			"de": "Sie entschuldigen mich, der nächste Termin wartet bereits.",
+			"en": "You'll excuse me, the next appointment is already waiting."
+		},
+		{
+			"de": "Es hat mich gefreut. Ganz ohne Tagesordnung, bemerkenswert.",
+			"en": "It was a pleasure. Entirely without an agenda, remarkable."
+		}
+	]
+}

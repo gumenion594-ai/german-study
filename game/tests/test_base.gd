@@ -11,6 +11,7 @@ func _initialize() -> void:
 
 func _run() -> void:
 	var main: Node = load("res://main/main.tscn").instantiate()
+	main.start_location = load("res://locations/test_room/test_room.tscn")
 	root.add_child(main)
 	await _ticks(30)
 	var player: CharacterBody3D = main.get_node("Player")

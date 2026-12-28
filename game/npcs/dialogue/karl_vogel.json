@@ -1,0 +1,206 @@
+{
+	"first_meeting": {
+		"de": "Vogel, Karl. Vierzig Jahre Lokführer. Und Sie laufen auf der falschen Seite vom Gehweg, falls es Ihnen noch niemand gesagt hat.",
+		"en": "Vogel, Karl. Train driver for forty years. And you're walking on the wrong side of the pavement, in case nobody has told you yet."
+	},
+	"greetings": [
+		{
+			"de": "Sie sind vier Minuten später dran als gestern.",
+			"en": "You're four minutes later than yesterday."
+		},
+		{
+			"de": "Na? Haben Sie keine Uhr?",
+			"en": "Well? Don't you have a watch?"
+		},
+		{
+			"de": "Ach. Sie. Setzen Sie sich, aber leise.",
+			"en": "Oh. You. Sit down, but quietly."
+		}
+	],
+	"talks": [
+		{
+			"topic": "late trains",
+			"line": {
+				"de": "Der Zug um 14.07 Uhr hatte heute elf Minuten Verspätung. Elf! Zu meiner Zeit hätte man sich dafür geschämt.",
+				"en": "The 2.07 pm train was eleven minutes late today. Eleven! In my day people would have been ashamed of that."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Waren Sie nie zu spät?",
+						"en": "Were you never late?"
+					},
+					"answer": {
+						"de": "Einmal. Am 3. Februar 1978. Da lag eine Kuh auf den Gleisen, und die wollte nicht weg.",
+						"en": "Once. On 3 February 1978. There was a cow on the track, and it didn't want to move."
+					}
+				},
+				{
+					"say": {
+						"de": "Elf Minuten sind doch nicht schlimm.",
+						"en": "Eleven minutes isn't so bad."
+					},
+					"answer": {
+						"de": "Nicht schlimm? Dann warten Sie mal elf Minuten im Regen. Danach reden wir weiter.",
+						"en": "Not so bad? Then try waiting eleven minutes in the rain. After that we'll talk again."
+					}
+				}
+			]
+		},
+		{
+			"topic": "modern phones",
+			"line": {
+				"de": "Die Leute schauen nur noch auf ihre Telefone. Gestern ist einer gegen die Laterne gelaufen und hat sich bei ihr entschuldigt.",
+				"en": "People only look at their phones now. Yesterday a man walked into the lamp post and apologised to it."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Haben Sie selbst kein Handy?",
+						"en": "Don't you have a mobile yourself?"
+					},
+					"answer": {
+						"de": "Doch, für den Notfall. Es liegt ausgeschaltet in der Schublade, damit es nicht kaputtgeht.",
+						"en": "I do, for emergencies. It's in the drawer, switched off, so that it doesn't break."
+					}
+				},
+				{
+					"say": {
+						"de": "Das war wenigstens höflich.",
+						"en": "At least that was polite."
+					},
+					"answer": {
+						"de": "Höflich, ja. Höflicher als die meisten, die mich anrempeln.",
+						"en": "Polite, yes. More polite than most of the people who bump into me."
+					}
+				}
+			]
+		},
+		{
+			"topic": "driving a locomotive",
+			"line": {
+				"de": "Wissen Sie, was das Schönste an meinem Beruf war? Sonnenaufgang, freie Strecke, und keiner redet.",
+				"en": "Do you know what the best thing about my job was? Sunrise, a clear line, and nobody talking."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Das klingt wunderbar.",
+						"en": "That sounds wonderful."
+					},
+					"answer": {
+						"de": "War es auch. Manchmal wache ich noch um vier auf und denke, ich muss zum Dienst.",
+						"en": "It was. Sometimes I still wake up at four and think I have to go to work."
+					}
+				},
+				{
+					"say": {
+						"de": "War das nicht einsam?",
+						"en": "Wasn't that lonely?"
+					},
+					"answer": {
+						"de": "Einsam? Hinter mir saßen vierhundert Leute, die pünktlich ankommen wollten. Das reicht als Gesellschaft.",
+						"en": "Lonely? There were four hundred people behind me who wanted to arrive on time. That's company enough."
+					}
+				}
+			]
+		},
+		{
+			"topic": "chess in the park",
+			"line": {
+				"de": "Ich spiele im Park Schach gegen mich selbst. So habe ich wenigstens einen ordentlichen Gegner.",
+				"en": "I play chess against myself in the park. That way I at least have a decent opponent."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Und wer gewinnt?",
+						"en": "And who wins?"
+					},
+					"answer": {
+						"de": "Immer der mit den weißen Figuren. Mit dem anderen rede ich gerade nicht.",
+						"en": "Always the one with the white pieces. I'm not speaking to the other one at the moment."
+					}
+				},
+				{
+					"say": {
+						"de": "Soll ich gegen Sie spielen?",
+						"en": "Shall I play against you?"
+					},
+					"answer": {
+						"de": "Sie? Na gut. Aber wer eine Figur anfasst, muss sie auch ziehen. Regeln sind Regeln.",
+						"en": "You? All right. But if you touch a piece, you have to move it. Rules are rules."
+					}
+				}
+			]
+		},
+		{
+			"topic": "a son who works too much",
+			"line": {
+				"de": "Mein Sohn leitet die Bank und hat nie Zeit. Zum Kaffee kommt er für zwanzig Minuten. Ich habe es gestoppt: Es waren siebzehn.",
+				"en": "My son runs the bank and never has time. He comes for coffee for twenty minutes. I timed it: it was seventeen."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Sagen Sie ihm, dass Sie ihn vermissen.",
+						"en": "Tell him that you miss him."
+					},
+					"answer": {
+						"de": "So etwas sagt man doch nicht. Man fragt, ob die Reifen am Auto noch gut sind. Er versteht das schon.",
+						"en": "You don't say things like that. You ask whether his car tyres are still good. He understands."
+					}
+				},
+				{
+					"say": {
+						"de": "Immerhin ist er pünktlich, oder?",
+						"en": "At least he's punctual, isn't he?"
+					},
+					"answer": {
+						"de": "Auf die Sekunde. Das hat er von mir.",
+						"en": "To the second. He got that from me."
+					}
+				}
+			]
+		},
+		{
+			"topic": "model railway",
+			"line": {
+				"de": "Im Keller habe ich eine Modelleisenbahn. Zwei Bahnhöfe, ein Tunnel und kein einziger verspäteter Zug.",
+				"en": "I have a model railway in the cellar. Two stations, a tunnel and not a single late train."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Darf ich sie einmal sehen?",
+						"en": "May I see it some time?"
+					},
+					"answer": {
+						"de": "Am Donnerstag um 15 Uhr. Nicht um 14.55 Uhr und nicht um 15.05 Uhr. Und die Weichen fasse nur ich an.",
+						"en": "On Thursday at 3 pm. Not at 2.55 and not at 3.05. And only I touch the points."
+					}
+				},
+				{
+					"say": {
+						"de": "Ist das nicht etwas für Kinder?",
+						"en": "Isn't that something for children?"
+					},
+					"answer": {
+						"de": "Für Kinder? Junger Mensch, das ist Präzision im Maßstab eins zu siebenundachtzig!",
+						"en": "For children? Young person, that is precision on a scale of one to eighty-seven!"
+					}
+				}
+			]
+		}
+	],
+	"goodbyes": [
+		{
+			"de": "So, genug geredet. Es ist gleich Viertel nach.",
+			"en": "Right, enough talking. It's almost a quarter past."
+		},
+		{
+			"de": "Gehen Sie, gehen Sie. Aber rechts!",
+			"en": "Off you go. But on the right!"
+		}
+	]
+}

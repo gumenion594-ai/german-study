@@ -1,0 +1,206 @@
+{
+	"first_meeting": {
+		"de": "Hallo! Ich bin Greta. Ich bin acht. Ich habe vor nichts Angst! Hast du Angst?",
+		"en": "Hello! I'm Greta. I'm eight. I'm not afraid of anything! Are you afraid?"
+	},
+	"greetings": [
+		{
+			"de": "Du bist wieder da! Gut!",
+			"en": "You're back! Good!"
+		},
+		{
+			"de": "Halt! Wie heißt das Passwort?",
+			"en": "Stop! What's the password?"
+		},
+		{
+			"de": "Hallo! Ich habe eine Idee!",
+			"en": "Hello! I have an idea!"
+		}
+	],
+	"talks": [
+		{
+			"topic": "a spider",
+			"line": {
+				"de": "Hier ist eine Spinne! Sie hat acht Beine. Sie heißt Helga. Möchtest du Helga auf die Hand nehmen?",
+				"en": "Here's a spider! She has eight legs. Her name is Helga. Do you want to take Helga in your hand?"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Ja, okay.",
+						"en": "Yes, okay."
+					},
+					"answer": {
+						"de": "Wow! Du hast keine Angst! Helga mag dich.",
+						"en": "Wow! You're not scared! Helga likes you."
+					}
+				},
+				{
+					"say": {
+						"de": "Nein! Hilfe!",
+						"en": "No! Help!"
+					},
+					"answer": {
+						"de": "Haha! Helga ist klein, und du bist groß!",
+						"en": "Haha! Helga is small, and you are big!"
+					}
+				}
+			]
+		},
+		{
+			"topic": "being a pirate",
+			"line": {
+				"de": "Ich bin heute eine Piratin. Das ist mein Schiff. Du siehst eine Bank, aber das ist falsch!",
+				"en": "Today I'm a pirate. This is my ship. You see a bench, but that's wrong!"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Darf ich auf das Schiff?",
+						"en": "May I come on the ship?"
+					},
+					"answer": {
+						"de": "Ja! Aber du putzt! Die Piratin schläft jetzt.",
+						"en": "Yes! But you do the cleaning! The pirate is going to sleep now."
+					}
+				},
+				{
+					"say": {
+						"de": "Wo ist der Schatz?",
+						"en": "Where is the treasure?"
+					},
+					"answer": {
+						"de": "Der Schatz ist geheim! Okay … es ist Schokolade.",
+						"en": "The treasure is secret! Okay … it's chocolate."
+					}
+				}
+			]
+		},
+		{
+			"topic": "school rules",
+			"line": {
+				"de": "In der Schule sitze ich vorne. Frau Vogel sagt: „Greta, nicht so laut!“ Aber ich bin nicht laut!",
+				"en": "At school I sit at the front. Mrs Vogel says: \"Greta, not so loud!\" But I'm not loud!"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Doch, du bist laut!",
+						"en": "Yes, you are loud!"
+					},
+					"answer": {
+						"de": "NEIN! Oh. Vielleicht ein bisschen.",
+						"en": "NO! Oh. Maybe a little."
+					}
+				},
+				{
+					"say": {
+						"de": "Magst du die Schule?",
+						"en": "Do you like school?"
+					},
+					"answer": {
+						"de": "Die Pause ist super. Und Kunst! Ich male gern Monster.",
+						"en": "Break is great. And art! I like painting monsters."
+					}
+				}
+			]
+		},
+		{
+			"topic": "numbers game",
+			"line": {
+				"de": "Ich denke an eine Zahl. Sie ist größer als fünf und kleiner als acht. Was ist es?",
+				"en": "I'm thinking of a number. It's bigger than five and smaller than eight. What is it?"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Ist es sechs?",
+						"en": "Is it six?"
+					},
+					"answer": {
+						"de": "Falsch! Es ist sieben! Ich gewinne!",
+						"en": "Wrong! It's seven! I win!"
+					}
+				},
+				{
+					"say": {
+						"de": "Ist es sieben?",
+						"en": "Is it seven?"
+					},
+					"answer": {
+						"de": "Hmm … nein, sechs! Haha! Ich gewinne immer.",
+						"en": "Hmm … no, six! Haha! I always win."
+					}
+				}
+			]
+		},
+		{
+			"topic": "lunch box",
+			"line": {
+				"de": "Heute habe ich Karotten, Brot und einen Joghurt. Emir hat Kuchen! Das ist nicht fair!",
+				"en": "Today I have carrots, bread and a yoghurt. Emir has cake! That's not fair!"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Karotten sind gesund.",
+						"en": "Carrots are healthy."
+					},
+					"answer": {
+						"de": "Ja, ja. Du bist wie Opa. Hier, möchtest du eine?",
+						"en": "Yeah, yeah. You're like Grandpa. Here, do you want one?"
+					}
+				},
+				{
+					"say": {
+						"de": "Teilt ihr den Kuchen?",
+						"en": "Do you share the cake?"
+					},
+					"answer": {
+						"de": "Ja! Eine Karotte für ein Stück Kuchen. Das ist mein Trick!",
+						"en": "Yes! One carrot for a piece of cake. That's my trick!"
+					}
+				}
+			]
+		},
+		{
+			"topic": "when I grow up",
+			"line": {
+				"de": "Später bin ich Astronautin. Oder Königin. Oder ich fahre einen Bagger! Was möchtest du?",
+				"en": "Later I'll be an astronaut. Or a queen. Or I'll drive a digger! What do you want?"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Ich möchte gut Deutsch sprechen.",
+						"en": "I want to speak German well."
+					},
+					"answer": {
+						"de": "Das ist leicht! Ich spreche schon Deutsch, und ich bin erst acht!",
+						"en": "That's easy! I already speak German, and I'm only eight!"
+					}
+				},
+				{
+					"say": {
+						"de": "Eine Königin mit einem Bagger!",
+						"en": "A queen with a digger!"
+					},
+					"answer": {
+						"de": "Ja! Du verstehst mich!",
+						"en": "Yes! You understand me!"
+					}
+				}
+			]
+		}
+	],
+	"goodbyes": [
+		{
+			"de": "Tschüss! Das Passwort ist „Käse“!",
+			"en": "Bye! The password is \"cheese\"!"
+		},
+		{
+			"de": "Ich gehe jetzt. Piraten haben viel Arbeit!",
+			"en": "I'm going now. Pirates have a lot of work!"
+		}
+	]
+}

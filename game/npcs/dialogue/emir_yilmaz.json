@@ -1,0 +1,206 @@
+{
+	"first_meeting": {
+		"de": "Hallo! Ich heiße Emir. Ich bin neun. Ich kann sehr schnell rennen! Und du?",
+		"en": "Hi! My name is Emir. I'm nine. I can run very fast! And you?"
+	},
+	"greetings": [
+		{
+			"de": "Hallo! Spielst du mit?",
+			"en": "Hi! Will you play too?"
+		},
+		{
+			"de": "Da bist du! Guck mal!",
+			"en": "There you are! Look!"
+		},
+		{
+			"de": "Hey! Ich habe Zeit. Du auch?",
+			"en": "Hey! I have time. Do you?"
+		}
+	],
+	"talks": [
+		{
+			"topic": "dinosaurs",
+			"line": {
+				"de": "Ich mag Dinosaurier. Der T-Rex ist groß, aber seine Arme sind klein. Das ist lustig!",
+				"en": "I like dinosaurs. The T. rex is big, but its arms are small. That's funny!"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Hast du einen Dinosaurier?",
+						"en": "Do you have a dinosaur?"
+					},
+					"answer": {
+						"de": "Ja, zwölf! Sie sind aus Plastik. Der grüne heißt Bruno.",
+						"en": "Yes, twelve! They're plastic. The green one is called Bruno."
+					}
+				},
+				{
+					"say": {
+						"de": "Ich habe Angst!",
+						"en": "I'm scared!"
+					},
+					"answer": {
+						"de": "Keine Angst! Der T-Rex ist tot. Er ist sehr, sehr alt.",
+						"en": "Don't be scared! The T. rex is dead. It's very, very old."
+					}
+				}
+			]
+		},
+		{
+			"topic": "a race",
+			"line": {
+				"de": "Ich laufe bis zum Baum. Du zählst, okay? Eins, zwei …",
+				"en": "I'll run to the tree. You count, okay? One, two …"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Drei! Los!",
+						"en": "Three! Go!"
+					},
+					"answer": {
+						"de": "Ich bin schon da! Nur fünf Sekunden! Ich bin super schnell!",
+						"en": "I'm already there! Only five seconds! I'm super fast!"
+					}
+				},
+				{
+					"say": {
+						"de": "Ich laufe auch!",
+						"en": "I'll run too!"
+					},
+					"answer": {
+						"de": "Gut! Aber ich gewinne. Ich gewinne immer. Fast immer.",
+						"en": "Good! But I'll win. I always win. Almost always."
+					}
+				}
+			]
+		},
+		{
+			"topic": "school",
+			"line": {
+				"de": "Heute haben wir Sport und Mathe. Sport ist super. Mathe ist auch okay. Was ist sieben mal acht?",
+				"en": "Today we have PE and maths. PE is great. Maths is okay too. What is seven times eight?"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Sechsundfünfzig.",
+						"en": "Fifty-six."
+					},
+					"answer": {
+						"de": "Richtig! Du bist klug. Greta sagt immer fünfundfünfzig.",
+						"en": "Correct! You're clever. Greta always says fifty-five."
+					}
+				},
+				{
+					"say": {
+						"de": "Das weiß ich nicht.",
+						"en": "I don't know."
+					},
+					"answer": {
+						"de": "Kein Problem. Es ist sechsundfünfzig. Ich helfe dir!",
+						"en": "No problem. It's fifty-six. I'll help you!"
+					}
+				}
+			]
+		},
+		{
+			"topic": "lost ball",
+			"line": {
+				"de": "Wo ist mein Ball? Er ist rot. Er ist nicht hier, und er ist nicht dort!",
+				"en": "Where is my ball? It's red. It isn't here, and it isn't there!"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Ist er unter der Bank?",
+						"en": "Is it under the bench?"
+					},
+					"answer": {
+						"de": "Ja! Da ist er! Danke! Du hast gute Augen.",
+						"en": "Yes! There it is! Thanks! You have good eyes."
+					}
+				},
+				{
+					"say": {
+						"de": "Wir suchen zusammen.",
+						"en": "Let's look together."
+					},
+					"answer": {
+						"de": "Okay! Du suchst links, und ich suche rechts.",
+						"en": "Okay! You look on the left, and I'll look on the right."
+					}
+				}
+			]
+		},
+		{
+			"topic": "a wish for a pet",
+			"line": {
+				"de": "Ich möchte einen Hund. Mama sagt nein. Papa sagt vielleicht. Vielleicht ist fast ja!",
+				"en": "I want a dog. Mum says no. Dad says maybe. Maybe is almost yes!"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Ein Hund macht viel Arbeit.",
+						"en": "A dog is a lot of work."
+					},
+					"answer": {
+						"de": "Das weiß ich. Ich stehe früh auf! Um zehn Uhr!",
+						"en": "I know. I'll get up early! At ten o'clock!"
+					}
+				},
+				{
+					"say": {
+						"de": "Wie heißt der Hund?",
+						"en": "What's the dog's name?"
+					},
+					"answer": {
+						"de": "Rakete! Er ist braun und sehr schnell, wie ich.",
+						"en": "Rocket! He's brown and very fast, like me."
+					}
+				}
+			]
+		},
+		{
+			"topic": "loose tooth",
+			"line": {
+				"de": "Guck mal, mein Zahn wackelt! Hier! Siehst du das?",
+				"en": "Look, my tooth is loose! Here! Can you see?"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Tut das weh?",
+						"en": "Does it hurt?"
+					},
+					"answer": {
+						"de": "Nein, ich bin stark! Okay, ein bisschen. Ich esse heute nur Eis.",
+						"en": "No, I'm strong! Okay, a little. I'm only eating ice cream today."
+					}
+				},
+				{
+					"say": {
+						"de": "Ja, ich sehe das!",
+						"en": "Yes, I can see it!"
+					},
+					"answer": {
+						"de": "Cool, oder? Morgen ist er weg, und dann pfeife ich!",
+						"en": "Cool, right? Tomorrow it'll be gone, and then I'll whistle!"
+					}
+				}
+			]
+		}
+	],
+	"goodbyes": [
+		{
+			"de": "Tschüss! Ich renne jetzt!",
+			"en": "Bye! I'm going to run now!"
+		},
+		{
+			"de": "Bis später! Komm bald wieder!",
+			"en": "See you later! Come back soon!"
+		}
+	]
+}

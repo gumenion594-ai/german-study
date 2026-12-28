@@ -1,0 +1,206 @@
+{
+	"first_meeting": {
+		"de": "Guten Tag. Olena Bondar, Konditorin. Die Torten in der Bäckerei sind von mir. Die Brötchen nicht. Das ist wichtig.",
+		"en": "Good day. Olena Bondar, pastry chef. The cakes at the bakery are mine. The rolls are not. That's important."
+	},
+	"greetings": [
+		{
+			"de": "Guten Tag. Haben Sie saubere Hände? Gut.",
+			"en": "Good day. Do you have clean hands? Good."
+		},
+		{
+			"de": "Ah, Sie kommen richtig. Ich brauche eine ehrliche Meinung.",
+			"en": "Ah, you've come at the right time. I need an honest opinion."
+		},
+		{
+			"de": "Hallo. Bitte nicht die Torte anfassen.",
+			"en": "Hello. Please don't touch the cake."
+		}
+	],
+	"talks": [
+		{
+			"topic": "cherry cake",
+			"line": {
+				"de": "Ich habe drei Stunden an dieser Kirschtorte gearbeitet. Schauen Sie: Ist diese Kirsche genau in der Mitte?",
+				"en": "I've worked on this cherry cake for three hours. Look: is this cherry exactly in the middle?"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Ja, sie ist perfekt.",
+						"en": "Yes, it's perfect."
+					},
+					"answer": {
+						"de": "Danke. Ich habe sie auch dreimal gemessen. Mit einem Lineal.",
+						"en": "Thank you. I did measure it three times too. With a ruler."
+					}
+				},
+				{
+					"say": {
+						"de": "Vielleicht ein bisschen zu weit links.",
+						"en": "Perhaps a bit too far to the left."
+					},
+					"answer": {
+						"de": "Was?! Oh. Sie haben recht. Endlich ein Mensch mit Augen!",
+						"en": "What?! Oh. You're right. At last a person with eyes!"
+					}
+				}
+			]
+		},
+		{
+			"topic": "salt instead of sugar",
+			"line": {
+				"de": "Mein erster Kuchen in Deutschland war furchtbar. Ich habe Salz und Zucker verwechselt. Die Packungen sehen gleich aus!",
+				"en": "My first cake in Germany was awful. I mixed up salt and sugar. The packets look the same!"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Hat jemand den Kuchen gegessen?",
+						"en": "Did anyone eat the cake?"
+					},
+					"answer": {
+						"de": "Ja, mein Mann. Ein ganzes Stück! Er hat gesagt: „Interessant.“ Das ist Liebe.",
+						"en": "Yes, my husband. A whole piece! He said: \"Interesting.\" That's love."
+					}
+				},
+				{
+					"say": {
+						"de": "Das ist mir auch schon passiert.",
+						"en": "That's happened to me too."
+					},
+					"answer": {
+						"de": "Wirklich? Dann sind Sie mir sympathisch. Jetzt rieche ich immer zuerst.",
+						"en": "Really? Then I like you. Now I always smell it first."
+					}
+				}
+			]
+		},
+		{
+			"topic": "her boss",
+			"line": {
+				"de": "Herr Becker und ich streiten jeden Morgen. Er sagt: „Weniger Zucker.“ Ich sage: „Weniger reden.“",
+				"en": "Mr Becker and I argue every morning. He says: \"Less sugar.\" I say: \"Less talking.\""
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Mögen Sie ihn nicht?",
+						"en": "Don't you like him?"
+					},
+					"answer": {
+						"de": "Doch, sehr! Er ist auch nie zufrieden. Mit so einem Menschen kann man gut arbeiten.",
+						"en": "I do, very much! He is never satisfied either. You can work well with a person like that."
+					}
+				},
+				{
+					"say": {
+						"de": "Und wer hat recht?",
+						"en": "And who's right?"
+					},
+					"answer": {
+						"de": "Beim Brot er, bei den Torten ich. Aber das sage ich ihm nicht.",
+						"en": "He is about bread, I am about cakes. But I don't tell him that."
+					}
+				}
+			]
+		},
+		{
+			"topic": "honey cake",
+			"line": {
+				"de": "In der Ukraine essen wir gern Honigtorte. Sie hat zehn Schichten, und man muss einen Tag warten. Das ist das Schwerste!",
+				"en": "In Ukraine we love eating honey cake. It has ten layers, and you have to wait a day. That's the hardest part!"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Warum muss man warten?",
+						"en": "Why do you have to wait?"
+					},
+					"answer": {
+						"de": "Dann wird sie weich und süß. Manche Menschen brauchen auch einen Tag.",
+						"en": "Then it becomes soft and sweet. Some people need a day as well."
+					}
+				},
+				{
+					"say": {
+						"de": "Verkaufen Sie die Torte hier?",
+						"en": "Do you sell the cake here?"
+					},
+					"answer": {
+						"de": "Jeden Freitag. Um elf Uhr ist sie weg. Kommen Sie früher!",
+						"en": "Every Friday. By eleven it's gone. Come earlier!"
+					}
+				}
+			]
+		},
+		{
+			"topic": "German baking words",
+			"line": {
+				"de": "Deutsche Kuchen haben komische Namen. Es gibt „Bienenstich“ und „Kalter Hund“. Aber keine Angst, da ist kein Hund drin.",
+				"en": "German cakes have strange names. There's \"bee sting\" and \"cold dog\". But don't worry, there's no dog in it."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Was ist ein Bienenstich?",
+						"en": "What is a \"Bienenstich\"?"
+					},
+					"answer": {
+						"de": "Ein Kuchen mit Creme und Mandeln. Er tut nicht weh. Nur später, auf der Waage.",
+						"en": "A cake with cream and almonds. It doesn't hurt. Only later, on the scales."
+					}
+				},
+				{
+					"say": {
+						"de": "Und „Kalter Hund“?",
+						"en": "And \"Kalter Hund\"?"
+					},
+					"answer": {
+						"de": "Kekse und Schokolade, ohne Ofen. Für mich ist das kein Kuchen. Aber ich habe vier Stücke gegessen.",
+						"en": "Biscuits and chocolate, no oven. To me that isn't a cake. But I ate four pieces."
+					}
+				}
+			]
+		},
+		{
+			"topic": "dream of her own café",
+			"line": {
+				"de": "Ich habe einen Traum: ein eigenes kleines Café. Sechs Tische, blaue Stühle und jeden Tag nur eine Torte.",
+				"en": "I have a dream: a small café of my own. Six tables, blue chairs and only one cake each day."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Warum nur eine?",
+						"en": "Why only one?"
+					},
+					"answer": {
+						"de": "Weil eine perfekte Torte besser ist als zehn normale. Das ist einfache Mathematik.",
+						"en": "Because one perfect cake is better than ten ordinary ones. That's simple maths."
+					}
+				},
+				{
+					"say": {
+						"de": "Ich komme jeden Tag!",
+						"en": "I'll come every day!"
+					},
+					"answer": {
+						"de": "Gut. Dann bekommen Sie Tisch eins, am Fenster. Ich habe es schon notiert.",
+						"en": "Good. Then you'll get table one, by the window. I've already written it down."
+					}
+				}
+			]
+		}
+	],
+	"goodbyes": [
+		{
+			"de": "Auf Wiedersehen. Und schneiden Sie Torte immer mit einem warmen Messer!",
+			"en": "Goodbye. And always cut cake with a warm knife!"
+		},
+		{
+			"de": "Tschüss. Ich muss zurück, der Biskuit ist gleich fertig.",
+			"en": "Bye. I have to go back, the sponge is almost done."
+		}
+	]
+}

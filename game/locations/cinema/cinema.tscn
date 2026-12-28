@@ -1,0 +1,38 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://city/block.gd" id="1"]
+
+[node name="Cinema" type="Node3D"]
+
+[node name="Body" type="StaticBody3D" parent="."]
+script = ExtResource("1")
+size = Vector3(20, 10, 18)
+color = Color(0.627, 0.424, 0.69, 1)
+
+[node name="Roof" type="StaticBody3D" parent="."]
+position = Vector3(0, 10, 0)
+script = ExtResource("1")
+size = Vector3(20, 0.4, 18)
+color = Color(0.439, 0.294, 0.482, 1)
+
+[node name="Door" type="StaticBody3D" parent="."]
+position = Vector3(0, 0, 9)
+script = ExtResource("1")
+size = Vector3(5, 2.4, 0.2)
+color = Color(0.29, 0.231, 0.196, 1)
+
+[node name="Canopy" type="StaticBody3D" parent="."]
+position = Vector3(0, 5, 9)
+script = ExtResource("1")
+size = Vector3(12, 0.4, 2)
+color = Color(0.373, 0.227, 0.427, 1)
+
+[node name="Sign" type="Label3D" parent="."]
+position = Vector3(0, 3.6, 9.06)
+pixel_size = 0.012
+double_sided = false
+modulate = Color(1, 1, 1, 1)
+text = "Kino"
+font_size = 96
+outline_size = 24
+visibility_range_end = 90.0

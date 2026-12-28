@@ -1,0 +1,206 @@
+{
+	"first_meeting": {
+		"de": "Guten Tag, Mei Chen, ich führe die Apotheke. Falls Sie etwas Peinliches fragen möchten: Ich habe alles schon gehört, und zwar vor neun Uhr morgens.",
+		"en": "Hello, Mei Chen, I run the pharmacy. If you'd like to ask something embarrassing: I've heard it all before, and before nine in the morning at that."
+	},
+	"greetings": [
+		{
+			"de": "Guten Tag. Was fehlt Ihnen, oder sind Sie nur neugierig?",
+			"en": "Hello. What's the matter, or are you just curious?"
+		},
+		{
+			"de": "Schön, dass Sie da sind. Sie husten nicht, das ist ein guter Anfang.",
+			"en": "Nice to see you. You're not coughing, that's a good start."
+		},
+		{
+			"de": "Guten Tag. Haben Sie das vom letzten Mal regelmäßig genommen? Meinen Rat, meine ich.",
+			"en": "Hello. Have you been taking what I gave you last time regularly? My advice, I mean."
+		}
+	],
+	"talks": [
+		{
+			"topic": "buying cough syrup",
+			"line": {
+				"de": "Ist es ein trockener Husten, oder löst sich etwas? Davon hängt nämlich ab, welchen Saft ich Ihnen gebe.",
+				"en": "Is it a dry cough, or is something coming up? That determines which syrup I give you."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Er ist trocken, vor allem nachts.",
+						"en": "It's dry, especially at night."
+					},
+					"answer": {
+						"de": "Dann nehmen Sie diesen hier, dreimal täglich nach dem Essen. Er schmeckt nach Kirsche, behauptet zumindest der Hersteller.",
+						"en": "Then take this one, three times a day after meals. It tastes of cherry, or so the manufacturer claims."
+					}
+				},
+				{
+					"say": {
+						"de": "Ich huste gar nicht.",
+						"en": "I'm not coughing at all."
+					},
+					"answer": {
+						"de": "Umso besser. Dann verkaufe ich Ihnen nichts und habe trotzdem gute Arbeit geleistet.",
+						"en": "All the better. Then I'll sell you nothing and will still have done a good job."
+					}
+				}
+			]
+		},
+		{
+			"topic": "package leaflets",
+			"line": {
+				"de": "Kaum jemand liest den Beipackzettel, und wer ihn liest, hat danach sämtliche Nebenwirkungen auf einmal.",
+				"en": "Hardly anyone reads the package leaflet, and anyone who does has every single side effect at once afterwards."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Muss ich ihn trotzdem lesen?",
+						"en": "Do I have to read it anyway?"
+					},
+					"answer": {
+						"de": "Lesen Sie, wie viel Sie nehmen sollen und womit es sich nicht verträgt. Den Rest erkläre ich Ihnen ohne Drama.",
+						"en": "Read how much you should take and what it doesn't mix with. I'll explain the rest without any drama."
+					}
+				},
+				{
+					"say": {
+						"de": "Mir wird schon beim Lesen schlecht.",
+						"en": "Just reading it makes me feel ill."
+					},
+					"answer": {
+						"de": "Das steht unter „sehr häufig“. Setzen Sie sich, es geht in zwei Minuten vorbei.",
+						"en": "That's listed under \"very common\". Sit down, it'll pass in two minutes."
+					}
+				}
+			]
+		},
+		{
+			"topic": "internet diagnoses",
+			"line": {
+				"de": "Heute war ein Herr überzeugt, er habe eine seltene Tropenkrankheit. Das Internet war sich sicher. Es war ein Mückenstich.",
+				"en": "Today a gentleman was convinced he had a rare tropical disease. The internet was certain. It was a mosquito bite."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "War er erleichtert?",
+						"en": "Was he relieved?"
+					},
+					"answer": {
+						"de": "Eher enttäuscht. Er hatte es schon seiner ganzen Familie erzählt und musste nun alle zurückrufen.",
+						"en": "More disappointed. He had already told his whole family and now had to call everyone back."
+					}
+				},
+				{
+					"say": {
+						"de": "Ich suche auch immer im Internet.",
+						"en": "I always look on the internet too."
+					},
+					"answer": {
+						"de": "Das tun alle. Aber kommen Sie zu mir, bevor Sie Ihr Testament schreiben.",
+						"en": "Everyone does. But come to me before you write your will."
+					}
+				}
+			]
+		},
+		{
+			"topic": "climbing",
+			"line": {
+				"de": "Am Wochenende klettere ich. An der Wand denkt man an nichts als an den nächsten Griff, und niemand fragt nach Hustenbonbons.",
+				"en": "At the weekend I go climbing. On the wall you think of nothing but the next hold, and nobody asks for cough sweets."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Haben Sie keine Angst vor der Höhe?",
+						"en": "Aren't you afraid of heights?"
+					},
+					"answer": {
+						"de": "Doch, sehr sogar. Deshalb überprüfe ich jeden Knoten dreimal. Angst ist eine ausgezeichnete Mitarbeiterin.",
+						"en": "I am, very much so. That's why I check every knot three times. Fear is an excellent employee."
+					}
+				},
+				{
+					"say": {
+						"de": "Das würde ich gern mal probieren.",
+						"en": "I'd like to try that some time."
+					},
+					"answer": {
+						"de": "Dann nehme ich Sie mit. Pflaster habe ich, wie Sie sich denken können, genug.",
+						"en": "Then I'll take you along. As you can imagine, I have enough plasters."
+					}
+				}
+			]
+		},
+		{
+			"topic": "grandmother's tea",
+			"line": {
+				"de": "Meine Großmutter in Chengdu hielt nichts von Tabletten. Gegen alles gab es Ingwertee, sogar gegen schlechte Noten.",
+				"en": "My grandmother in Chengdu thought nothing of tablets. There was ginger tea for everything, even bad marks."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Hat der Tee geholfen?",
+						"en": "Did the tea help?"
+					},
+					"answer": {
+						"de": "Gegen Halsweh schon. In Mathematik half erst, dass sie sich beim Lernen neben mich setzte.",
+						"en": "For a sore throat, yes. In maths, what finally helped was that she sat down next to me while I studied."
+					}
+				},
+				{
+					"say": {
+						"de": "Mögen Sie Ingwertee?",
+						"en": "Do you like ginger tea?"
+					},
+					"answer": {
+						"de": "Als Kind habe ich ihn gehasst. Heute trinke ich jeden Morgen eine Tasse und verziehe dabei dasselbe Gesicht wie früher.",
+						"en": "As a child I hated it. Today I drink a cup every morning and pull the same face as I used to."
+					}
+				}
+			]
+		},
+		{
+			"topic": "keeping secrets",
+			"line": {
+				"de": "Eine Apothekerin weiß mehr über eine Stadt als die Zeitung, und genau deshalb redet sie ausschließlich über das Wetter.",
+				"en": "A pharmacist knows more about a town than the newspaper does, and for that very reason she talks only about the weather."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Verraten Sie mir nur ein Geheimnis!",
+						"en": "Tell me just one secret!"
+					},
+					"answer": {
+						"de": "Na schön, kommen Sie näher: Morgen soll es regnen.",
+						"en": "Very well, come closer: it's supposed to rain tomorrow."
+					}
+				},
+				{
+					"say": {
+						"de": "Das finde ich beruhigend.",
+						"en": "I find that reassuring."
+					},
+					"answer": {
+						"de": "Das soll es auch sein. Vertrauen ist das einzige Mittel, das ich nicht nachbestellen kann.",
+						"en": "It's meant to be. Trust is the only remedy I can't reorder."
+					}
+				}
+			]
+		}
+	],
+	"goodbyes": [
+		{
+			"de": "Gute Besserung. Auch vorbeugend.",
+			"en": "Get well soon. As a preventive measure too."
+		},
+		{
+			"de": "Auf Wiedersehen. Möge es lange dauern, bis Sie mich brauchen.",
+			"en": "Goodbye. May it be a long time before you need me."
+		}
+	]
+}

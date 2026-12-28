@@ -1,0 +1,206 @@
+{
+	"first_meeting": {
+		"de": "Hallo. Ich bin Jonas. Ich sitze an der Kasse, also … meistens. Entschuldige, ich bin heute nicht so gesprächig.",
+		"en": "Hi. I'm Jonas. I work at the till, well … mostly. Sorry, I'm not very talkative today."
+	},
+	"greetings": [
+		{
+			"de": "Oh, hallo. Schön, dass du da bist. Wirklich.",
+			"en": "Oh, hi. It's nice that you're here. Really."
+		},
+		{
+			"de": "Hey. Heute ist so ein grauer Tag, oder?",
+			"en": "Hey. It's one of those grey days, isn't it?"
+		},
+		{
+			"de": "Hallo. Brauchst du eine Tüte? Ach nein, ich habe ja Pause.",
+			"en": "Hi. Do you need a bag? Oh no, I'm on my break."
+		}
+	],
+	"talks": [
+		{
+			"topic": "grey days",
+			"line": {
+				"de": "Manchmal wache ich auf und bin schon müde. Dann ist sogar Zähneputzen wie ein Berg. Kennst du das?",
+				"en": "Sometimes I wake up and I'm already tired. Then even brushing my teeth is like a mountain. Do you know that feeling?"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Ja, das kenne ich.",
+						"en": "Yes, I know it."
+					},
+					"answer": {
+						"de": "Danke, dass du das sagst. Es hilft, wenn man nicht der Einzige ist.",
+						"en": "Thanks for saying that. It helps not to be the only one."
+					}
+				},
+				{
+					"say": {
+						"de": "Sprichst du mit jemandem darüber?",
+						"en": "Do you talk to anyone about it?"
+					},
+					"answer": {
+						"de": "Ja, seit einem Monat gehe ich zu einer Therapeutin. Der erste Anruf war das Schwerste. Jetzt bin ich froh darüber.",
+						"en": "Yes, I've been seeing a therapist for a month. The first call was the hardest part. Now I'm glad about it."
+					}
+				}
+			]
+		},
+		{
+			"topic": "the till",
+			"line": {
+				"de": "An der Kasse sieht man, wie es den Leuten geht. Wer nur Schokolade und Taschentücher kauft, braucht ein nettes Wort.",
+				"en": "At the till you can see how people are doing. Anyone who buys only chocolate and tissues needs a kind word."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Und was sagst du dann?",
+						"en": "And what do you say then?"
+					},
+					"answer": {
+						"de": "Nur: „Kommen Sie gut nach Hause.“ Neulich hat eine Frau deswegen geweint und danach gelächelt.",
+						"en": "Just: \"Get home safely.\" The other day a woman cried because of it, and then she smiled."
+					}
+				},
+				{
+					"say": {
+						"de": "Du bist sehr aufmerksam.",
+						"en": "You're very attentive."
+					},
+					"answer": {
+						"de": "Meinst du? Das hat mir noch nie jemand gesagt. Ich glaube, das merke ich mir.",
+						"en": "You think so? Nobody has ever told me that. I think I'll remember it."
+					}
+				}
+			]
+		},
+		{
+			"topic": "going to choir",
+			"line": {
+				"de": "Frau Sommer hat mich in den Chor geschleppt. Ich wollte nicht. Ich stehe jetzt hinten beim Bass und singe ganz leise.",
+				"en": "Mrs Sommer dragged me into the choir. I didn't want to go. Now I stand at the back with the basses and sing very quietly."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Gefällt es dir?",
+						"en": "Do you like it?"
+					},
+					"answer": {
+						"de": "Wenn alle zusammen singen, ist es in meinem Kopf kurz still. Also ja. Ich glaube, es gefällt mir.",
+						"en": "When everyone sings together, it goes quiet in my head for a moment. So yes. I think I like it."
+					}
+				},
+				{
+					"say": {
+						"de": "Warum so leise?",
+						"en": "Why so quietly?"
+					},
+					"answer": {
+						"de": "Weil ich noch übe, dass man mich hören darf.",
+						"en": "Because I'm still practising being allowed to be heard."
+					}
+				}
+			]
+		},
+		{
+			"topic": "the plant",
+			"line": {
+				"de": "Ich habe eine Pflanze vor dem Müll gerettet. Sie hatte nur noch zwei Blätter, genau wie ich. Na ja, du weißt, was ich meine.",
+				"en": "I saved a plant from the rubbish. It had only two leaves left, just like me. Well, you know what I mean."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Wie geht es ihr jetzt?",
+						"en": "How is it doing now?"
+					},
+					"answer": {
+						"de": "Heute Morgen habe ich ein drittes Blatt entdeckt. Ganz klein. Ich habe ein Foto gemacht.",
+						"en": "This morning I discovered a third leaf. A tiny one. I took a photo."
+					}
+				},
+				{
+					"say": {
+						"de": "Hat sie einen Namen?",
+						"en": "Does it have a name?"
+					},
+					"answer": {
+						"de": "Trotzdem. Sie heißt Trotzdem.",
+						"en": "Nevertheless. Its name is Nevertheless."
+					}
+				}
+			]
+		},
+		{
+			"topic": "cooking",
+			"line": {
+				"de": "Abends koche ich meistens Nudeln, weil es schnell geht. Gestern habe ich zum ersten Mal wieder richtig gekocht, mit Gemüse und so.",
+				"en": "In the evening I usually cook pasta because it's quick. Yesterday I cooked properly again for the first time, with vegetables and all that."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Was gab es denn?",
+						"en": "What did you have?"
+					},
+					"answer": {
+						"de": "Kürbissuppe. Sie war zu salzig, aber ich habe sie nicht allein gegessen. Das war das Gute daran.",
+						"en": "Pumpkin soup. It was too salty, but I didn't eat it alone. That was the good part."
+					}
+				},
+				{
+					"say": {
+						"de": "Nudeln sind doch super.",
+						"en": "But pasta is great."
+					},
+					"answer": {
+						"de": "Stimmt. Mit Butter und Pfeffer. Man muss auch nicht jeden Tag ein Held sein.",
+						"en": "True. With butter and pepper. You don't have to be a hero every day, either."
+					}
+				}
+			]
+		},
+		{
+			"topic": "the sister who worries",
+			"line": {
+				"de": "Meine Schwester schickt mir jeden Morgen ein Bild von einer Katze. Sie fragt nicht, wie es mir geht. Sie schickt einfach die Katze.",
+				"en": "My sister sends me a picture of a cat every morning. She doesn't ask how I am. She just sends the cat."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Das ist lieb von ihr.",
+						"en": "That's sweet of her."
+					},
+					"answer": {
+						"de": "Ja. Heute trug die Katze einen Hut. Da musste ich lachen, ob ich wollte oder nicht.",
+						"en": "Yes. Today the cat was wearing a hat. I had to laugh, whether I wanted to or not."
+					}
+				},
+				{
+					"say": {
+						"de": "Schickst du ihr auch etwas?",
+						"en": "Do you send her something too?"
+					},
+					"answer": {
+						"de": "Einen Daumen nach oben. Vielleicht schicke ich ihr morgen mal ein Bild von meiner Pflanze.",
+						"en": "A thumbs up. Maybe tomorrow I'll send her a picture of my plant."
+					}
+				}
+			]
+		}
+	],
+	"goodbyes": [
+		{
+			"de": "Danke fürs Reden. Komm gut nach Hause.",
+			"en": "Thanks for talking. Get home safely."
+		},
+		{
+			"de": "Bis bald … hoffentlich.",
+			"en": "See you soon … I hope."
+		}
+	]
+}

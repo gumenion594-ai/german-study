@@ -1,0 +1,206 @@
+{
+	"first_meeting": {
+		"de": "Hallo, Kowalska, ich arbeite hier am Bahnhof. Bevor Sie fragen: Nein, ich weiß auch nicht, warum der Zug nicht kommt.",
+		"en": "Hello, Kowalska, I work here at the station. Before you ask: no, I don't know why the train isn't coming either."
+	},
+	"greetings": [
+		{
+			"de": "Achtung, Achtung, auf Gleis eins kommt mein Lieblingsgast!",
+			"en": "Attention, attention, my favourite visitor is arriving on platform one!"
+		},
+		{
+			"de": "Na, haben Sie Ihren Zug verpasst oder mich vermisst?",
+			"en": "Well, did you miss your train or did you miss me?"
+		},
+		{
+			"de": "Hallo! Endlich jemand, der sich nicht beschwert. Oder doch?",
+			"en": "Hello! Finally someone who isn't complaining. Or are you?"
+		}
+	],
+	"talks": [
+		{
+			"topic": "announcements",
+			"line": {
+				"de": "Wenn ich die Durchsagen mache, spreche ich ganz freundlich. „Wir bitten um Ihr Verständnis.“ In Wirklichkeit habe ich selbst keins mehr!",
+				"en": "When I make the announcements, I speak in a very friendly voice. \"We ask for your understanding.\" In reality I have none left myself!"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Können Sie mal eine Durchsage für mich machen?",
+						"en": "Can you make an announcement for me?"
+					},
+					"answer": {
+						"de": "„Verehrte Fahrgäste, diese Person hat heute gute Laune. Bitte Vorsicht, das ist ansteckend!“",
+						"en": "\"Dear passengers, this person is in a good mood today. Please take care, it's contagious!\""
+					}
+				},
+				{
+					"say": {
+						"de": "Was ist die häufigste Durchsage?",
+						"en": "What's the most common announcement?"
+					},
+					"answer": {
+						"de": "„Der Zug hat wenige Minuten Verspätung.“ Fragen Sie mich nicht, wie viele „wenige“ sind.",
+						"en": "\"The train is delayed by a few minutes.\" Don't ask me how many \"a few\" is."
+					}
+				}
+			]
+		},
+		{
+			"topic": "asking for a ticket",
+			"line": {
+				"de": "Wohin möchten Sie fahren? Wenn Sie die Karte einen Tag vorher kaufen, ist sie oft viel billiger.",
+				"en": "Where would you like to go? If you buy the ticket a day in advance, it's often much cheaper."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Eine Fahrkarte nach Berlin, bitte.",
+						"en": "A ticket to Berlin, please."
+					},
+					"answer": {
+						"de": "Einfach oder hin und zurück? Sie müssen in Leipzig umsteigen und haben sechs Minuten Zeit. Ziehen Sie Turnschuhe an!",
+						"en": "One way or return? You have to change in Leipzig and have six minutes. Wear trainers!"
+					}
+				},
+				{
+					"say": {
+						"de": "Ich will nur die Züge ansehen.",
+						"en": "I just want to look at the trains."
+					},
+					"answer": {
+						"de": "Das ist kostenlos. Und Sie sind die einzige entspannte Person hier, denn Züge ansehen kann man auch mit Verspätung.",
+						"en": "That's free. And you're the only relaxed person here, because you can look at trains even when they're late."
+					}
+				}
+			]
+		},
+		{
+			"topic": "an angry passenger",
+			"line": {
+				"de": "Heute hat mich ein Mann angeschrien, weil es geregnet hat. Ich habe ihm gesagt, dass das Wetter an einem anderen Schalter verkauft wird.",
+				"en": "Today a man shouted at me because it was raining. I told him that weather is sold at a different counter."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Hat er gelacht?",
+						"en": "Did he laugh?"
+					},
+					"answer": {
+						"de": "Erst nicht. Aber dann hat er mir einen Kaffee gebracht und sich entschuldigt. So etwas rettet den ganzen Tag.",
+						"en": "Not at first. But then he brought me a coffee and apologised. Something like that saves the whole day."
+					}
+				},
+				{
+					"say": {
+						"de": "Das hätte mich wütend gemacht.",
+						"en": "That would have made me angry."
+					},
+					"answer": {
+						"de": "Mich auch! Ich bin kurz ins Büro gegangen und habe gegen ein Kissen geboxt. Dafür liegt es da.",
+						"en": "Me too! I went into the office for a moment and punched a cushion. That's what it's there for."
+					}
+				}
+			]
+		},
+		{
+			"topic": "lost property",
+			"line": {
+				"de": "Raten Sie mal, was die Leute im Zug vergessen! Diese Woche hatten wir ein Gebiss, eine Trompete und einen Kaktus.",
+				"en": "Guess what people leave behind on the train! This week we had a set of false teeth, a trumpet and a cactus."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Wer vergisst denn ein Gebiss?",
+						"en": "Who on earth forgets their false teeth?"
+					},
+					"answer": {
+						"de": "Das habe ich mich auch gefragt. Der Mann, der es abgeholt hat, wollte es mir erklären, aber ich habe nichts verstanden.",
+						"en": "I wondered that too. The man who picked it up wanted to explain it to me, but I couldn't understand a word."
+					}
+				},
+				{
+					"say": {
+						"de": "Was passiert mit dem Kaktus?",
+						"en": "What will happen to the cactus?"
+					},
+					"answer": {
+						"de": "Er steht jetzt auf meinem Schreibtisch. Er heißt Herr Stachel und ist der ruhigste Kollege, den ich je hatte.",
+						"en": "He's on my desk now. His name is Mr Prickle, and he's the calmest colleague I've ever had."
+					}
+				}
+			]
+		},
+		{
+			"topic": "a relaxed husband",
+			"line": {
+				"de": "Mein Mann hat vor drei Monaten gesagt, dass er das Regal repariert. Man muss ihn nicht alle drei Monate daran erinnern, sagt er.",
+				"en": "Three months ago my husband said he'd repair the shelf. There's no need to remind him every three months, he says."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Reparieren Sie es doch selbst.",
+						"en": "Just repair it yourself."
+					},
+					"answer": {
+						"de": "Habe ich gestern gemacht. Er hat es angesehen und gesagt: „Siehst du, es hat sich gelohnt zu warten.“",
+						"en": "I did, yesterday. He looked at it and said: \"You see, it was worth waiting.\""
+					}
+				},
+				{
+					"say": {
+						"de": "Er hat bestimmt viel zu tun.",
+						"en": "I'm sure he has a lot to do."
+					},
+					"answer": {
+						"de": "Ja, er liegt auf dem Sofa und denkt nach. Aber er kocht die besten Pierogi, also darf er bleiben.",
+						"en": "Yes, he lies on the sofa and thinks. But he makes the best pierogi, so he's allowed to stay."
+					}
+				}
+			]
+		},
+		{
+			"topic": "travelling herself",
+			"line": {
+				"de": "Komisch, oder? Ich verkaufe jeden Tag Fahrkarten, aber ich selbst war seit zwei Jahren nicht mehr im Urlaub.",
+				"en": "Funny, isn't it? I sell tickets every day, but I myself haven't been on holiday for two years."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Wohin würden Sie gern fahren?",
+						"en": "Where would you like to go?"
+					},
+					"answer": {
+						"de": "Nach Danzig, ans Meer. Dort wohnt meine Oma. Sie würde mich zwei Wochen lang nur füttern.",
+						"en": "To Gdańsk, to the sea. My grandma lives there. She would do nothing but feed me for two weeks."
+					}
+				},
+				{
+					"say": {
+						"de": "Dann nehmen Sie morgen den ersten Zug!",
+						"en": "Then take the first train tomorrow!"
+					},
+					"answer": {
+						"de": "Sie sind gefährlich! Wenn ich morgen nicht hier bin, sind Sie schuld.",
+						"en": "You're dangerous! If I'm not here tomorrow, it's your fault."
+					}
+				}
+			]
+		}
+	],
+	"goodbyes": [
+		{
+			"de": "Gute Fahrt! Auch wenn Sie nur zu Fuß gehen.",
+			"en": "Have a good journey! Even if you're only walking."
+		},
+		{
+			"de": "Bitte zurückbleiben, das Gespräch fährt ab!",
+			"en": "Please stand back, the conversation is departing!"
+		}
+	]
+}

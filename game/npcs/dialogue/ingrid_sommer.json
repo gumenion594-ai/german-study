@@ -1,0 +1,206 @@
+{
+	"first_meeting": {
+		"de": "Ingrid Sommer, ich leite den Kirchenchor. Stehen Sie gerade! Wer krumm steht, klingt auch krumm. Singen Sie?",
+		"en": "Ingrid Sommer, I conduct the church choir. Stand up straight! If you stand crooked, you sound crooked. Do you sing?"
+	},
+	"greetings": [
+		{
+			"de": "Pünktlich auf den ersten Schlag. Das gefällt mir.",
+			"en": "Right on the first beat. I like that."
+		},
+		{
+			"de": "Da sind Sie ja. Schultern runter, tief einatmen. So.",
+			"en": "There you are. Shoulders down, breathe in deeply. There."
+		},
+		{
+			"de": "Guten Tag. Sprechen Sie deutlich, wir sind hier nicht im Keller.",
+			"en": "Good day. Speak clearly, we're not in a cellar here."
+		}
+	],
+	"talks": [
+		{
+			"topic": "choir rehearsal",
+			"line": {
+				"de": "Gestern in der Probe haben die Tenöre so gesungen, als wären sie unterwegs eingeschlafen. Ich musste viermal abbrechen!",
+				"en": "In yesterday's rehearsal the tenors sang as if they had fallen asleep on the way. I had to stop four times!"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Vielleicht waren sie nervös.",
+						"en": "Maybe they were nervous."
+					},
+					"answer": {
+						"de": "Nervös? Vor mir? Unsinn. Obwohl … der eine hat tatsächlich gezittert. Ich werde nächstes Mal zuerst lächeln.",
+						"en": "Nervous? Because of me? Nonsense. Although … one of them really was trembling. Next time I'll smile first."
+					}
+				},
+				{
+					"say": {
+						"de": "Und beim fünften Mal?",
+						"en": "And the fifth time?"
+					},
+					"answer": {
+						"de": "Beim fünften Mal war es so schön, dass ich vergessen habe zu dirigieren. Dafür mache ich das alles.",
+						"en": "The fifth time it was so beautiful that I forgot to conduct. That's what I do all this for."
+					}
+				}
+			]
+		},
+		{
+			"topic": "breathing",
+			"line": {
+				"de": "Die meisten Menschen atmen falsch. Sie heben die Schultern, statt den Bauch zu benutzen. Legen Sie mal die Hand auf den Bauch!",
+				"en": "Most people breathe wrongly. They raise their shoulders instead of using their belly. Put your hand on your belly!"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "So?",
+						"en": "Like this?"
+					},
+					"answer": {
+						"de": "Besser. Jetzt vier Schläge einatmen und acht Schläge ausatmen. Merken Sie, wie die Welt langsamer wird?",
+						"en": "Better. Now breathe in for four beats and out for eight. Do you notice how the world slows down?"
+					}
+				},
+				{
+					"say": {
+						"de": "Ich atme schon mein ganzes Leben.",
+						"en": "I've been breathing all my life."
+					},
+					"answer": {
+						"de": "Und ich gehe seit sechzig Jahren zu Fuß und stolpere trotzdem. Übung schadet niemandem.",
+						"en": "And I've been walking for sixty years and still trip over. Practice does nobody any harm."
+					}
+				}
+			]
+		},
+		{
+			"topic": "recruiting basses",
+			"line": {
+				"de": "Mir fehlen Bässe! Ich habe schon den Busfahrer, zwei Handwerker und den Herrn von der Bank angesprochen. Alle hatten plötzlich Halsschmerzen.",
+				"en": "I'm short of basses! I've already approached the bus driver, two workmen and the gentleman from the bank. They all suddenly had a sore throat."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Haben Sie gar niemanden gefunden?",
+						"en": "Didn't you find anyone at all?"
+					},
+					"answer": {
+						"de": "Doch, den jungen Jonas Krüger. Er singt noch zu leise, aber hinter dieser Stimme steckt ein ganzer Konzertsaal.",
+						"en": "I did, young Jonas Krüger. He still sings too quietly, but behind that voice there's an entire concert hall."
+					}
+				},
+				{
+					"say": {
+						"de": "Ich habe auch gerade Halsschmerzen.",
+						"en": "I happen to have a sore throat too."
+					},
+					"answer": {
+						"de": "Sehr witzig. Dienstag, neunzehn Uhr. Den Halstee bringe ich mit.",
+						"en": "Very funny. Tuesday, seven pm. I'll bring the throat tea."
+					}
+				}
+			]
+		},
+		{
+			"topic": "the silent husband",
+			"line": {
+				"de": "Mein Mann spricht am Tag vielleicht zwanzig Wörter, und die Hälfte davon sagt er zu seinen Rosen.",
+				"en": "My husband speaks perhaps twenty words a day, and he says half of them to his roses."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Stört Sie das?",
+						"en": "Does that bother you?"
+					},
+					"answer": {
+						"de": "Früher schon. Inzwischen weiß ich: Er ist die Pause in meiner Musik. Ohne Pausen wäre alles nur Lärm.",
+						"en": "It used to. By now I know: he is the rest in my music. Without rests everything would just be noise."
+					}
+				},
+				{
+					"say": {
+						"de": "Vielleicht reden Sie genug für zwei.",
+						"en": "Perhaps you talk enough for two."
+					},
+					"answer": {
+						"de": "Das hat er auch schon gesagt. Es waren genau sechs Wörter.",
+						"en": "He has said that too. It was exactly six words."
+					}
+				}
+			]
+		},
+		{
+			"topic": "pop music",
+			"line": {
+				"de": "Neulich lief im Supermarkt ein Lied, das nur aus drei Akkorden bestand. Drei! Und das Schlimmste ist, dass ich es seitdem im Ohr habe.",
+				"en": "Recently they played a song at the supermarket that consisted of only three chords. Three! And the worst thing is that it's been stuck in my head ever since."
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Welches Lied war es?",
+						"en": "Which song was it?"
+					},
+					"answer": {
+						"de": "Das sage ich nicht, sonst singen Sie es auch noch. Na gut: Der Refrain macht „la la, oh oh“. Furchtbar. Eingängig.",
+						"en": "I won't say, or you'll start singing it too. All right: the chorus goes \"la la, oh oh\". Dreadful. Catchy."
+					}
+				},
+				{
+					"say": {
+						"de": "Drei Akkorde können reichen.",
+						"en": "Three chords can be enough."
+					},
+					"answer": {
+						"de": "Im richtigen Moment reicht sogar einer. Sagen Sie das bitte nicht meinem Chor.",
+						"en": "At the right moment even one is enough. Please don't tell my choir."
+					}
+				}
+			]
+		},
+		{
+			"topic": "the big concert",
+			"line": {
+				"de": "In sechs Wochen geben wir unser Konzert, und die Noten für den zweiten Teil sind noch nicht einmal geliefert worden!",
+				"en": "We're giving our concert in six weeks, and the sheet music for the second half hasn't even been delivered!"
+			},
+			"replies": [
+				{
+					"say": {
+						"de": "Was singen Sie denn?",
+						"en": "What are you singing?"
+					},
+					"answer": {
+						"de": "Brahms. „Waldesnacht“. Wenn das Publikum am Ende nicht sofort klatscht, sondern erst einen Moment schweigt, haben wir gewonnen.",
+						"en": "Brahms. \"Waldesnacht\". If the audience doesn't clap at once at the end but stays silent for a moment first, we've won."
+					}
+				},
+				{
+					"say": {
+						"de": "Sechs Wochen sind doch viel Zeit.",
+						"en": "Six weeks is plenty of time."
+					},
+					"answer": {
+						"de": "Das sagen die Tenöre auch. Und genau deshalb rufe ich sie täglich an.",
+						"en": "That's what the tenors say too. And that's exactly why I ring them every day."
+					}
+				}
+			]
+		}
+	],
+	"goodbyes": [
+		{
+			"de": "Gehen Sie, aber im Takt!",
+			"en": "Off you go, but in time!"
+		},
+		{
+			"de": "Bis zum nächsten Mal. Und üben Sie das Atmen.",
+			"en": "Until next time. And practise your breathing."
+		}
+	]
+}

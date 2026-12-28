@@ -1,0 +1,50 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://city/block.gd" id="1"]
+
+[node name="TrainStation" type="Node3D"]
+
+[node name="Body" type="StaticBody3D" parent="."]
+script = ExtResource("1")
+size = Vector3(50, 10, 16)
+color = Color(0.753, 0.541, 0.416, 1)
+
+[node name="Roof" type="StaticBody3D" parent="."]
+position = Vector3(0, 10, 0)
+script = ExtResource("1")
+size = Vector3(50, 0.4, 16)
+color = Color(0.525, 0.376, 0.29, 1)
+
+[node name="Door" type="StaticBody3D" parent="."]
+position = Vector3(0, 0, 8)
+script = ExtResource("1")
+size = Vector3(8, 2.4, 0.2)
+color = Color(0.29, 0.231, 0.196, 1)
+
+[node name="ClockTower" type="StaticBody3D" parent="."]
+position = Vector3(0, 10.4, 0)
+script = ExtResource("1")
+size = Vector3(7, 8, 7)
+color = Color(0.627, 0.424, 0.306, 1)
+
+[node name="Clock" type="StaticBody3D" parent="."]
+position = Vector3(0, 14, 3.5)
+script = ExtResource("1")
+size = Vector3(3, 3, 0.2)
+color = Color(0.961, 0.945, 0.902, 1)
+
+[node name="Platform" type="StaticBody3D" parent="."]
+position = Vector3(0, 0, -13)
+script = ExtResource("1")
+size = Vector3(50, 0.6, 6)
+color = Color(0.71, 0.694, 0.659, 1)
+
+[node name="Sign" type="Label3D" parent="."]
+position = Vector3(0, 3.6, 8.06)
+pixel_size = 0.016
+double_sided = false
+modulate = Color(1, 1, 1, 1)
+text = "Bahnhof"
+font_size = 96
+outline_size = 24
+visibility_range_end = 90.0
